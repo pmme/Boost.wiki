@@ -2,8 +2,8 @@
 
 | Permission node | Granted permission                      |
 |-----------------|-----------------------------------------|
-| boost.join      | Permission to join a Boost game         |
-| boost.cmd       | Permission to use Boost player commands |
-| boost.admin     | Permission to use Boost admin commands  |
-| boost.status    | Permission to fetch Boost game status   |
+| boost.join      | Join a Boost game                       |
+| boost.cmd       | Use Boost player commands               |
+| boost.admin     | Use Boost admin commands                |
+| boost.status    | Use /boost status command               |
 | boost.*         | Grant all Boost permissions             |
