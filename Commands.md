@@ -1,6 +1,4 @@
-# Commands
-
-## Player commands
+# Player commands
 The following commands can be used by regular players.
 | Command               | Result                               |
 |-----------------------|--------------------------------------|
@@ -11,7 +9,7 @@ The following commands can be used by regular players.
 | /boost top            | Display leader board                 |
 | /boost status         | Get a list of games and their status |
 
-## Admin commands
+# Admin commands
 The following command can only be used by players with appropriate permission or server OP.
 | Command                        | Result                                                                   |
 |--------------------------------|--------------------------------------------------------------------------|
