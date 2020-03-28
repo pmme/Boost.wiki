@@ -25,7 +25,7 @@ The following command can only be used by players with appropriate permission or
 | /boost end <game>              | Force-end the named game                                                 |
 | /boost stop *                  | Force-stop all games without re-queuing                                  |
 | /boost stop <game>             | Force-stop the game, no re-queuing                                       |
-| /boost cleargames              | End and unload all games<br/>Needs a reload after this                   |
+| /boost cleargames              | End and unload all games. Needs a reload after this                      |
 | /boost delstats *              | Delete all game stats for all players                                    |
 | /boost delstats                | Delete game stats for player                                             |
 | /boost reload                  | End all games, reload config, and re-initialise                          |
