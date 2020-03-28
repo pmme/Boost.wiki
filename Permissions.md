@@ -1,5 +1,5 @@
 Add the following permission nodes to your permissions plugin.
-If you are not running a permissions plugin then 
+If you are not running a permissions plugin then permissions are granted by default as specified in the table.
 
 | Permission node | Granted permission                      |
 |-----------------|-----------------------------------------|
