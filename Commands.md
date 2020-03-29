@@ -13,23 +13,23 @@ The following commands can be used by regular players.
 The following command can only be used by players with appropriate permission or server OP.
 | Command                        | Result                                                                   |
 |--------------------------------|--------------------------------------------------------------------------|
-| /boost creategame &lt;game&gt;       | Create a game configuration                                              |
-| /boost setground &lt;game&gt; [yPos] | Set the losing ground level. Uses your position if yPos is not supplied  |
-| /boost setstart &lt;game&gt;         | Set the start spawn position                                             |
-| /boost setlobby &lt;game&gt;         | Set the lobby spawn position                                             |
-| /boost setloss &lt;game&gt;          | Set the spawn position on losing                                         |
-| /boost setspread &lt;game&gt;        | Set the player spread at start                                           |
-| /boost queue &lt;game&gt;            | Start queuing the named game                                             |
-| /boost start &lt;game&gt;            | Force-start the named game                                               |
-| /boost end *                   | Force-end all games                                                      |
-| /boost end &lt;game&gt;              | Force-end the named game                                                 |
-| /boost stop *                  | Force-stop all games without re-queuing                                  |
-| /boost stop &lt;game&gt;             | Force-stop the game, no re-queuing                                       |
-| /boost cleargames              | End and unload all games. Needs a reload after this                      |
-| /boost delstats *              | Delete all game stats for all players                                    |
-| /boost delstats                | Delete game stats for player                                             |
-| /boost reload                  | End all games, reload config, and re-initialise                          |
-| /boost build &lt;player&gt;          | Enable building for player (to modify arenas)                            |
-| /boost nobuild &lt;player&gt;        | Turn off building for player (to return to playing after building)       |
-| /boost on                      | Turn the Boost game and controls on                                      |
-| /boost off                     | Turn the Boost game and controls off                                     |
+| /boost creategame &lt;game&gt;       | Create a game configuration.                                              |
+| /boost setground &lt;game&gt; [yPos] | Set the losing ground level. Uses your position if yPos is not supplied.  |
+| /boost setstart &lt;game&gt; [world x y z]         | Set the start spawn position. Uses your position if world and coordinates are not supplied.|
+| /boost setlobby &lt;game&gt; [world x y z]         | Set the lobby spawn position. Uses your position if world and coordinates are not supplied.|
+| /boost setloss &lt;game&gt; [world x y z]          | Set the spawn position on losing. Uses your position if world and coordinates are not supplied.|
+| /boost setspread &lt;game&gt; &lt;spread&gt;        | Set the player spread at start.                                           |
+| /boost queue &lt;game&gt;            | Start queuing the named game.                                             |
+| /boost start &lt;game&gt;            | Force-start the named game.                                               |
+| /boost end *                   | Force-end all games.                                                      |
+| /boost end &lt;game&gt;              | Force-end the named game.                                                 |
+| /boost stop *                  | Force-stop all games without re-queuing.                                  |
+| /boost stop &lt;game&gt;             | Force-stop the game, no re-queuing.                                       |
+| /boost cleargames              | End and unload all games. Needs a reload after this.                      |
+| /boost delstats *              | Delete all game stats for all players.                                    |
+| /boost delstats                | Delete game stats for player.                                             |
+| /boost reload                  | End all games, reload config, and re-initialize.                          |
+| /boost build &lt;player&gt;          | Enable building for player (to modify arenas).                            |
+| /boost nobuild &lt;player&gt;        | Turn off building for player (to return to playing after building).       |
+| /boost on                      | Turn the Boost game and controls on.                                      |
+| /boost off                     | Turn the Boost game and controls off.                                     |
