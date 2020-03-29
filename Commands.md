@@ -3,9 +3,9 @@ The following commands can be used by regular players.
 | Command               | Result                               |
 |-----------------------|--------------------------------------|
 | /boost                | Display Boost command help           |
-| /boost join <game>    | Join the named game                  |
+| /boost join &lt;game&gt;    | Join the named game                  |
 | /boost leave          | Leave your current game              |
-| /boost stats <player> | Display game stats for player        |
+| /boost stats &lt;player&gt; | Display game stats for player        |
 | /boost top            | Display leader board                 |
 | /boost status         | Get a list of games and their status |
 
@@ -13,23 +13,23 @@ The following commands can be used by regular players.
 The following command can only be used by players with appropriate permission or server OP.
 | Command                        | Result                                                                   |
 |--------------------------------|--------------------------------------------------------------------------|
-| /boost creategame <game>       | Create a game configuration                                              |
-| /boost setground <game> [yPos] | Set the losing ground level. Uses your position if yPos is not supplied  |
-| /boost setstart <game>         | Set the start spawn position                                             |
-| /boost setlobby <game>         | Set the lobby spawn position                                             |
-| /boost setloss <game>          | Set the spawn position on losing                                         |
-| /boost setspread <game>        | Set the player spread at start                                           |
-| /boost queue <game>            | Start queuing the named game                                             |
-| /boost start <game>            | Force-start the named game                                               |
+| /boost creategame &lt;game&gt;       | Create a game configuration                                              |
+| /boost setground &lt;game&gt; [yPos] | Set the losing ground level. Uses your position if yPos is not supplied  |
+| /boost setstart &lt;game&gt;         | Set the start spawn position                                             |
+| /boost setlobby &lt;game&gt;         | Set the lobby spawn position                                             |
+| /boost setloss &lt;game&gt;          | Set the spawn position on losing                                         |
+| /boost setspread &lt;game&gt;        | Set the player spread at start                                           |
+| /boost queue &lt;game&gt;            | Start queuing the named game                                             |
+| /boost start &lt;game&gt;            | Force-start the named game                                               |
 | /boost end *                   | Force-end all games                                                      |
-| /boost end <game>              | Force-end the named game                                                 |
+| /boost end &lt;game&gt;              | Force-end the named game                                                 |
 | /boost stop *                  | Force-stop all games without re-queuing                                  |
-| /boost stop <game>             | Force-stop the game, no re-queuing                                       |
+| /boost stop &lt;game&gt;             | Force-stop the game, no re-queuing                                       |
 | /boost cleargames              | End and unload all games. Needs a reload after this                      |
 | /boost delstats *              | Delete all game stats for all players                                    |
 | /boost delstats                | Delete game stats for player                                             |
 | /boost reload                  | End all games, reload config, and re-initialise                          |
-| /boost build <player>          | Enable building for player (to modify arenas)                            |
-| /boost nobuild <player>        | Turn off building for player (to return to playing after building)       |
+| /boost build &lt;player&gt;          | Enable building for player (to modify arenas)                            |
+| /boost nobuild &lt;player&gt;        | Turn off building for player (to return to playing after building)       |
 | /boost on                      | Turn the Boost game and controls on                                      |
 | /boost off                     | Turn the Boost game and controls off                                     |
