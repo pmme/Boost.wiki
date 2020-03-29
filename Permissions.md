@@ -3,8 +3,8 @@ If you are not running a permissions plugin then permissions are granted by defa
 
 | Permission node | Granted permission|
 |-----------------|-------------------
-| boost.join      | Join a Boost game<br/>Default for all players|
-| boost.cmd       | Use Boost player commands<br/>Default for all players|
-| boost.status    | Use /boost status command<br/>Default for all players|
-| boost.admin     | Use Boost admin commands<br/>Default for only OP players|
-| boost.*         | Grant all Boost permissions<br/>Default for only OP players|
+| boost.join      | Join a Boost game.<br/>Granted to all players by default.|
+| boost.cmd       | Use Boost player commands.<br/>Granted to all players by default.|
+| boost.status    | Use /boost status command.<br/>Granted to all players by default.|
+| boost.admin     | Use Boost admin commands.<br/>Granted to only OP players by default.|
+| boost.*         | Grant all Boost permissions.<br/>Granted to only OP players by default.|
