@@ -14,6 +14,7 @@ The following command can only be used by players with appropriate permission or
 | Command                        | Result                                                                   |
 |--------------------------------|--------------------------------------------------------------------------|
 | /boost creategame &lt;game&gt;       | Create a game configuration.                                              |
+| /boost deletegame &lt;game&gt; confirm       | Delete a game configuration. Must end in 'confirm'.                                        |
 | /boost setground &lt;game&gt; [yPos] | Set the losing ground level. Uses your position if yPos is not supplied.  |
 | /boost setstart &lt;game&gt; [world x y z]         | Set the start spawn position. Uses your position if world and coordinates are not supplied.|
 | /boost setlobby &lt;game&gt; [world x y z]         | Set the lobby spawn position. Uses your position if world and coordinates are not supplied.|
@@ -29,6 +30,9 @@ The following command can only be used by players with appropriate permission or
 | /boost delstats *              | Delete all game stats for all players.                                    |
 | /boost delstats                | Delete game stats for player.                                             |
 | /boost reload                  | End all games, reload config, and re-initialize.                          |
+| /boost addgameworld &lt;world&gt;                  | Add a world to be managed by Boost.                          |
+| /boost removegameworld &lt;world&gt;                  | Remove world from Boost management. Returns to normal gamemode.|
+| /boost setmainlobby [world x y z] | Set the spawn point for the main lobby. Uses your position if world and coordinates are not supplied.|
 | /boost build &lt;player&gt;          | Enable building for player (to modify arenas).                            |
 | /boost nobuild &lt;player&gt;        | Turn off building for player (to return to playing after building).       |
 | /boost on                      | Turn the Boost game and controls on.                                      |
