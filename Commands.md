@@ -20,6 +20,9 @@ The following command can only be used by players with appropriate permission or
 | /boost setlobby &lt;game&gt; [world x y z]         | Set the lobby spawn position. Uses your position if world and coordinates are not supplied.|
 | /boost setloss &lt;game&gt; [world x y z]          | Set the spawn position on losing. Uses your position if world and coordinates are not supplied.|
 | /boost setspread &lt;game&gt; &lt;spread&gt;        | Set the player spread at start.                                           |
+| /boost setminplayers &lt;game&gt; &lt;min&gt;            | Set the minimum player count required to start the game.|
+| /boost setmaxplayers &lt;game&gt; &lt;max&gt;            | Set the maximum player count allowed in the game.|
+| /boost autoqueue &lt;game&gt; &lt;on/off&gt;            | Turn automatic queuing ON or OFF for the game.|
 | /boost queue &lt;game&gt;            | Start queuing the named game.                                             |
 | /boost start &lt;game&gt;            | Force-start the named game.                                               |
 | /boost end *                   | Force-end all games.                                                      |
@@ -28,12 +31,15 @@ The following command can only be used by players with appropriate permission or
 | /boost stop &lt;game&gt;             | Force-stop the game, no re-queuing.                                       |
 | /boost cleargames              | End and unload all games. Needs a reload after this.                      |
 | /boost delstats *              | Delete all game stats for all players.                                    |
-| /boost delstats                | Delete game stats for player.                                             |
+| /boost delstats &lt;player&gt; | Delete game stats for player.                                             |
 | /boost reload                  | End all games, reload config, and re-initialize.                          |
 | /boost addgameworld &lt;world&gt;                  | Add a world to be managed by Boost.                          |
 | /boost removegameworld &lt;world&gt;                  | Remove world from Boost management. Returns to normal gamemode.|
 | /boost setmainlobby [world x y z] | Set the spawn point for the main lobby. Uses your position if world and coordinates are not supplied.|
-| /boost build &lt;player&gt;          | Enable building for player (to modify arenas).                            |
-| /boost nobuild &lt;player&gt;        | Turn off building for player (to return to playing after building).       |
+| /boost build [player]          | Enable building for player or self (to modify arenas).                            |
+| /boost nobuild [player]        | Turn off building for player or self (to return to playing after building).       |
 | /boost on                      | Turn the Boost game and controls on.                                      |
 | /boost off                     | Turn the Boost game and controls off.                                     |
+
+Parameters enclosed in &lt; &gt; are required.
+Parameters enclosed in [ ] are optional.
