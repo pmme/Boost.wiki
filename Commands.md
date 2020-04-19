@@ -1,4 +1,4 @@
-Boost provides tab-complete to help with command entry, showing relevant completion for each parameter be that a command, a game name or a player name.
+Boost provides tab-complete to help with command entry, showing relevant suggestions for each parameter be that a command, a game name or a player name.
 
 # Player commands
 The following commands can be used by regular players.
