@@ -9,6 +9,7 @@ The following commands can be used by regular players.
 | /boost leave          | Leave your current game              |
 | /boost stats &lt;player&gt; | Display game stats for player        |
 | /boost top            | Display leader board                 |
+| /boost top &lt;Daily/Weekly/Monthly&gt;| Display periodic leader board|
 | /boost status         | Get a list of games and their status |
 
 # Admin commands
