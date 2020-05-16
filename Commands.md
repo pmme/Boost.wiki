@@ -16,8 +16,10 @@ The following commands can be used by regular players.
 The following command can only be used by players with appropriate permission or server OP.
 | Command                        | Result                                                                   |
 |--------------------------------|--------------------------------------------------------------------------|
+| /boost language &lt;lang code&gt; | Set and load another supported language by a 2-character language prefix. |
 | /boost creategame &lt;game&gt;                          | Create a game configuration.                                              |
 | /boost deletegame &lt;game&gt; confirm                  | Delete a game configuration. Must end in 'confirm'.                                        |
+| /boost showgameconfig &lt;game&gt; | Show the game configuration values from the config file in the game chat. |
 | /boost setdisplayname &lt;game&gt; &lt;display name&gt; | Set a display name for the game. Use & prefix for formats and colours.|
 | /boost setground &lt;game&gt; [yPos]                    | Set the losing ground level. Uses your position if yPos is not supplied.  |
 | /boost setstart &lt;game&gt; [world x y z]              | Set the start spawn position. Uses your position if world and coordinates are not supplied.|
@@ -30,6 +32,7 @@ The following command can only be used by players with appropriate permission or
 | /boost setcountdown &lt;game&gt; &lt;time&gt;           | Set the queuing countdown before the game starts in seconds.|
 | /boost setannouncement &lt;game&gt; &lt;time&gt;        | Set the time period between announcements of the current countdown.|
 | /boost queue &lt;game&gt;                               | Start queuing the named game.                                             |
+| /boost queue *                                          | Start all games queuing. |
 | /boost start &lt;game&gt;                               | Force-start the named game.                                               |
 | /boost end *                                            | Force-end all games.                                                      |
 | /boost end &lt;game&gt;                                 | Force-end the named game.                                                 |
