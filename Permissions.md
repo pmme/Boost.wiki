@@ -8,3 +8,4 @@ If you are not running a permissions plugin then permissions are granted by defa
 | boost.status    | Use /boost status command.<br/>Granted to all players by default.|
 | boost.admin     | Use Boost admin commands.<br/>Granted to only OP players by default.|
 | boost.*         | Grant all Boost permissions.<br/>Granted to only OP players by default.|
+| boost.stick.&lt;stick name&gt; | Permission to use the named Boost stick if not using random.<br/>Must be set by a permissions manager. |
