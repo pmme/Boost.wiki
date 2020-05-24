@@ -1,5 +1,4 @@
-# [messages.yml](https://github.com/pmme/Boost/blob/master/src/messages.yml)
-Click the filename above to see the default contents.
+## Click [messages.yml](https://github.com/pmme/Boost/blob/master/src/messages.yml) to see the default contents.
 
 The text in this file can be modified, coloured and formatted as you require. It can also be translated into another language. Messages can contain colour and text formatting with the `&` prefix.
 
