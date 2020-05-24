@@ -87,7 +87,7 @@ games:
 |`countdown_announce_time:` | Time period where Boost will announce the remaining time until the game starts, e.g. set 10 to announce every 10 seconds. |
 |`auto_queue:` | Set `true` to enable the game to automatically start queuing, which means it will accept players. This is the normal setting. Set to `false` to prevent automatic queuing and starting, which is useful while building and configuring the game arena. |
 |`game_start:` | World name and coordinates for the position to teleport players when the game starts. The Y coordinate for this start position must be higher than the `ground` setting above. |
-|`spread:`     | Radius to disperse players around the `game_start` position. `spread` applies only to the game start setting. |
+|`spread:`     | Radius to disperse players around the `game_start:` position. `spread:` applies only to the game start setting. |
 |`game_loss:`  | World name, coordinates and facing direction for the position to teleport players when they lose a game but the game is yet to finish. From here players can view the remainder of the game. |
 |`game_lobby:` | World name, coordinates and facing direction for the position to teleport players when they join a game that is queuing. |
 
