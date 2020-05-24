@@ -1,7 +1,4 @@
-The following describes each Boost configuration setting.
-
-# [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml)
-Click the filename above to see the default contents.
+## Click [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml) to see the default contents.
 
 ### Languages
 Boost comes with multiple languages. You can add your own by providing files with a prefix and adding the prefix to `languages:`.
