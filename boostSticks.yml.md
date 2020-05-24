@@ -34,3 +34,19 @@ Each Boost stick has the following configuration nodes.
 |`name:`             | Display name for the stick. You can include colour and formatting codes, and use any name you like. |
 |`item:`             | Material name for the item or tool to use as this Boost stick. You can try any value from the [Material enum](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html). However, some item types may not support clicking in air. |
 |`lore:`             | Multi-line text block for the descriptive text that appears when you hover over the stick in your inventory. |
+
+
+For example, the following is the configuration block for a Boost stick that will be called "Stone Stomper" in game.  
+```
+    stone:
+      name: '&7Stone Stomper'
+      item: 'STONE_HOE'
+      lore:
+      - '&5Boost Stick'
+      - '&7Right click to boost players'
+```
+The configuration node is `stone:`, which is what you would use to set it as the default or to set permission to use it. The item is a stone hoe. The descriptive text when hovering over the stick would read:
+```
+Boost Stick
+Right click to boost players
+```
