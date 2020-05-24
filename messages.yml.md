@@ -1,5 +1,7 @@
 ## Click [messages.yml](https://github.com/pmme/Boost/blob/master/src/messages.yml) to see the default contents.
 
+If you are using another language then you should use a file beginning with a two-character prefix for that language, for example [cn_messages.yml](https://github.com/pmme/Boost/blob/master/src/cn_messages.yml) for Chinese. The language prefix is registered in the [`languages:`](https://github.com/pmme/Boost/wiki/config.yml#languages) setting in [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml).
+
 The text in this file can be modified, coloured and formatted as you require. It can also be translated into another language. Messages can contain colour and text formatting with the `&` prefix.
 
 Do not modify any text between % characters. These are place holders for values displayed in messages such as a game name, player name or other value. Only the place holders in the default messages will be expected and replaced. You cannot add a place holder to a message if the default for that message does not use that place holder. You can move a place holder to any position in the line or even omit it entirely.
@@ -74,7 +76,3 @@ signs:
   monthly: 'Monthly'
   total: 'All time'
 ```
-
-
-
-
