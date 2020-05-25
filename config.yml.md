@@ -64,9 +64,6 @@ You can choose from any of the standard game modes for the three play-states whe
 
 ## Games
 The following sections are in [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml) and relate to Boost game arena configuration. Boost supports multiple game arenas. All games are listed under the main node `games:` with each having its own configuration node with any name you choose to use. 
-
-NOTE: The display name for a game must match the configuration node but may include colour and format codes around or within that name. The two must match if the colour and format codes were stripped away.
- 
 For example:
 ```
 games:
@@ -75,6 +72,9 @@ games:
   Arena2:
     ... configuration for the second game arena.
 ```
+
+NOTE: The text in the display name (see `name:`) for a game must match the configuration node for that game but may include colour and format codes around or within that name. The two must match if the colour and format codes are stripped away.
+
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
 |`name:` | Coloured and formatted name to show for this game. Must match the node name under `games:` if the format codes were stripped away. |
@@ -89,3 +89,4 @@ games:
 |`spread:`     | Radius to disperse players around the `game_start:` position. `spread:` applies only to the game start setting. |
 |`game_loss:`  | World name, coordinates and facing direction for the position to teleport players when they lose a game but the game is yet to finish. From here players can view the remainder of the game. |
 |`game_lobby:` | World name, coordinates and facing direction for the position to teleport players when they join a game that is queuing. |
+
