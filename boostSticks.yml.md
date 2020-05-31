@@ -6,10 +6,15 @@ Boost sticks are the item or tool that you hold that enables the click action in
 
 `random:`  
 Set `true` to give each player any one of the Boost sticks by random choice by the game.  
-Set `false` to give a player the best Boost stick they have permission to get using the [`boost.stick.<stick name>` permission](https://github.com/pmme/Boost/wiki/Permissions). Boost sticks later in the file are considered "better" when choosing by permission.
+Set `false` to give a player the Boost sticks they have permission to get using the [`boost.stick.<stick name>` permission](https://github.com/pmme/Boost/wiki/Permissions). 
 
 `default:`  
 Set to the name of the default Boost stick to give a player when they don't have any specific `boost.stick.` permission and `random:` is set to `false`. The value must match one of the nodes under `stick_types:`. `default:` will usually be set to the first in the list under `stick_types:` since later sticks are considered better when checking permissions.
+
+`give_only_best:`
+When `random` is set to false and players are given Boost sticks by permission, this option determines if they are given only their 'best' stick or all of sticks that they have permission to get. Boost sticks later in the file are considered "better" when choosing by permission.
+Set `true` to give only a player's best stick.
+Set `false` to give a player all sticks that they have permission to get.
 
 `stick_types:`  
 The various Boost sticks are configured under the `stick_types:` node. Each has a configuration node of its own. In the default file, the first is `wood:`. You can have as many Boost stick configuration entries as you want and you can use any configuration node name for each.
