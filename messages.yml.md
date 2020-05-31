@@ -43,7 +43,9 @@ The upper part of [messages.yml](https://github.com/pmme/Boost/blob/master/src/m
 |`page1:`, `page2:`, ... | Multi-line text block containing a page of text for the book. You can include as many pages as you require. The `pageN:` configuration nodes must be numbered contiguously and in order. |
 
 ### Sign text
-Boost responds to clicking on signs for various actions such as joining a game or displaying the leader board. The action depends on the text on the sign. The text must match the configuration values under the configuration node `signs:` or the sign click will be ignored. Formatting and letter-case differences in the signs in game are ignored when looking for a match to the signs configuration.
+Boost responds to clicking on signs for various actions such as joining a game or displaying the leader board. The action depends on the text on the sign. The text must match the configuration values under the configuration node `signs:` or the sign click will be ignored. 
+
+Formatting and letter-case differences in the signs in game are ignored when looking for a match to the signs configuration.
 
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
@@ -65,14 +67,23 @@ The following pictures show examples of the signs using the configuration below 
 
 ```
 signs:
-  title: '[Boost]'
-  join: 'Click to join'
-  leave: 'Click to leave'
-  status: 'Click for status'
-  stats: 'Your stats'
-  top: 'Leader board'
-  daily: 'Daily'
-  weekly: 'Weekly'
-  monthly: 'Monthly'
+  title: '&5&l[Boost]'
+  join: '&fClick to join'
+  leave: '&fClick to leave'
+  status: '&fClick for status'
+  stats: '&fYour stats'
+  top: '&fLeader board'
+  daily: '&fDaily'
+  weekly: '&fWeekly'
+  monthly: '&fMonthly'
   total: 'All time'
 ```
+
+Boost signs are easy to create with the `/boost setsign` [command](https://github.com/pmme/Boost/wiki/Commands). Face a sign and use the sign type from the list above. For signs that require a game name or time period, add that after the sign type.
+
+For example
+* `\boost setsign stats` to create a sign to show a player's game statistics.
+* `\boost setsign join Arena1` to create a join sign for a game named Arena1.
+* `\boost setsign top weekly` to create a weekly leader board sign.
+
+Sign text will be formatted and colored as specified in the entries in the `signs:` configuration section of messages.yml.
