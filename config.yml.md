@@ -43,6 +43,7 @@ Upon joining a Boost world or server, players are teleported to the main lobby.
 Set the sounds made for specific events or actions in Boost.
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
+|`world_sound_range:`| Range in blocks that some sounds played in the world can be heard.|
 |`tick:`    | Clock tick during the final 5 seconds before a game starts. |
 |`join:`    | Joining a game while it is queuing. |
 |`leave:`   | Leaving a game. |
@@ -55,12 +56,21 @@ Set the sounds made for specific events or actions in Boost.
 |`leader:`  | When you click the leader board sign. |
 
 ### Game mode
-You can choose from any of the standard game modes for the three play-states when in Boost.
+You can choose from any of the standard game modes for the play-states when in Boost.
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
 |`playing:` | While playing a game. |
 |`lost:`    | When you have lost your game but the game is yet to finish. |
 |`lobby:`   | When you join the Boost world or server, or return to the main lobby after a game. |
+|`build:`   | When an admin switches to build mode with `/boost build`.|
+
+### Lobby behaviour
+You can choose whether players can boost themselves in a game lobby while it's queuing, i.e. while they are waiting for their game to start. Players can still only boost other players once the game starts. 
+
+This is a good way for players to practice boosting themselves between platforms if you provide them in your game lobby. You could even provide the ever popular lobby parkour but in this case a long jump 'Boost parkour'.
+| Configuration node | Meaning                                        |
+|--------------------|------------------------------------------------|
+|`boost_while_queuing:` | Set `true` to allow boost jumping in the game queuing lobby. |
 
 ## Games
 The following sections are in [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml) and relate to Boost game arena configuration. Boost supports multiple game arenas. All games are listed under the main node `games:` with each having its own configuration node with any name you choose to use. 
