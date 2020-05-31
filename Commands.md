@@ -31,6 +31,7 @@ The following command can only be used by players with appropriate permission or
 | /boost autoqueue &lt;game&gt; &lt;on/off&gt;            | Turn automatic queuing ON or OFF for the game.|
 | /boost setcountdown &lt;game&gt; &lt;time&gt;           | Set the queuing countdown before the game starts in seconds.|
 | /boost setannouncement &lt;game&gt; &lt;time&gt;        | Set the time period between announcements of the current countdown.|
+| /boost togglelobbyboost                                 | Toggle the ability for players to Boost themselves in a game lobby.|
 | /boost queue &lt;game&gt;                               | Start queuing the named game.                                             |
 | /boost queue *                                          | Start all games queuing. |
 | /boost start &lt;game&gt;                               | Force-start the named game.                                               |
@@ -44,6 +45,7 @@ The following command can only be used by players with appropriate permission or
 | /boost addgameworld &lt;world&gt;                       | Add a world to be managed by Boost.                          |
 | /boost removegameworld &lt;world&gt;                    | Remove world from Boost management. Returns to normal gamemode.|
 | /boost setmainlobby [world x y z]                       | Set the spawn point for the main lobby. Uses your position if world and coordinates are not supplied.|
+| /boost setsign [cmd] [option/game]                      | Set the Boost command text on the [sign](https://github.com/pmme/Boost/wiki/messages.yml#sign-text) you are looking at.|
 | /boost build [player]                                   | Enable building for player or self (to modify arenas).                            |
 | /boost nobuild [player]                                 | Turn off building for player or self (to return to playing after building).       |
 | /boost on                                               | Turn the Boost game and controls on.                                      |
