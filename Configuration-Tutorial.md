@@ -1,0 +1,1 @@
+The following page describes the complete sequence to install Boost, configure a game arena and set the game running.
