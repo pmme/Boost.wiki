@@ -17,7 +17,7 @@ The following command can only be used by players with appropriate permission or
 | Command                        | Result                                                                   |
 |--------------------------------|--------------------------------------------------------------------------|
 | /boost language &lt;lang code&gt; | Set and load another supported language by a 2-character language prefix. |
-| /boost creategame &lt;game&gt;                          | Create a game configuration.                                              |
+| /boost creategame &lt;game&gt;                          | Create a game configuration. At this point the game is is not ready but its main configuration is created.|
 | /boost deletegame &lt;game&gt; confirm                  | Delete a game configuration. Must end in 'confirm'.                                        |
 | /boost showgameconfig &lt;game&gt; | Show the game configuration values from the config file in the game chat. |
 | /boost setdisplayname &lt;game&gt; &lt;display name&gt; | Set a display name for the game. Use & prefix for formats and colours.|
