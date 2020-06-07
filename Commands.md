@@ -14,12 +14,25 @@ The following commands can be used by regular players.
 
 # Admin commands
 The following command can only be used by players with appropriate permission or server OP.
+
+## General configuration
 | Command                        | Result                                                                   |
 |--------------------------------|--------------------------------------------------------------------------|
 | /boost language &lt;lang code&gt; | Set and load another supported language by a 2-character language prefix. |
+| /boost on                                               | Turn the Boost game and controls on.                                      |
+| /boost off                                              | Turn the Boost game and controls off.                                     |
+| /boost reload                                           | End all games, reload config, and re-initialize.                          |
+| /boost addgameworld &lt;world&gt;                       | Add a world to be managed by Boost.                          |
+| /boost removegameworld &lt;world&gt;                    | Remove world from Boost management. Returns to normal gamemode.|
+| /boost setmainlobby [world x y z]                       | Set the spawn point for the main lobby. Uses your position if world and coordinates are not supplied.|
+| /boost setsign [cmd] [option/game]                      | Set the [Boost command text](https://github.com/pmme/Boost/wiki/messages.yml#sign-text) on the [sign](https://github.com/pmme/Boost/wiki/messages.yml#sign-text) you are looking at.|
+| /boost togglelobbyboost                                 | Toggle the ability for players to Boost themselves in a game lobby.|
+
+## Game-specific configuration
+| Command                        | Result                                                                   |
+|--------------------------------|--------------------------------------------------------------------------|
 | /boost creategame &lt;game&gt;                          | Create a game configuration. At this point the game is is not ready but its main configuration is created.|
 | /boost deletegame &lt;game&gt; confirm                  | Delete a game configuration. Must end in 'confirm'.                                        |
-| /boost showgameconfig &lt;game&gt; | Show the game configuration values from the config file in the game chat. |
 | /boost setdisplayname &lt;game&gt; &lt;display name&gt; | Set a display name for the game. Use & prefix for formats and colours.|
 | /boost setground &lt;game&gt; [yPos]                    | Set the losing ground level. Uses your position if yPos is not supplied.  |
 | /boost setstart &lt;game&gt; [world x y z]              | Set the start spawn position. Uses your position if world and coordinates are not supplied.|
@@ -28,10 +41,14 @@ The following command can only be used by players with appropriate permission or
 | /boost setspread &lt;game&gt; &lt;spread&gt;            | Set the player spread at start.                                           |
 | /boost setminplayers &lt;game&gt; &lt;min&gt;           | Set the minimum player count required to start the game.|
 | /boost setmaxplayers &lt;game&gt; &lt;max&gt;           | Set the maximum player count allowed in the game.|
-| /boost autoqueue &lt;game&gt; &lt;on/off&gt;            | Turn automatic queuing ON or OFF for the game.|
 | /boost setcountdown &lt;game&gt; &lt;time&gt;           | Set the queuing countdown before the game starts in seconds.|
 | /boost setannouncement &lt;game&gt; &lt;time&gt;        | Set the time period between announcements of the current countdown.|
-| /boost togglelobbyboost                                 | Toggle the ability for players to Boost themselves in a game lobby.|
+| /boost autoqueue &lt;game&gt; &lt;on/off&gt;            | Turn automatic queuing ON or OFF for the game. You should enable this once you have finished configuring this game and it's ready for players.|
+| /boost showgameconfig &lt;game&gt; | Show the game configuration values from the config file in the game chat. |
+
+## Game management
+| Command                        | Result                                                                   |
+|--------------------------------|--------------------------------------------------------------------------|
 | /boost queue &lt;game&gt;                               | Start queuing the named game.                                             |
 | /boost queue *                                          | Start all games queuing. |
 | /boost start &lt;game&gt;                               | Force-start the named game.                                               |
@@ -40,17 +57,14 @@ The following command can only be used by players with appropriate permission or
 | /boost stop *                                           | Force-stop all games without re-queuing.                                  |
 | /boost stop &lt;game&gt;                                | Force-stop the game, no re-queuing.                                       |
 | /boost cleargames                                       | End and unload all games. Needs a reload after this.                      |
+
+## Player and statistics management
+| Command                        | Result                                                                   |
+|--------------------------------|--------------------------------------------------------------------------|
 | /boost delstats *                                       | Delete all game stats for all players.                                    |
 | /boost delstats &lt;player&gt;                          | Delete game stats for player.                                             |
-| /boost addgameworld &lt;world&gt;                       | Add a world to be managed by Boost.                          |
-| /boost removegameworld &lt;world&gt;                    | Remove world from Boost management. Returns to normal gamemode.|
-| /boost setmainlobby [world x y z]                       | Set the spawn point for the main lobby. Uses your position if world and coordinates are not supplied.|
-| /boost setsign [cmd] [option/game]                      | Set the Boost command text on the [sign](https://github.com/pmme/Boost/wiki/messages.yml#sign-text) you are looking at.|
 | /boost build [player]                                   | Enable building for player or self (to modify arenas).                            |
 | /boost nobuild [player]                                 | Turn off building for player or self (to return to playing after building).       |
-| /boost on                                               | Turn the Boost game and controls on.                                      |
-| /boost off                                              | Turn the Boost game and controls off.                                     |
-| /boost reload                                           | End all games, reload config, and re-initialize.                          |
 
 Parameters enclosed in &lt; &gt; are required.
 Parameters enclosed in [ ] are optional.
