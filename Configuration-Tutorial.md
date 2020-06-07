@@ -8,6 +8,8 @@ The following page describes the complete sequence to install Boost, configure a
 
 Boost will create a sub-directory `boost` under `plugins` and create its initial configuration files in that `plugins/boost` sub-directory.
 
+Boost has [permissions that you can assign](https://github.com/pmme/Boost/wiki/Permissions) but initially you may not need to. All server-OP players will be able to run any Boost configuration commands. Any regular, non-OP, players will be able to use any Boost player commands (join and leave games, and query player statistics).
+
 # Language
 
 Boost can switch languages in game. You can also add translation into your own language.
