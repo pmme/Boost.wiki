@@ -25,12 +25,18 @@ You can instead have a single server with a normal world (e.g. survival) and kee
 * Run `/boost addgameworld boostgame`.
 * If you make a typo or add the wrong world, use `/boost removegameworld <world>` to remove the unwanted world name.
 
+You will need to build otherwise interact with the world normally but in normal operation Boost actively stops modification of the world. At this point it is easiest to disable Boost. All configuration commands will remain active even with Boost disabled but it will stop blocking your ability to build and it will stop attempting to teleport you to any pre-set lobby location.
+
+* Run `/boost off`.
+
 # Main Lobby
 
 Since Boost can support multiple game arenas, you need a main lobby. Upon joining the Boost game world (or server) players will be teleported to the main lobby. I recommend that whatever you build for your main lobby, players should not be able to escape into any individual game lobbies.
 
 * Stand in your main lobby area at the point where you want players to appear when they join the Boost world or server.
 * Run `/boost setmainlobby`.
+
+You can re-run this command to change the main lobby spawn point.
 
 # Game
 
