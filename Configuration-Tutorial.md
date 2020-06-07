@@ -25,18 +25,24 @@ You can instead have a single server with one or more normal worlds (e.g. surviv
 * Run `/boost addgameworld boostgame`.
 * If you make a typo or add the wrong world, use `/boost removegameworld xx`, replacing `xx` with the unwanted world name that you want to remove.
 
-You will need to build otherwise interact with the world normally but in normal operation Boost actively stops modification of the world. At this point it is easiest to disable Boost. All configuration commands will remain active even with Boost disabled but it will stop blocking your ability to build and it will stop attempting to teleport you to any pre-set lobby location.
+You will need to build and otherwise interact with the world normally to set up game arenas, but in normal operation Boost actively stops modification of the world. At this point it is easiest to disable Boost. All configuration commands will remain active even with Boost disabled but it will stop blocking your ability to build and it will stop attempting to teleport you to any pre-set lobby location.
 
 * Run `/boost off`.
 
 # Main Lobby
 
-Since Boost can support multiple game arenas, you need a main lobby. Upon joining the Boost game world (or server) players will be teleported to the main lobby. I recommend that whatever you build for your main lobby, players should not be able to escape into any individual game lobbies.
+Since Boost can support multiple game arenas, you need a main lobby. Upon joining the Boost game world (or server) players will be teleported to the main lobby.
 
 * Stand in your main lobby area at the point where you want players to appear when they join the Boost world or server.
 * Run `/boost setmainlobby`.
 
-You can re-run this command to change the main lobby spawn point.
+You can re-run this command to change the main lobby spawn point in the future if necessary.
+
+# Game Arenas and Lobbies
+
+Each Boost game requires a game arena where the game will be played and may have a queuing lobby where players who have joined the game wait for the game to start. Boost supports multiple simultaneous games, each with their own game arena.
+
+The function of a game's queuing lobby is to visibly separate those players that have joined a game that is queuing to start. However, this is an option not a requirement. You are free to use one lobby build for both the main lobby and the game queuing lobby.
 
 # Game
 
@@ -45,11 +51,3 @@ You can re-run this command to change the main lobby spawn point.
 # Boost Sticks
 
 # Permissions
-
-# Adding a translation
-You can translate Boost to a language that's not provided.
-* Create copies of the English files with a suitable prefix code, e.g. `cn` is for Chinese and `cn_messages.yml` is `messages.yml` in Chinese.
-* Edit [config.yml](https://github.com/pmme/Boost/wiki/config.yml) and add your new language prefix to the `languages:` node.
-* Open the files in a text editor and change any text after the `:`, e.g. in `enabled: "Boost enabled"` you can change the text `"Boost enabled"` but you cannot change `enabled:` which is the setting name. Also do not change placeholders, which are text surrounded by `%`, e.g. in `player_lost: "%player%&r&5 is out!"` you cannot change `%player%`. 
-* Reload Boost if it's running.
-* Use `/boost language` followed by your new language code to load your new files.
