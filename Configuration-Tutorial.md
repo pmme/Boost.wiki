@@ -55,7 +55,7 @@ For an initial try at a game arena I suggest creating three or more platforms fl
 * If they are arranged vertically, make sure that they are not exactly aligned with each other when looking from the top. Generally you will want sometimes to be able to land on a lower platform when boosted off a higher platform. A reasonable vertical spacing is 10-16 blocks apart vertically.
 * If they are arranged horizontally, a reasonable spacing is probably 10 blocks apart horizontally.
 
-It is not necessary to enclose the game arena in a box. A Boost game arena has a start spawn point and a losing ground level. There is no enclosing box to define. Arenas can be as large as you want. You will want to ensure that players cannot jump to any place where they can safely remain above the losing ground level and never get out, for example escaping back into a lobby.
+It is not necessary to enclose the game arena in a box. A Boost game arena has a start spawn point and a losing ground level. There is no horizontal limit that you need to define. Arenas can be as large as you want. You will want to ensure that players cannot jump to any place where they can safely remain above the losing ground level and never get out, for example escaping back into a lobby.
 
 # Creating a Game
 The following steps will create a game configuration.
