@@ -61,7 +61,7 @@ It is not necessary to enclose the game arena in a box. A Boost game arena has a
 The following steps will create a game configuration.
 * Choose a name for your Boost game. For this example I will use "Boost1". Wherever you see "Boost1" in the commands below, you can substitute your chosen game name if it is different.
 * Run `/boost creategame Boost1` to create the game "Boost1".
-  Ths creates the initial configuration node for the game with a few default settings. The game is not ready to play at this point and players will not be able to join it even if there are other games already created that they can join.
+  This creates the initial configuration node for the game with a few default settings. The game is not ready to play at this point and players will not be able to join it even if there are other games already created that they can join.
 * Move to the point in the game's queuing lobby where you want players to be teleported when they join the game before it starts. As noted above, this could also be in your main lobby.
 * Run `/boost setlobby Boost1`.
 * Move to the point in the game's arena where you want players to spawn when the game starts. If you have made a vertical arrangement of platforms then probably the best initial choice is the top platform.
@@ -88,7 +88,7 @@ Boost can use sign clicks to join and leave games, and to query the leader board
 * In the main lobby, place a sign to fetch the overall leader board and run `/boost setsign top`.
 * In the main lobby, place a sign to fetch the weekly leader board and run `/boost setsign top weekly`.
 
-If you have one sign above another on a wall, I have found you need to look about where the sign post would be if it were a freestanding sign, rather than directly at the sign. If the signs are all at one level then it just works.
+If you have one sign above another on a wall, I have found you need to look about where the sign post would be if it were a free standing sign, rather than directly at the sign. If the signs are all at one level then it just works.
 
 At this point you may still be in build mode and Boost will not allow you to use the signs or join games.
 * Run `/boost nobuild` to exit build mode.
@@ -103,13 +103,3 @@ If you are attempting to test an arena by yourself, you will need to set the min
 # Boost Sticks
 
 # Permissions
-
-# Adding a translation
-
-You can translate Boost to a language that's not provided.
-
-* Create copies of the English files with a suitable prefix code, e.g. `cn` is for Chinese and `cn_messages.yml` is `messages.yml` in Chinese.
-* Edit [config.yml](https://github.com/pmme/Boost/wiki/config.yml) and add your new language prefix to the `languages:` node.
-* Open the files in a text editor and change any text after the `:`, e.g. in `enabled: "Boost enabled"` you can change the text `"Boost enabled"` but you cannot change `enabled:` which is the setting name. Also do not change placeholders, which are text surrounded by `%`, e.g. in `player_lost: "%player%&r&5 is out!"` you cannot change `%player%`. 
-* Reload Boost if it's running.
-* Use `/boost language` followed by your new language code to load your new files.
