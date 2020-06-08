@@ -51,7 +51,7 @@ For an initial try at a game arena I suggest creating three or more platforms fl
 
 It is not necessary to enclose the game arena in a box. A Boost game arena has a start spawn point and a losing ground level. There is no enclosing box to define. Arenas can be as large as you want. You will want to ensure that players cannot jump to any place where they can safely remain above the losing ground level and never get out, for example escaping back into a lobby.
 
-# Game
+# Creating a Game
 The following steps will create a game configuration.
 * Choose a name for your Boost game. For this example I will use "Boost1". Wherever you see "Boost1" in the commands below, you can substitute your chosen game name if it is different.
 * Run `/boost creategame Boost1` to create the game "Boost1".
@@ -76,6 +76,15 @@ At this point your game is still not queuing, so players cannot join. This is in
 * When your game is properly ready, you should run `/boost autoqueue Boost1 on`. This will enable automatic queuing for your game. This means that it will start queuing when the server is started and it will start queuing again immediately that a game finishes.
 
 # Signs
+Boost can use sign clicks to join and leave games, and to query the leader board and a player's own game statistics. Sign clicks are recognised based on the text on the sign. Boost sign configuration commands will set the text on the signs correctly for each of the sign click functions.
+
+* In the main lobby, place a sign that you want players to click to join the example game "Boost1".
+* Face the sign and run `/boost setsign join Boost1`. The sign should be given three lines of text: "[Boost]", "Click to join" and "Boost1".
+* In the queuing lobby for the game Boost1, place a sign that you want players to click to leave the game before it starts.
+* Face the sign and run `/boost setsign leave`.
+* In the main lobby, place a sign for players to see their game statistics and run `/boost setsign stats`.
+* In the main lobby, place a sign to fetch the overall leader board and run `/boost setsign top`.
+* In the main lobby, place a sign to fetch the weekly leader board and run `/boost setsign top weekly`.
 
 # Boost Sticks
 
