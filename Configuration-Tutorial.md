@@ -9,6 +9,10 @@ Boost will create a sub-directory `boost` under `plugins` and create its initial
 
 Boost has [permissions that you can assign](https://github.com/pmme/Boost/wiki/Permissions) but initially you may not need to. All server-OP players will be able to run any Boost configuration commands. Any regular, non-OP, players will be able to use any Boost player commands (join and leave games, and query player statistics).
 
+You will need to build and otherwise interact with the world normally to set up game arenas, but in normal operation Boost actively stops modification of the world. At this point it is easiest to disable Boost. All configuration commands will remain active even with Boost disabled but it will stop blocking your ability to build and it will stop attempting to teleport you to any pre-set lobby location.
+
+* Run `/boost off`.
+
 # Language
 Boost can switch languages in game. You can also add translation into your own language.
 * You can switch language in game by using `/boost language xx`, replacing `xx` with the code of the language you want to use, e.g. `/boost language cn` to switch to Chinese. 
@@ -24,10 +28,6 @@ You can instead have a single server with one or more normal worlds (e.g. surviv
 * Run `/boost addgameworld boostgame`.
 * If you make a typo or add the wrong world, use `/boost removegameworld xx`, replacing `xx` with the unwanted world name that you want to remove.
 
-You will need to build and otherwise interact with the world normally to set up game arenas, but in normal operation Boost actively stops modification of the world. At this point it is easiest to disable Boost. All configuration commands will remain active even with Boost disabled but it will stop blocking your ability to build and it will stop attempting to teleport you to any pre-set lobby location.
-
-* Run `/boost off`.
-
 # Game Arenas and Lobbies
 Each Boost game requires a game arena where the game will be played and may have a queuing lobby where players who have joined the game wait for the game to start. Boost supports multiple simultaneous games, each with their own game arena.
 
@@ -38,6 +38,12 @@ Since Boost can support multiple game arenas, you need a main lobby. Upon joinin
 * Run `/boost setmainlobby`.
 
 You can re-run this command to change the main lobby spawn point in the future if necessary.
+
+Now that you have specified the world in which Boost should run and set a main lobby spawn point, you can re-enable Boost if you want to.
+* Run `/boost on`.
+
+The next steps may involve building if you do not have pre-built lobbies and arenas.
+* Run `/boost build` to enter "build" mode. This will set you into creative mode and allow you to remove and place blocks.
 
 ## Queuing Lobby
 The function of a game's queuing lobby is to visibly separate those players that have joined a game that is queuing to start. However, this is an option not a requirement. You are free to use the same lobby for both the main lobby and the game queuing lobby. Note that you have the option to enable players to practice boosting themselves while queuing for a game, so a game queuing lobby may need to be more enclosed to prevent players escaping into other areas.
@@ -65,8 +71,8 @@ The following steps will create a game configuration.
 * Run `/boost setspread 4` where `4` can be any measurement that suits your start platform.
 * Move to the point where you want players who lose to spawn in spectator mode for the remainder of the game.
 * Run `/boost setloss Boost1`.
-* Drop to the ground under your platforms. If you have built in a void world, fly down to a point under the platforms.
-* Run `/boost setground Boost1`.
+* Drop to the ground under your platforms. If you have built in a void world, fly down to a point under the platforms. 
+* Run `/boost setground Boost1`. This is setting the "ground" level at which a falling player is considered to have lost and is then out of that game.
 
 Your game now has a basic configuration ready for play. There are some defaults that you can change later such as minimum players to start, countdown time to start, coloured display name.
 * Run `/boost showgameconfig Boost1` to display the current configuration of your game in chat.
@@ -83,6 +89,9 @@ Boost can use sign clicks to join and leave games, and to query the leader board
 * In the main lobby, place a sign to fetch the weekly leader board and run `/boost setsign top weekly`.
 
 If you have one sign above another on a wall, I have found you need to look about where the sign post would be if it were a freestanding sign, rather than directly at the sign. If the signs are all at one level then it just works.
+
+At this point you may still be in build mode and Boost will not allow you to use the signs or join games.
+* Run `/boost nobuild` to exit build mode.
 
 # Open the Game to Players
 At this point your game is still not queuing, so players cannot join. This is intentional to protect new games so that you can build without players joining the half-built game.
