@@ -1,7 +1,6 @@
 The following page describes the complete sequence to install Boost, configure a game arena and set the game running.
 
 # Installation
-
 * Download the Boost jar file from its [Spigot page](https://www.spigotmc.org/resources/boost-unique-new-minigame-1-12-1-15.75950/).
 * Place the jar file into the `plugins` sub-directory of your Spigot or Paper server.
 * Start or re-start your server.
@@ -11,13 +10,11 @@ Boost will create a sub-directory `boost` under `plugins` and create its initial
 Boost has [permissions that you can assign](https://github.com/pmme/Boost/wiki/Permissions) but initially you may not need to. All server-OP players will be able to run any Boost configuration commands. Any regular, non-OP, players will be able to use any Boost player commands (join and leave games, and query player statistics).
 
 # Language
-
 Boost can switch languages in game. You can also add translation into your own language.
 * You can switch language in game by using `/boost language xx`, replacing `xx` with the code of the language you want to use, e.g. `/boost language cn` to switch to Chinese. 
 * `/boost language en` will switch back to English which uses the configuration files with no prefix.
 
 # Creating a Boost world
-
 In its initial configuration, Boost is active (and takes control of certain actions) in all worlds. This is suitable if you are running a server dedicated to Boost.
 
 You can instead have a single server with one or more normal worlds (e.g. survival) and keep Boost in its own world with the following procedure. In this case, Boost event handling and many commands work only in the world(s) designated as Boost worlds.
@@ -31,25 +28,65 @@ You will need to build and otherwise interact with the world normally to set up 
 
 * Run `/boost off`.
 
-# Main Lobby
+# Game Arenas and Lobbies
+Each Boost game requires a game arena where the game will be played and may have a queuing lobby where players who have joined the game wait for the game to start. Boost supports multiple simultaneous games, each with their own game arena.
 
+## Main Lobby
 Since Boost can support multiple game arenas, you need a main lobby. Upon joining the Boost game world (or server) players will be teleported to the main lobby.
-
-* Stand in your main lobby area at the point where you want players to appear when they join the Boost world or server.
+* Create an area for your main lobby however you like. There are no special requirements for the main lobby design.
+* Stand in your main lobby area at the point where you want players to appear when they join the Boost world or server. This is the same concept as the "spawn" point you would normally set in a world.
 * Run `/boost setmainlobby`.
 
 You can re-run this command to change the main lobby spawn point in the future if necessary.
 
-# Game Arenas and Lobbies
+## Queuing Lobby
+The function of a game's queuing lobby is to visibly separate those players that have joined a game that is queuing to start. However, this is an option not a requirement. You are free to use the same lobby for both the main lobby and the game queuing lobby. Note that you have the option to enable players to practice boosting themselves while queuing for a game, so a game queuing lobby may need to be more enclosed to prevent players escaping into other areas.
 
-Each Boost game requires a game arena where the game will be played and may have a queuing lobby where players who have joined the game wait for the game to start. Boost supports multiple simultaneous games, each with their own game arena.
+## Game Arena
+Boost is a game where you try to cause other players to fall by "boosting" them up and off their platforms without falling yourself such that you are the last player who has not fallen. The general concept of a Boost game arena is therefore one or more platforms. These can be at different heights or spread out horizontally or a mix of the two. A player targets the blocks that another player is standing on. It is possible to do this from underneath another player's platform, so platforms that are one block thickness are good for this.
 
-The function of a game's queuing lobby is to visibly separate those players that have joined a game that is queuing to start. However, this is an option not a requirement. You are free to use one lobby build for both the main lobby and the game queuing lobby.
+For an initial try at a game arena I suggest creating three or more platforms floating above the ground level. 
+* If they are arranged vertically, make sure that they are not exactly aligned with each other when looking from the top. Generally you will want sometimes to be able to land on a lower platform when boosted off a higher platform. A reasonable vertical spacing is 10-16 blocks apart vertically.
+* If they are arranged horizontally, a reasonable spacing is probably 10 blocks apart horizontally.
+
+It is not necessary to enclose the game arena in a box. A Boost game arena has a start spawn point and a losing ground level. There is no enclosing box to define. Arenas can be as large as you want. You will want to ensure that players cannot jump to any place where they can safely remain above the losing ground level and never get out, for example escaping back into a lobby.
 
 # Game
+The following steps will create a game configuration.
+* Choose a name for your Boost game. For this example I will use "Boost1". Wherever you see "Boost1" in the commands below, you can substitute your chosen game name if it is different.
+* Run `/boost creategame Boost1` to create the game "Boost1".
+  Ths creates the initial configuration node for the game with a few default settings. The game is not ready to play at this point and players will not be able to join it even if there are other games already created that they can join.
+* Move to the point in the game's queuing lobby where you want players to be teleported when they join the game before it starts. As noted above, this could also be in your main lobby.
+* Run `/boost setlobby Boost1`.
+* Move to the point in the game's arena where you want players to spawn when the game starts. If you have made a vertical arrangement of platforms then probably the best initial choice is the top platform.
+* Position yourself in the centre of the platform. 
+* Run `/boost setstart Boost1`.
+* Measure the distance in blocks from your start position to near the edge of the platform. For this example I will assume that the platform is at least 10 blocks across and the start position is in the centre. I will therefore use a measurement of 4 from the start position to near the edge.
+* Run `/boost setspread 4` where can be any measurement that suits your start platform.
+* Move to the point where you want players who lose to spawn in spectator mode for the remainder of the game.
+* Run `/boost setloss Boost1`.
+* Drop to the ground under your platforms. If you have built in a void world, fly down to a point under the platforms.
+* Run `/boost setground Boost1`.
+
+Your game now has a basic configuration ready for play. There are some defaults that you can change later such as minimum players to start, countdown time to start, coloured display name.
+* Run `/boost showgameconfig Boost1` to display the current configuration of your game in chat.
+
+At this point your game is still not queuing, so players cannot join. This is intentional to protect new games so that you can build without players joining the half-built game.
+* For a one-off test to start the game you can run `/boost queue Boost1`. This will start the game queuing so you can join it and test it.
+* When your game is properly ready, you should run `/boost autoqueue Boost1 on`. This will enable automatic queuing for your game. This means that it will start queuing when the server is started and it will start queuing again immediately that a game finishes.
 
 # Signs
 
 # Boost Sticks
 
 # Permissions
+
+# Adding a translation
+
+You can translate Boost to a language that's not provided.
+
+* Create copies of the English files with a suitable prefix code, e.g. `cn` is for Chinese and `cn_messages.yml` is `messages.yml` in Chinese.
+* Edit [config.yml](https://github.com/pmme/Boost/wiki/config.yml) and add your new language prefix to the `languages:` node.
+* Open the files in a text editor and change any text after the `:`, e.g. in `enabled: "Boost enabled"` you can change the text `"Boost enabled"` but you cannot change `enabled:` which is the setting name. Also do not change placeholders, which are text surrounded by `%`, e.g. in `player_lost: "%player%&r&5 is out!"` you cannot change `%player%`. 
+* Reload Boost if it's running.
+* Use `/boost language` followed by your new language code to load your new files.
