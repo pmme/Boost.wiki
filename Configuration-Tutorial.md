@@ -13,7 +13,7 @@ You will need to build and otherwise interact with the world normally to set up 
 
 * Run `/boost off`.
 
-# Language
+# [Language](https://github.com/pmme/Boost/wiki/Language-Translation)
 Boost can switch languages in game. You can also add translation into your own language.
 * You can switch language in game by using `/boost language xx`, replacing `xx` with the code of the language you want to use, e.g. `/boost language cn` to switch to Chinese. 
 * `/boost language en` will switch back to English which uses the configuration files with no prefix.
@@ -77,7 +77,7 @@ The following steps will create a game configuration.
 Your game now has a basic configuration ready for play. There are some defaults that you can change later such as minimum players to start, countdown time to start, coloured display name.
 * Run `/boost showgameconfig Boost1` to display the current configuration of your game in chat.
 
-# Signs
+# [Signs](https://github.com/pmme/Boost/wiki/messages.yml#sign-text)
 Boost can use sign clicks to join and leave games, and to query the leader board and a player's own game statistics. Sign clicks are recognised based on the text on the sign. Boost sign configuration commands will set the text on the signs correctly for each of the sign click functions.
 
 * In the main lobby, place a sign that you want players to click to join the example game "Boost1".
