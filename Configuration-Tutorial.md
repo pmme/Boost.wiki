@@ -89,6 +89,8 @@ At this point your game is still not queuing, so players cannot join. This is in
 * For a one-off test you can run `/boost queue Boost1`. This will start the game queuing so you can join it and test it. When someone has won the game will stop.
 * Run `/boost autoqueue Boost1 on` when your game is properly ready. This will enable automatic queuing for your game. This means that it will start queuing when the server is started and it will start queuing again immediately that a game finishes.
 
+If you are attempting to test an arena by yourself, you will need to set the minimum player count to 1 using `/boost setminplayers Boost1 1`.
+
 # Boost Sticks
 
 # Permissions
