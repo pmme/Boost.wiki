@@ -82,8 +82,8 @@ signs:
 Boost signs are easy to create with the `/boost setsign` [command](https://github.com/pmme/Boost/wiki/Commands). Face a sign and use the sign type from the list above. For signs that require a game name or time period, add that after the sign type.
 
 For example
-* `\boost setsign stats` to create a sign to show a player's game statistics.
-* `\boost setsign join Arena1` to create a join sign for a game named Arena1.
-* `\boost setsign top weekly` to create a weekly leader board sign.
+* `/boost setsign stats` to create a sign to show a player's game statistics.
+* `/boost setsign join Arena1` to create a join sign for a game named Arena1.
+* `/boost setsign top weekly` to create a weekly leader board sign.
 
 Sign text will be formatted and colored as specified in the entries in the `signs:` configuration section of messages.yml.
