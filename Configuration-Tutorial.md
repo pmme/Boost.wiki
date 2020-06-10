@@ -16,7 +16,7 @@ You will need to build and otherwise interact with the world normally to set up 
 # [Language](https://github.com/pmme/Boost/wiki/Language-Translation)
 Boost can switch languages in game. You can also add translation into your own language.
 * You can switch language in game by using `/boost language xx`, replacing `xx` with the code of the language you want to use, e.g. `/boost language cn` to switch to Chinese. 
-* `/boost language en` will switch back to English which uses the configuration files with no prefix.
+* `/boost language en` will switch back to English, which uses the configuration files with no prefix.
 
 # Creating a Boost world
 In its initial configuration, Boost is active (and takes control of certain actions) in all worlds. This is suitable if you are running a server dedicated to Boost.
