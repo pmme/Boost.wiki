@@ -90,11 +90,9 @@ Boost can use sign clicks to join and leave games, and to query the leader board
 
 If you have one sign above another on a wall, I have found you need to look about where the sign post would be if it were a free standing sign, rather than directly at the sign. If the signs are all at one level then it just works.
 
-At this point you may still be in build mode and Boost will not allow you to use the signs or join games.
-* Run `/boost nobuild` to exit build mode.
-
 # Open the Game to Players
 At this point your game is still not queuing, so players cannot join. This is intentional to protect new games so that you can build without players joining the half-built game.
+* If you are still in build mode Boost will not allow you to use the signs or join games. Run `/boost nobuild` to exit build mode.
 * For a one-off test you can run `/boost queue Boost1`. This will start the game queuing so you can join it and test it. When someone has won the game will stop.
 * Run `/boost autoqueue Boost1 on` when your game is properly ready. This will enable automatic queuing for your game. This means that it will start queuing when the server is started and it will start queuing again immediately that a game finishes.
 
