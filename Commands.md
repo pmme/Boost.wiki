@@ -27,7 +27,7 @@ The following command can only be used by players with appropriate permission or
 | /boost setmainlobby [world x y z]                       | Set the spawn point for the main lobby. Uses your position if world and coordinates are not supplied.|
 | /boost setsign [cmd] [option/game]                      | Set the [Boost command text](https://github.com/pmme/Boost/wiki/messages.yml#sign-text) on the [sign](https://github.com/pmme/Boost/wiki/messages.yml#sign-text) you are looking at.|
 | /boost togglelobbyboost                                 | Toggle the ability for players to Boost themselves in a game lobby.|
-| /boost addwincommand &lt;daily/weekly/monthly&gt; &lt;first/second/third&gt; | Add a command executed for the period's leader board position.|
+| /boost addwincommand &lt;daily/weekly/monthly&gt; &lt;first/second/third&gt; | Add a command executed for the period leader board position.|
 | /boost removewincommand &lt;daily/weekly/monthly&gt; &lt;first/second/third&gt; &lt;index&gt; | Remove the numbered win command.|
 | /boost testwincommands &lt;daily/weekly/monthly&gt; &lt;first/second/third&gt; [player] | Run the win commands as a test. Runs on you if no player name is supplied.|
 | /boost showwincommands | Show the array of commands executed for the leader board positions.|
@@ -48,11 +48,11 @@ The following command can only be used by players with appropriate permission or
 | /boost setcountdown &lt;game&gt; &lt;time&gt;           | Set the queuing countdown before the game starts in seconds.|
 | /boost setannouncement &lt;game&gt; &lt;time&gt;        | Set the time period between announcements of the current countdown.|
 | /boost autoqueue &lt;game&gt; &lt;on/off&gt;            | Turn automatic queuing ON or OFF for the game. You should enable this once you have finished configuring this game and it's ready for players.|
-| /boost showgameconfig &lt;game&gt; | Show the game configuration values from the config file in the game chat. |
 | /boost addwincommand &lt;game&gt; | Add a command executed for the winner.|
 | /boost removewincommand &lt;game&gt; &lt;index&gt; | Remove the numbered win command.|
 | /boost testwincommands &lt;game&gt; [player] | Run the win commands as a test. Runs on you if no player name is supplied.|
 | /boost showwincommands &lt;game&gt; | Show the array of commands executed for the winner.|
+| /boost showgameconfig &lt;game&gt; | Show the game configuration values from the config file in the game chat. |
 
 
 ## Game management
