@@ -68,7 +68,7 @@ The following steps will create a game configuration.
 * Position yourself in the centre of the platform. 
 * Run `/boost setstart Boost1`.
 * Measure the distance in blocks from your start position to near the edge of the platform. For this example I will assume that the platform is at least 10 blocks across and the start position is in the centre. I will therefore use a measurement of 4 from the start position to near the edge.
-* Run `/boost setspread 4` where `4` can be any measurement that suits your start platform.
+* Run `/boost setspread Boost1 4` where `4` can be any measurement that suits your start platform.
 * Move to the point where you want players who lose to spawn in spectator mode for the remainder of the game.
 * Run `/boost setloss Boost1`.
 * Drop to the ground under your platforms. If you have built in a void world, fly down to a point under the platforms. 
