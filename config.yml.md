@@ -8,7 +8,7 @@ Boost comes with multiple languages. You can add your own by providing files wit
 |`language:` | Currently selected language. Use `language: en` for English, which loads the files with no prefix. |
 
 ### Physics
-Physics settings control the movement of players when they are boosted (successfully hit or targetted by a boost stick). There are separate horizontal settings for hitting the block they stand on versus hitting the actual player.
+Physics settings control the movement of players when they are boosted (successfully hit or targeted by a boost stick). There are separate horizontal settings for hitting the block they stand on versus hitting the actual player.
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
 |`vertical_velocity:` | Speed with which a player is thrown into the air when boosted. |
@@ -26,7 +26,7 @@ Player win, loss and games played statistics are stored in a database for displa
 |`user:` `password:` | Username and password required to connect to your MySQL server. The login name must have permission to create a new database. |
 
 ### World naming
-Listing one or more worlds here will limit Boost to working in only those worlds, enabling you to have other game modes or minigames in other worlds, e.g. Survival.
+Listing one or more worlds here will limit Boost to working in only those worlds, enabling you to have other game modes or mini games in other worlds, e.g. Survival.
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
 |`boost_worlds:` | List of the world names in which the Boost plugin will operate. If this setting is blank Boost will work in all worlds.  If you have provided a specific world but Boost blocks building in your main world, check this setting. |
@@ -94,6 +94,7 @@ NOTE: The text in the display name (see `name:`) for a game must match the confi
 |`max_players:` | The maximum number of players that can join this game. |
 |`countdown:` | The countdown time to start the game once at least `min_players:` have joined the game when it is still queuing. |
 |`countdown_announce_time:` | Time period where Boost will announce the remaining time until the game starts, e.g. set 10 to announce every 10 seconds. |
+|`requires_permission:` | Set `true` to require players to have the specific [`boost.join.<game name>` permission](https://github.com/pmme/Boost/wiki/Permissions) to join this game. Set `false` to allow any player with the general [`boost.join` permission](https://github.com/pmme/Boost/wiki/Permissions) to join.|
 |`auto_queue:` | Set `true` to enable the game to automatically start queuing, which means it will accept players. This is the normal setting. Set to `false` to prevent automatic queuing and starting, which is useful while building and configuring the game arena. |
 |`game_start:` | World name and coordinates for the position to teleport players when the game starts. The Y coordinate for this start position must be higher than the `ground:` setting above. |
 |`spread:`     | Radius to disperse players around the `game_start:` position. `spread:` applies only to the game start setting. |
