@@ -13,7 +13,7 @@ The following commands can be used by regular players.
 | /boost status         | Get a list of games and their status |
 
 # Admin commands
-The following command can only be used by players with appropriate permission or server OP.
+The following command can only be used by players with appropriate [permission](https://github.com/pmme/Boost/wiki/Permissions) or server OP.
 
 ## General configuration
 | Command                        | Result                                                                   |
@@ -52,6 +52,7 @@ The following command can only be used by players with appropriate permission or
 | /boost removewincommand &lt;game&gt; &lt;index&gt; | Remove the numbered win command.|
 | /boost testwincommands &lt;game&gt; [player] | Run the win commands as a test.<br/>Runs on you if no player name is supplied.|
 | /boost showwincommands &lt;game&gt; | Show the array of commands executed for the winner.|
+| /boost requirespermission &lt;game&gt; &lt;true/false&gt;| Set `true` to require players to have the specific [`boost.join.<game name>` permission](https://github.com/pmme/Boost/wiki/Permissions) to join this game. Set `false` to allow any player with the general [`boost.join` permission](https://github.com/pmme/Boost/wiki/Permissions) to join.|
 | /boost showgameconfig &lt;game&gt; | Show the game configuration values from the config file in the game chat. |
 
 
