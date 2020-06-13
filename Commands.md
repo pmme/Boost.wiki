@@ -23,34 +23,34 @@ The following command can only be used by players with appropriate permission or
 | /boost off                                              | Turn the Boost game and controls off.                                     |
 | /boost reload                                           | End all games, reload config, and re-initialize.                          |
 | /boost addgameworld &lt;world&gt;                       | Add a world to be managed by Boost.                          |
-| /boost removegameworld &lt;world&gt;                    | Remove world from Boost management. Returns to normal gamemode.|
-| /boost setmainlobby [world x y z]                       | Set the spawn point for the main lobby. Uses your position if world and coordinates are not supplied.|
+| /boost removegameworld &lt;world&gt;                    | Remove world from Boost management.<br/>Returns to normal gamemode.|
+| /boost setmainlobby [world x y z]                       | Set the spawn point for the main lobby.<br/>Uses your position if world and coordinates are not supplied.|
 | /boost setsign [cmd] [option/game]                      | Set the [Boost command text](https://github.com/pmme/Boost/wiki/messages.yml#sign-text) on the [sign](https://github.com/pmme/Boost/wiki/messages.yml#sign-text) you are looking at.|
 | /boost togglelobbyboost                                 | Toggle the ability for players to Boost themselves in a game lobby.|
 | /boost addwincommand &lt;daily/weekly/monthly&gt; &lt;first/second/third&gt; | Add a command executed for the period leader board position.|
 | /boost removewincommand &lt;daily/weekly/monthly&gt; &lt;first/second/third&gt; &lt;index&gt; | Remove the numbered win command.|
-| /boost testwincommands &lt;daily/weekly/monthly&gt; &lt;first/second/third&gt; [player] | Run the win commands as a test. Runs on you if no player name is supplied.|
+| /boost testwincommands &lt;daily/weekly/monthly&gt; &lt;first/second/third&gt; [player] | Run the win commands as a test.<br/>Runs on you if no player name is supplied.|
 | /boost showwincommands | Show the array of commands executed for the leader board positions.|
 
 ## Game-specific configuration
 | Command                        | Result                                                                   |
 |--------------------------------|--------------------------------------------------------------------------|
-| /boost creategame &lt;game&gt;                          | Create a game configuration. At this point the game is is not ready but its main configuration is created.|
-| /boost deletegame &lt;game&gt; confirm                  | Delete a game configuration. Must end in 'confirm'.                                        |
-| /boost setdisplayname &lt;game&gt; &lt;display name&gt; | Set a display name for the game. Use & prefix for formats and colours.|
-| /boost setground &lt;game&gt; [yPos]                    | Set the losing ground level. Uses your position if yPos is not supplied.  |
-| /boost setstart &lt;game&gt; [world x y z]              | Set the start spawn position. Uses your position if world and coordinates are not supplied.|
-| /boost setlobby &lt;game&gt; [world x y z]              | Set the lobby spawn position. Uses your position if world and coordinates are not supplied.|
-| /boost setloss &lt;game&gt; [world x y z]               | Set the spawn position on losing. Uses your position if world and coordinates are not supplied.|
+| /boost creategame &lt;game&gt;                          | Create a game configuration.<br/>At this point the game is is not ready but its main configuration is created.|
+| /boost deletegame &lt;game&gt; confirm                  | Delete a game configuration.<br/>Must end in 'confirm'.                                        |
+| /boost setdisplayname &lt;game&gt; &lt;display name&gt; | Set a display name for the game.<br/>Use & prefix for formats and colours.|
+| /boost setground &lt;game&gt; [yPos]                    | Set the losing ground level.<br/>Uses your position if yPos is not supplied.  |
+| /boost setstart &lt;game&gt; [world x y z]              | Set the start spawn position.<br/>Uses your position if world and coordinates are not supplied.|
+| /boost setlobby &lt;game&gt; [world x y z]              | Set the lobby spawn position.<br/>Uses your position if world and coordinates are not supplied.|
+| /boost setloss &lt;game&gt; [world x y z]               | Set the spawn position on losing.<br/>Uses your position if world and coordinates are not supplied.|
 | /boost setspread &lt;game&gt; &lt;spread&gt;            | Set the player spread at start.                                           |
 | /boost setminplayers &lt;game&gt; &lt;min&gt;           | Set the minimum player count required to start the game.|
 | /boost setmaxplayers &lt;game&gt; &lt;max&gt;           | Set the maximum player count allowed in the game.|
 | /boost setcountdown &lt;game&gt; &lt;time&gt;           | Set the queuing countdown before the game starts in seconds.|
 | /boost setannouncement &lt;game&gt; &lt;time&gt;        | Set the time period between announcements of the current countdown.|
-| /boost autoqueue &lt;game&gt; &lt;on/off&gt;            | Turn automatic queuing ON or OFF for the game. You should enable this once you have finished configuring this game and it's ready for players.|
+| /boost autoqueue &lt;game&gt; &lt;on/off&gt;            | Turn automatic queuing ON or OFF for the game.<br/>You should enable this once you have finished configuring this game and it's ready for players.|
 | /boost addwincommand &lt;game&gt; | Add a command executed for the winner.|
 | /boost removewincommand &lt;game&gt; &lt;index&gt; | Remove the numbered win command.|
-| /boost testwincommands &lt;game&gt; [player] | Run the win commands as a test. Runs on you if no player name is supplied.|
+| /boost testwincommands &lt;game&gt; [player] | Run the win commands as a test.<br/>Runs on you if no player name is supplied.|
 | /boost showwincommands &lt;game&gt; | Show the array of commands executed for the winner.|
 | /boost showgameconfig &lt;game&gt; | Show the game configuration values from the config file in the game chat. |
 
