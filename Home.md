@@ -1,5 +1,6 @@
 Welcome to the Boost wiki.
-https://www.spigotmc.org/resources/boost-unique-new-minigame.75950/
+
+Spigot page: https://www.spigotmc.org/resources/boost-unique-new-minigame.75950/
 
 # Contents:
 * [Configuration Tutorial](https://github.com/pmme/Boost/wiki/Configuration-Tutorial)
