@@ -1,30 +1,13 @@
-The following placeholders are supported by Boost for use with PlaceholderAPI.
+The following placeholders are supported by Boost for use with [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
 
 # Leader board placeholders
 
 ## General placeholder pattern
-The leader board placeholders follow a pattern: `%boost_top_<period>_<position>_<parameter>%` where the values in < > are each one of the following:
+The leader board placeholders follow a pattern: `%boost_top_<period>_<position>_<stat>%` where the values in < > are each one of the following:
 
-|`<period>`|
-|--|
-|total|
-|monthly|
-|weekly|
-|daily|
-
-|`<position>`|
-|--|
-|first|
-|second|
-|third|
-
-|`<parameter>`|Description|
-|--|--|
-|player|Player's name|
-|wins|Number of games won|
-|losses|Number of games lost|
-|games|Number of games played|
-|rank|Position in the leader board|
+* `<period>` is one of `total`, `monthly`, `weekly` or `daily`.
+* `<position>` is one of `first`, `second` or `third`.
+* `<stat>` is one of `player`, `wins`, `losses`, `games` or `rank`.
 
 The full expanded list of leader board placeholders are as follows:
 
@@ -107,22 +90,10 @@ The full expanded list of leader board placeholders are as follows:
 # Player statistics placeholders
 
 ## General placeholder pattern
-The player statistics placeholders follow a pattern: `%boost_player_<period>_<parameter>%` where the values in < > are each one of the following:
+The player statistics placeholders follow a pattern: `%boost_player_<period>_<stat>%` where the values in < > are each one of the following:
 
-|`<period>`|
-|--|
-|total|
-|monthly|
-|weekly|
-|daily|
-
-|`<parameter>`|Description|
-|--|--|
-|player|Player's name|
-|wins|Number of games won|
-|losses|Number of games lost|
-|games|Number of games played|
-|rank|Position in the leader board|
+* `<period>` is one of `total`, `monthly`, `weekly` or `daily`.
+* `<stat>` is one of `player`, `wins`, `losses`, `games` or `rank`.
 
 Some combinations will retrieve the same value (e.g. all that fetch the player's name). The full expanded list of player statistics placeholders are as follows:
 
