@@ -10,3 +10,4 @@ Spigot page: https://www.spigotmc.org/resources/boost-unique-new-minigame.75950/
 * [Configuration - messages.yml](https://github.com/pmme/Boost/wiki/messages.yml)
 * [Configuration - boostSticks.yml](https://github.com/pmme/Boost/wiki/boostSticks.yml)
 * [Language Translation](https://github.com/pmme/Boost/wiki/Language-Translation)
+* [Placeholders](https://github.com/pmme/Boost/wiki/Placeholders)
