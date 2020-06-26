@@ -31,6 +31,7 @@ The following command can only be used by players with appropriate [permission](
 | /boost removewincommand &lt;daily/weekly/monthly&gt; &lt;first/second/third&gt; &lt;index&gt; | Remove the numbered win command.|
 | /boost testwincommands &lt;daily/weekly/monthly&gt; &lt;first/second/third&gt; [player] | Run the win commands as a test.<br/>Runs on you if no player name is supplied.|
 | /boost showwincommands | Show the array of commands executed for the leader board positions.|
+| /boost setcooldown &lt;ticks&gt; | Set the cool down delay in ticks between boosts.<br/>0 disables the cool down. |
 
 ## Game-specific configuration
 | Command                        | Result                                                                   |
