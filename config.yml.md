@@ -12,24 +12,24 @@ Physics settings control the movement of players when they are boosted (successf
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
 |`vertical_velocity:` | Speed with which a player is thrown into the air when boosted. |
-|`min_horizontal_velocity:` `max_horizontal_velocity:` | Minimum and maximum speed a player is thrown away from you if you hit them. Scaled by your distance from them when you hit. |
+|`min_horizontal_velocity:` <br/>`max_horizontal_velocity:` | Minimum and maximum speed a player is thrown away from you if you hit them. <br/>Scaled by your distance from them when you hit. |
 |`block_hit_horizontal_velocity:` | Speed a player is thrown away from you if you hit the block they're standing on. |
-|`target_box_width:` `target_box_height:` | Width and height of the box to check above the block you hit for a player to Boost. Larger box width makes it easier to target players from a distance. |
+|`target_box_width:` <br/>`target_box_height:` | Width and height of the box to check above the block you hit for a player to Boost. <br/>A larger box width makes it easier to target players from a distance. |
 
 ### Database
 Player win, loss and games played statistics are stored in a database for display via the leader board commands or signs. You can choose between using an existing MySQL server, which requires extra configuration, or a SQLite local database file, which requires no further configuration.
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
-|`SQLite:` | Set `true` for a local database with no configuration required.  Set `false` for MySQL, which requires `sql:` parameters. |
-|`host:` `port:` | IP address and port for your MySQL server. `SQLite:` must be `false`. |
+|`SQLite:` | Set `true` for a local database with no configuration required.  <br/>Set `false` for MySQL, which requires `sql:` parameters. |
+|`host:` <br/>`port:` | IP address and port for your MySQL server. <br/>`SQLite:` must be set to `false` to use MySQL. |
 |`database:` | Name to use for the statistics database for Boost. |
-|`user:` `password:` | Username and password required to connect to your MySQL server. The login name must have permission to create a new database. |
+|`user:` <br/>`password:` | Username and password required to connect to your MySQL server. <br/>The login name must have permission to create a new database. |
 
 ### World naming
 Listing one or more worlds here will limit Boost to working in only those worlds, enabling you to have other game modes or mini games in other worlds, e.g. Survival.
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
-|`boost_worlds:` | List of the world names in which the Boost plugin will operate. If this setting is blank Boost will work in all worlds.  If you have provided a specific world but Boost blocks building in your main world, check this setting. |
+|`boost_worlds:` | List of the world names in which the Boost plugin will operate. If this setting is blank Boost will work in all worlds.  <br/>If you have provided a specific world and you find that you cannot build in your main world after installing Boost, check this setting. |
 
 ### Main lobby
 Upon joining a Boost world or server, players are teleported to the main lobby.
@@ -90,15 +90,15 @@ NOTE: The text in the display name (see `name:`) for a game must match the confi
 |`name:` | Coloured and formatted name to show for this game. Must match the node name under `games:` if the format codes were stripped away. |
 |`ground:` | The Y value at which a falling player will lose this Boost game. There does not need to be a floor at this height. Set to -1 to disable. |
 |`ceiling:` | The Y value at which a player will win this Boost game. There does not need to be a platform at this height. Set to -1 to disable. |
-|`boost_block:` | The material name of a block that will automatically boost a player when they stand on it. Set to an empty string '' for such boost block type. |
+|`boost_block:` | The material name of a block that will automatically boost a player when they stand on it. <br/>Set to an empty string '' to not use a boost block type. |
 |`target_dist:` | The maximum distance to scan for a block to check for a player to boost above that block. If this is larger than the 3D diagonal of the game arena then boosting works from any distance, but you can reduce the limit so players must get closer. |
 |`min_players:` | The minimum number of players required for this game to be played. When the minimum number of players have joined the game the queue timer will begin before the game starts to allow other players to join. |
 |`max_players:` | The maximum number of players that can join this game. |
 |`countdown:` | The countdown time to start the game once at least `min_players:` have joined the game when it is still queuing. |
 |`countdown_announce_time:` | Time period where Boost will announce the remaining time until the game starts, e.g. set 10 to announce every 10 seconds. |
-|`requires_permission:` | Set `true` to require players to have the specific [`boost.join.<game name>` permission](https://github.com/pmme/Boost/wiki/Permissions) to join this game. Set `false` to allow any player with the general [`boost.join` permission](https://github.com/pmme/Boost/wiki/Permissions) to join.|
-|`auto_queue:` | Set `true` to enable the game to automatically start queuing, which means it will accept players. This is the normal setting. Set to `false` to prevent automatic queuing and starting, which is useful while building and configuring the game arena. |
-|`game_start:` | World name and coordinates for the position to teleport players when the game starts. The Y coordinate for this start position must be higher than the `ground:` setting above. |
+|`requires_permission:` | Set `true` to require players to have the specific [`boost.join.<game name>` permission](https://github.com/pmme/Boost/wiki/Permissions) to join this game. <br/>Set `false` to allow any player with the general [`boost.join` permission](https://github.com/pmme/Boost/wiki/Permissions) to join.|
+|`auto_queue:` | Set `true` to enable the game to automatically start queuing, which means it will accept players. This is the normal setting. <br/>Set to `false` to prevent automatic queuing and starting, which is useful while building and configuring the game arena. |
+|`game_start:` | World name and coordinates for the position to teleport players when the game starts. <br/>The Y coordinate for this start position must be higher than the `ground:` setting above. |
 |`spread:`     | Radius to disperse players around the `game_start:` position. `spread:` applies only to the game start setting. |
 |`game_loss:`  | World name, coordinates and facing direction for the position to teleport players when they lose a game but the game is yet to finish. From here players can view the remainder of the game. |
 |`game_lobby:` | World name, coordinates and facing direction for the position to teleport players when they join a game that is queuing. |
