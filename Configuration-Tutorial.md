@@ -49,13 +49,15 @@ The next steps may involve building if you do not have pre-built lobbies and are
 The function of a game's queuing lobby is to visibly separate those players that have joined a game that is queuing to start. However, this is an option not a requirement. You are free to use the same lobby for both the main lobby and the game queuing lobby. Note that you have the option to enable players to practice boosting themselves while queuing for a game, so a game queuing lobby may need to be more enclosed to prevent players escaping into other areas.
 
 ## Game Arena
-Boost is a game where you try to cause other players to fall by "boosting" them up and off their platforms without falling yourself such that you are the last player who has not fallen. The general concept of a Boost game arena is therefore one or more platforms. These can be at different heights or spread out horizontally or a mix of the two. A player targets the blocks that another player is standing on. It is possible to do this from underneath another player's platform, so platforms that are one block thickness are good for this.
+Boost is a game where you try to cause other players to fall by "boosting" them up and off their platforms, without you falling such that you are the last player who has not fallen. The general concept of a Boost game arena is therefore one or more platforms. These can be at different heights or spread out horizontally or a mix of the two. A player targets the blocks that another player is standing on. It is possible to do this from underneath another player's platform, so platforms that are one block thickness are good for this.
 
 For an initial try at a game arena I suggest creating three or more platforms floating above the ground level. 
 * If they are arranged vertically, make sure that they are not exactly aligned with each other when looking from the top. Generally you will want sometimes to be able to land on a lower platform when boosted off a higher platform. A reasonable vertical spacing is 10-16 blocks apart vertically.
 * If they are arranged horizontally, a reasonable spacing is probably 10 blocks apart horizontally.
 
 It is not necessary to enclose the game arena in a box. A Boost game arena has a start spawn point and a losing ground level. There is no horizontal limit that you need to define. Arenas can be as large as you want. You will want to ensure that players cannot jump to any place where they can safely remain above the losing ground level and never get out, for example escaping back into a lobby.
+
+There is an alternate win condition that, instead of being the last player still on a platform, you can aim to be the first to reach a specified height. You can also enable both conditions in the same game.
 
 # Creating a Game
 The following steps will create a game configuration.
@@ -71,10 +73,11 @@ The following steps will create a game configuration.
 * Run `/boost setspread Boost1 4` where `4` can be any measurement that suits your start platform.
 * Move to the point where you want players who lose to spawn in spectator mode for the remainder of the game.
 * Run `/boost setloss Boost1`.
-* Drop to the ground under your platforms. If you have built in a void world, fly down to a point under the platforms. 
-* Run `/boost setground Boost1`. This is setting the "ground" level at which a falling player is considered to have lost and is then out of that game.
+* You must set one of either the losing ground level or the winning ceiling level, or the game will never end. You can set both on one game arena.
+* If you want to set a losing ground level, drop to the ground under your platforms. If you have built in a void world, fly down to a point under the platforms but ensure you are higher than -1. <br/>Run `/boost setground Boost1`. This is setting the "ground" level at which a falling player is considered to have lost and is then out of that game.
+* If you want to create a winning height, fly up to the winning platform level. <br/>Run `/boost setceiling Boost1`. This is setting the "ceiling" level at which a player is considered to have won, regardless of how many other players are still in the game.
 
-Your game now has a basic configuration ready for play. There are some defaults that you can change later such as minimum players to start, countdown time to start, coloured display name.
+Your game now has a basic configuration ready for play. There are some defaults that you can change later, such as minimum players to start, countdown time to start, coloured display name.
 * Run `/boost showgameconfig Boost1` to display the current configuration of your game in chat.
 
 # [Signs](https://github.com/pmme/Boost/wiki/messages.yml#sign-text)
