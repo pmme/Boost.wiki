@@ -88,7 +88,9 @@ NOTE: The text in the display name (see `name:`) for a game must match the confi
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
 |`name:` | Coloured and formatted name to show for this game. Must match the node name under `games:` if the format codes were stripped away. |
-|`ground:` | The Y value at which a falling player will lose this Boost game. There does not need to be a floor at this height. |
+|`ground:` | The Y value at which a falling player will lose this Boost game. There does not need to be a floor at this height. Set to -1 to disable. |
+|`ceiling:` | The Y value at which a player will win this Boost game. There does not need to be a platform at this height. Set to -1 to disable. |
+|`boost_block:` | The material name of a block that will automatically boost a player when they stand on it. |
 |`target_dist:` | The maximum distance to scan for a block to check for a player to boost above that block. If this is larger than the 3D diagonal of the game arena then boosting works from any distance, but you can reduce the limit so players must get closer. |
 |`min_players:` | The minimum number of players required for this game to be played. When the minimum number of players have joined the game the queue timer will begin before the game starts to allow other players to join. |
 |`max_players:` | The maximum number of players that can join this game. |
