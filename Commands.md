@@ -31,7 +31,7 @@ The following command can only be used by players with appropriate [permission](
 | /boost removewincommand &lt;daily/weekly/monthly&gt; &lt;first/second/third&gt; &lt;index&gt; | Remove the numbered win command.|
 | /boost testwincommands &lt;daily/weekly/monthly&gt; &lt;first/second/third&gt; [player] | Run the win commands as a test.<br/>Runs on you if no player name is supplied.|
 | /boost showwincommands | Show the array of commands executed for the leader board positions.|
-| /boost setcooldown &lt;ticks&gt; | Set the cool down delay in ticks between boosts.<br/>0 disables the cool down. |
+| /boost setcooldown &lt;milliseconds&gt; | Set the cool down delay in milliseconds between boosts.<br/>0 disables the cool down. |
 
 ## Game-specific configuration
 | Command                        | Result                                                                   |
@@ -39,13 +39,15 @@ The following command can only be used by players with appropriate [permission](
 | /boost creategame &lt;game&gt;                          | Create a game configuration.<br/>At this point the game is is not ready but its main configuration is created.|
 | /boost deletegame &lt;game&gt; confirm                  | Delete a game configuration.<br/>Must end in 'confirm'.                                        |
 | /boost setdisplayname &lt;game&gt; &lt;display name&gt; | Set a display name for the game.<br/>Use & prefix for formats and colours.|
-| /boost setground &lt;game&gt; [yPos]                    | Set the losing ground level.<br/>Uses your position if yPos is not supplied.  |
+| /boost setground &lt;game&gt; [yPos]                    | Set a losing ground level.<br/>Uses your position if yPos is not supplied.<br/>Set to -1 to disable. |
+| /boost setceiling &lt;game&gt; [yPos]                   | Set a winning ceiling level.<br/>Uses your position if yPos is not supplied.<br/>Set to -1 to disable. |
 | /boost setstart &lt;game&gt; [world x y z]              | Set the start spawn position.<br/>Uses your position if world and coordinates are not supplied.|
 | /boost setlobby &lt;game&gt; [world x y z]              | Set the lobby spawn position.<br/>Uses your position if world and coordinates are not supplied.|
 | /boost setloss &lt;game&gt; [world x y z]               | Set the spawn position on losing.<br/>Uses your position if world and coordinates are not supplied.|
-| /boost setspread &lt;game&gt; &lt;spread&gt;            | Set the player spread at start.                                           |
+| /boost setspread &lt;game&gt; &lt;spread&gt;            | Set the player spread at start.|
+| /boost setboostblock &lt;game&gt;                       | Set that players will get boosted when stepping on the type of block you are holding.<br/>Run the command while holding nothing to disable.|
 | /boost setminplayers &lt;game&gt; &lt;min&gt;           | Set the minimum player count required to start the game.|
-| /boost setmaxplayers &lt;game&gt; &lt;max&gt;           | Set the maximum player count allowed in the game.|
+| /boost setmaxplayers &lt;game&gt; &lt;max&gt;           | Set the maximum player count allowed in the game.<br/>Set to 0 for no maximum number in the game.|
 | /boost setcountdown &lt;game&gt; &lt;time&gt;           | Set the queuing countdown before the game starts in seconds.|
 | /boost setannouncement &lt;game&gt; &lt;time&gt;        | Set the time period between announcements of the current countdown.|
 | /boost autoqueue &lt;game&gt; &lt;on/off&gt;            | Turn automatic queuing ON or OFF for the game.<br/>You should enable this once you have finished configuring this game and it's ready for players.|
