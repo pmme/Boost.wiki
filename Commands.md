@@ -45,6 +45,7 @@ The following command can only be used by players with appropriate [permission](
 | /boost setlobby &lt;game&gt; [world x y z]              | Set the lobby spawn position.<br/>Uses your position if world and coordinates are not supplied.|
 | /boost setloss &lt;game&gt; [world x y z]               | Set the spawn position on losing.<br/>Uses your position if world and coordinates are not supplied.|
 | /boost setspread &lt;game&gt; &lt;spread&gt;            | Set the player spread at start.|
+| /boost setreturn &lt;game&gt; &lt;on/off&gt;            | Set that players teleport to the start position instead of losing when falling to ground.|
 | /boost setboostblock &lt;game&gt;                       | Set that players will get boosted when stepping on the type of block you are holding.<br/>Run the command while holding nothing to disable.|
 | /boost setguiitem &lt;game&gt;                          | Set the item to show in the GUI to join the game to the item you are holding.|
 | /boost setminplayers &lt;game&gt; &lt;min&gt;           | Set the minimum player count required to start the game.|
