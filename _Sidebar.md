@@ -1,4 +1,5 @@
 # Contents:
+* [Home](https://github.com/pmme/Boost/wiki)
 * [Configuration Tutorial](https://github.com/pmme/Boost/wiki/Configuration-Tutorial)
 * [Commands](https://github.com/pmme/Boost/wiki/Commands)
 * [Permissions](https://github.com/pmme/Boost/wiki/Permissions)
