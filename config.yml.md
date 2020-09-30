@@ -102,4 +102,5 @@ NOTE: The text in the display name (see `name:`) for a game must match the confi
 |`spread:`     | Radius to disperse players around the `game_start:` position. `spread:` applies only to the game start setting. |
 |`game_loss:`  | World name, coordinates and facing direction for the position to teleport players when they lose a game but the game is yet to finish. From here players can view the remainder of the game. |
 |`game_lobby:` | World name, coordinates and facing direction for the position to teleport players when they join a game that is queuing. |
+|`gui_item:`   | Item or block that you want to use for the "join" button in the GUI. <br/>This overrides the item in the [gui.yml](https://github.com/pmme/Boost/wiki/gui.yml) config to enable each game to use its own item for its join button.|
 
