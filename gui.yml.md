@@ -9,7 +9,7 @@ Within this file is the configuration for the in-game GUI that shows as an inven
 | Button | Function |
 |--------|----------|
 |`main:` | This is the not one of the buttons _in_ the GUI but instead the item in your inventory that you right click to open the GUI. |
-|`join:` | Button to join a Boost game. <br/>There will be one button for each game that is queueing, i.e. open to be joined. <br/>Each individual game can override the `item:` for its join button by setting `gui_item:` in the [game's configuration](https://github.com/pmme/Boost/wiki/config.yml). |
+|`join:` | Button to join a Boost game. There will be one button for each game that is open to be joined. <br/>Each individual game can override the `item:` for its join button by setting `gui_item:` in the [game's configuration](https://github.com/pmme/Boost/wiki/config.yml). |
 |`leave:`| Button to leave any game and return to the main lobby. |
 |`stats:`| Display your game play statistics. |
 |`top_total:`| Display the overall leaderboard.|
