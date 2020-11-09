@@ -10,3 +10,4 @@ If you are not running a permissions plugin then permissions are granted by defa
 | boost.*         | Grant all Boost permissions.<br/>Granted to only OP players by default.|
 | boost.stick.&lt;stick name&gt; | Permission to use the named Boost stick if not using random.<br/>Must be set by a permissions manager. |
 | boost.join.&lt;game name&gt; | Permission to join the named game.<br/>Must be set by a permissions manager. |
+| boost.bypassblocking | Bypass the command blocking during a game, useful for administrators.<br/>Granted to only OP players by default.|
