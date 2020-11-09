@@ -21,7 +21,7 @@ The following command can only be used by players with appropriate [permission](
 | /boost language &lt;lang code&gt; | Set and load another supported language by a 2-character language prefix. |
 | /boost on                                               | Turn the Boost game and controls on.                                      |
 | /boost off                                              | Turn the Boost game and controls off.                                     |
-| /boost updateconfig | Update the config files to contain the latest content.<\br>Ensures all config files contain all currently available entries as opposed to generating a fresh new file and copying your own customisation across.|
+| /boost updateconfig | Update the config files to contain the latest content.<br/>Ensures all config files contain all currently available entries as opposed to generating a fresh new file and copying your own customisation across.|
 | /boost reload                                           | End all games, reload config, and re-initialize.                          |
 | /boost addgameworld &lt;world&gt;                       | Add a world to be managed by Boost.                          |
 | /boost removegameworld &lt;world&gt;                    | Remove world from Boost management.<br/>Returns to normal gamemode.|
