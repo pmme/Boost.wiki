@@ -32,6 +32,7 @@ The following command can only be used by players with appropriate [permission](
 | /boost testwincommands &lt;daily/weekly/monthly&gt; &lt;first/second/third&gt; [player] | Run the win commands as a test.<br/>Runs on you if no player name is supplied.|
 | /boost showwincommands | Show the array of commands executed for the leader board positions.|
 | /boost setcooldown &lt;milliseconds&gt; | Set the cool down delay in milliseconds between boosts.<br/>0 disables the cool down. |
+| /boost setstartdelay &lt;milliseconds&gt; | Set the delay before players can boost after a game starts.|
 
 ## Game-specific configuration
 | Command                        | Result                                                                   |
