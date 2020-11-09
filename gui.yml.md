@@ -16,6 +16,7 @@ Within this file is the configuration for the in-game GUI that shows as an inven
 |`top_monthly:`| Display the monthly leaderboard.|
 |`top_weekly:`| Display the weekly leaderboard.|
 |`top_daily:`| Display the daily leaderboard.|
+|`fill:`| This is not actually a button but a filler for all slots without a button.<br/>By default this is disabled so there is no fill item and unused slots are simply empty.|
 
 ### GUI button configuration:
 Each individual button has the following confugration nodes.
@@ -26,6 +27,8 @@ Each individual button has the following confugration nodes.
 |`item:` | Material name for the item or block to appear for this button in the GUI.<br/>You can use any value from [Material enum](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).|
 |`name:` | Display name for the button when you hover over the button in the GUI. <br/>You can include colour and formatting codes, and use any name you like.|
 |`lore:` | Multi-line text block for the descriptive text that appears when you hover over the button in the GUI.<br/>You can include colour and formatting codes.|
+|`row:`  | The row that the button should appear on.|
+|`col:`  | The column that the button should appear in, 1-9. |
 
 In the default file the button for the Daily Leaderboard, `top_daily:` is not enabled.
 
