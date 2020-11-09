@@ -33,6 +33,8 @@ The following command can only be used by players with appropriate [permission](
 | /boost showwincommands | Show the array of commands executed for the leader board positions.|
 | /boost setcooldown &lt;milliseconds&gt; | Set the cool down delay in milliseconds between boosts.<br/>0 disables the cool down. |
 | /boost setstartdelay &lt;milliseconds&gt; | Set the delay before players can boost after a game starts.|
+| /boost allowcommand &lt;cmd&gt; | Allow players to use the command while playing.|
+| /boost blockcommand &lt;cmd&gt; | Stop players using the command while playing.|
 
 ## Game-specific configuration
 | Command                        | Result                                                                   |
