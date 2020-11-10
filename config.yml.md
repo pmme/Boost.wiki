@@ -87,6 +87,7 @@ The settings under `win_commands:` list the rewards that are issued automaticall
 |--------------------|------------------------------------------------|
 |`daily:`<br/>`weekly:`<br/>`monthly:` | The time period for the reward category. |
 |`first:`<br/>`second:`<br/>`third:` | The rank position for the reward, where `first` is the player at the top of the leader board in the time category.|
+
 Add reward commands under time periods and player rank positions to suit your server. Each time period and rank position can have multiple reward commands if desired. Rewards must be commands that are run with console permissions. There is no configuration for item rewards but you can use commands like `give` to issue item rewards. The placeholder `%player%` can be used in the reward command and will be filled in with the name of the player receiving the reward. Reward commands must work for offline players since the winners may not be online at the time that the rewards are issued.
 
 ## Games
