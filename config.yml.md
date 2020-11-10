@@ -15,6 +15,8 @@ Physics settings control the movement of players when they are boosted (successf
 |`min_horizontal_velocity:` <br/>`max_horizontal_velocity:` | Minimum and maximum speed a player is thrown away from you if you hit them. <br/>Scaled by your distance from them when you hit. |
 |`block_hit_horizontal_velocity:` | Speed a player is thrown away from you if you hit the block they're standing on. |
 |`target_box_width:` <br/>`target_box_height:` | Width and height of the box to check above the block you hit for a player to Boost. <br/>A larger box width makes it easier to target players from a distance. |
+|`cooldown:` | Time in milliseconds that a player must wait after boosting before they can boost again.<br/>Set to 0 to disable but this allows spam-clicking or holding the mouse button. |
+|`game_start_boost_delay:` | Time in seconds that all players must wait after a game starts before they can boost themselves or others.<br/>This allows players to get the bearings in the game arena and plan their opening move.<br/>Set to 0 to disable.|
 
 ### Database
 Player win, loss and games played statistics are stored in a database for display via the leader board commands or signs. You can choose between using an existing MySQL server, which requires extra configuration, or a SQLite local database file, which requires no further configuration.
@@ -71,6 +73,21 @@ This is a good way for players to practice boosting themselves between platforms
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
 |`boost_while_queuing:` | Set `true` to allow boost jumping in the game queuing lobby. |
+
+### Command blocking
+Boost can block commands from other plugins for players that are actively playing a game. These settings are under `other_commands:` in `config.yml`.
+| Configuration node | Meaning                                        |
+|--------------------|------------------------------------------------|
+|`block_while_playing:` | Set `true` to have Boost block commands from other plugins while playing. |
+|`allowed_commands:` | List of commands that are allowed while playing when command blocking is enabled. |
+
+### Rewards for winners
+The settings under `win_commands:` list the rewards that are issued automatically to the winning players, those who come first, second or third in the rankings for each day, week or month period. If `win_commands:` are configured, the rewards are issued at the same time that the statistics are reset.
+| Configuration node | Meaning                                        |
+|--------------------|------------------------------------------------|
+|`daily:`<br/>`weekly:`<br/>`monthly:` | The time period for the reward category. |
+|`first:`<br/>`second:`<br/>`third:` | The rank position for the reward, where `first` is the player at the top of the leader board in the time category.|
+Add reward commands under time periods and player rank positions to suit your server. Each time period and rank position can have multiple reward commands if desired. Rewards must be commands that are run with console permissions. There is no configuration for item rewards but you can use commands like `give` to issue item rewards. The placeholder `%player%` can be used in the reward command and will be filled in with the name of the player receiving the reward. Reward commands must work for offline players since the winners may not be online at the time that the rewards are issued.
 
 ## Games
 The following sections are in [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml) and relate to Boost game arena configuration. Boost supports multiple game arenas. All games are listed under the main node `games:` with each having its own configuration node with any name you choose to use. 
