@@ -38,6 +38,7 @@ The upper part of [messages.yml](https://github.com/pmme/Boost/blob/master/src/m
 
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
+|`enabled:`          | Set `true` to have Boost give players the instruction book.<br/>Set `false` to disable the feature.
 |`title:`            | The title of the book. |
 |`author:`           | The author of the book. |
 |`page1:`, `page2:`, ... | Multi-line text block containing a page of text for the book. You can include as many pages as you require. The `pageN:` configuration nodes must be numbered contiguously and in order. |
