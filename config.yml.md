@@ -16,7 +16,7 @@ Physics settings control the movement of players when they are boosted (successf
 |`block_hit_horizontal_velocity:` | Speed a player is thrown away from you if you hit the block they're standing on. |
 |`target_box_width:` <br/>`target_box_height:` | Width and height of the box to check above the block you hit for a player to Boost. <br/>A larger box width makes it easier to target players from a distance. |
 |`cooldown:` | Time in milliseconds that a player must wait after boosting before they can boost again.<br/>Set to 0 to disable but this allows spam-clicking or holding the mouse button. |
-|`game_start_boost_delay:` | Time in seconds that all players must wait after a game starts before they can boost themselves or others.<br/>This allows players to get the bearings in the game arena and plan their opening move.<br/>Set to 0 to disable.|
+|`game_start_boost_delay:` | Time in seconds that all players must wait after a game starts before they can boost themselves or others.<br/>This allows players to get their bearings in the game arena and plan their opening move.<br/>Set to 0 to disable.<br/>See also the `bar:` configuration, below.|
 
 ### Database
 Player win, loss and games played statistics are stored in a database for display via the leader board commands or signs. You can choose between using an existing MySQL server, which requires extra configuration, or a SQLite local database file, which requires no further configuration.
@@ -80,6 +80,18 @@ Boost can block commands from other plugins for players that are actively playin
 |--------------------|------------------------------------------------|
 |`block_while_playing:` | Set `true` to have Boost block commands from other plugins while playing. |
 |`allowed_commands:` | List of commands that are allowed while playing when command blocking is enabled. |
+
+### Particles
+
+### Boss-bar
+During periods when an action is delayed, Boost can optionally display the boss-bar. Settings for the color and style of the boss-bar are under the `bar:` node.
+| Configuration node | Meaning                                        |
+|--------------------|------------------------------------------------|
+| `color:`           | The color of the boss-bar.<br/>The color must come from the list in [org.bukkit.boss.BarColor](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/BarColor.html) |
+| `segments:`        | The number of segments in the boss-bar.<br/>Valid values are: 6, 10, 12, 20 and 0.<br/>0 makes a solid bar.|
+
+## Game start delay boss-bar
+Boost has an optional delay time after a game starts before players can boost themselves or others. This allows players to get their bearings in the game arena and plan their opening move. Configuration for the boss-bar during the game start delay is under `game_start_boost_delay:` under the `bar:` node.
 
 ### Rewards for winners
 The settings under `win_commands:` list the rewards that are issued automatically to the winning players, those who come first, second or third in the rankings for each day, week or month period. If `win_commands:` are configured, the rewards are issued at the same time that the statistics are reset.
