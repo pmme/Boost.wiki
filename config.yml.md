@@ -75,14 +75,14 @@ This is a good way for players to practice boosting themselves between platforms
 |`boost_while_queuing:` | Set `true` to allow boost jumping in the game queuing lobby. |
 
 ### Command blocking
-Boost can block commands from other plugins for players that are actively playing a game. These settings are under `other_commands:` in `config.yml`.
+Boost can block commands from other plugins for players that are actively playing a game. These settings are under `other_commands:` in [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml).
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
 |`block_while_playing:` | Set `true` to have Boost block commands from other plugins while playing. |
 |`allowed_commands:` | List of commands that are allowed while playing when command blocking is enabled. |
 
 ### Particles
-Boost can optionally show particles for certain events or actions during a game.
+Boost can optionally show particles for certain events or actions during a game. This file, [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml), contains the default particle configuration. Particles can also be specified on each [boost stick](https://github.com/pmme/Boost/wiki/boostSticks.yml) and those take precedence over these defaults.
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
 |`boost:`            | A stream of particles along your line of sight when you click to boost. |
