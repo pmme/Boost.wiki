@@ -66,9 +66,21 @@ For example, the following is the configuration block for a Boost stick that wil
       lore:
       - '&5Boost Stick'
       - '&7Right click to boost players'
+      particles:
+        hit:
+          particle: SPELL
+          number: 15
+        boost:
+          particle: TOWN_AURA
+          number: 1
+          spacing: 1.0
+        boosted:
+          particle: EXPLOSION_LARGE
+          number: 1
 ```
 The configuration node is `stone:`, which is what you would use to set it as the default or to set permission to use it. The item is a stone hoe. The descriptive text when hovering over the stick would read:
 ```
 Boost Stick
 Right click to boost players
 ```
+The stick has its own configuration of particles.
