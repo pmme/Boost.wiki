@@ -23,7 +23,7 @@ Each individual button has the following confugration nodes.
 
 | Configuration node | Meaning |
 |--------------------|---------|
-|`enabled:` | Set `true` to have the button appear in the GUI. <br/>For `main:` this enables or disables opening the entire GUI.|
+|`enabled:` | Set `true` to have the button appear in the GUI. <br/>For `main:` this enables or disables the entire GUI.|
 |`item:` | Material name for the item or block to appear for this button in the GUI.<br/>You can use any value from [Material enum](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).|
 |`name:` | Display name for the button when you hover over the button in the GUI. <br/>You can include colour and formatting codes, and use any name you like.|
 |`lore:` | Multi-line text block for the descriptive text that appears when you hover over the button in the GUI.<br/>You can include colour and formatting codes.|
