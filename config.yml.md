@@ -90,7 +90,7 @@ During periods when an action is delayed, Boost can optionally display the boss-
 | `color:`           | The color of the boss-bar.<br/>The color must come from the list in [org.bukkit.boss.BarColor](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/BarColor.html) |
 | `segments:`        | The number of segments in the boss-bar.<br/>Valid values are: 6, 10, 12, 20 and 0.<br/>0 makes a solid bar.|
 
-## Game start delay boss-bar
+#### Game start delay boss-bar
 Boost has an optional delay time after a game starts before players can boost themselves or others. This allows players to get their bearings in the game arena and plan their opening move. Configuration for the boss-bar during the game start delay is under `game_start_boost_delay:` under the `bar:` node.
 
 ### Rewards for winners
