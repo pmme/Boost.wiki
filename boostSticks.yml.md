@@ -39,6 +39,23 @@ Each Boost stick has the following configuration nodes.
 |`name:`             | Display name for the stick. You can include colour and formatting codes, and use any name you like. |
 |`item:`             | Material name for the item or tool to use as this Boost stick. You can try any value from the [Material enum](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html). However, some item types may not support clicking in air. |
 |`lore:`             | Multi-line text block for the descriptive text that appears when you hover over the stick in your inventory. |
+|`particles:`        | Configuration for the particles to spawn when using this boost stick.<br/>Each stick can have its own choice of particles. |
+
+#### Particles
+Boost can optionally show particles for certain events or actions during a game. If you omit the configuration nodes for particles on boost sticks then Boost will use the default configuration for particles in [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml#particles). Particles specified for a stick in this file, [boostSticks.yml](https://github.com/pmme/Boost/blob/master/src/boostSticks.yml),  take precedence over the defaults.
+| Configuration node | Meaning                                        |
+|--------------------|------------------------------------------------|
+|`boost:`            | A stream of particles along your line of sight when you click to boost. |
+|`hit:`              | A burst of particles above the block that you hit when you click to boost. |
+|`boosted:`          | A burst of particles where a player was standing if you boost that player. |
+
+Each particle type has the following configuration settings.
+| Configuration node | Meaning                                        |
+|--------------------|------------------------------------------------|
+|`particle:`         | The name of the particle to spawn.<br/>The names must come from the list in [org.bukkit.Particle](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html).<br/>Set to `''` to disable spawning that particle. |
+|`type:`             | Some particles, e.g. `BLOCK_DUST`, require additional data in the form of `BlockData` or `MaterialData` (depending on your server version).<br/>Specify the data type here if your chosen particle requires it.|
+|`number:`           | Specify the number of particles to spawn at each point. |
+|`spacing:`          | Only the `boost:` particle makes use of `spacing:`.<br/>Specifies the spacing between points where the particle(s) will be spawned along your line of sight.<br/>The line ends at the first block that you hit or at the game's `target_dist:`, whichever is reached first.|
 
 
 For example, the following is the configuration block for a Boost stick that will be called "Stone Stomper" in game.  
