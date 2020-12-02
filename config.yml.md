@@ -82,6 +82,20 @@ Boost can block commands from other plugins for players that are actively playin
 |`allowed_commands:` | List of commands that are allowed while playing when command blocking is enabled. |
 
 ### Particles
+Boost can optionally show particles for certain events or actions during a game.
+| Configuration node | Meaning                                        |
+|--------------------|------------------------------------------------|
+|`boost:`            | A stream of particles along your line of sight when you click to boost. |
+|`hit:`              | A burst of particles above the block that you hit when you click to boost. |
+|`boosted:`          | A burst of particles where a player was standing if you boost that player. |
+
+Each particle type has the following configuration settings.
+| Configuration node | Meaning                                        |
+|--------------------|------------------------------------------------|
+|`particle:`         | The name of the particle to spawn.<br/>The names must come from the list in [org.bukkit.Particle](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html).<br/>Set to `''` to disable spawning that particle. |
+|`type:`             | Some particles, e.g. `BLOCK_DUST`, require additional data in the form of `BlockData` or `MaterialData` (depending on your server version).<br/>Specify the data type here if your chosen particle requires it.|
+|`number:`           | Specify the number of particles to spawn at each point. |
+|`spacing:`          | Only the `boost:` particle makes use of `spacing:`.<br/>Specifies the spacing between points where the particle(s) will be spawned along your line of sight.<br/>The line ends at the first block that you hit or at the game's `target_dist:`, whichever is reached first.|
 
 ### Boss-bar
 During periods when an action is delayed, Boost can optionally display the boss-bar. Settings for the color and style of the boss-bar are under the `bar:` node.
