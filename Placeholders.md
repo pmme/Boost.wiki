@@ -24,7 +24,7 @@ The full expanded list of leader board placeholders are as follows:
 |`%boost_top_total_second_losses%` | Number of games lost by the player coming second on the leader board. |
 |`%boost_top_total_second_games%` | Number of games played by the player coming second on the leader board. |
 |`%boost_top_total_second_rank%` | Rank number of the player coming second on the leader board. |
-|...||
+|...|...|
 |`%boost_top_total_tenth_player%` | Name of the player coming tenth on the leader board. |
 |`%boost_top_total_tenth_wins%` | Number of games won by the player coming tenth on the leader board. |
 |`%boost_top_total_tenth_losses%` | Number of games lost by the player coming tenth on the leader board. |
@@ -44,11 +44,12 @@ The full expanded list of leader board placeholders are as follows:
 |`%boost_top_monthly_second_losses%` | Number of games lost by the player coming second on this month's leader board. |
 |`%boost_top_monthly_second_games%` | Number of games played by the player coming second on this month's leader board. |
 |`%boost_top_monthly_second_rank%` | Rank number of the player coming second on this month's leader board. |
-|`%boost_top_monthly_third_player%` | Name of the player coming third on this month's leader board. |
-|`%boost_top_monthly_third_wins%` | Number of games won by the player coming third on this month's leader board. |
-|`%boost_top_monthly_third_losses%` | Number of games lost by the player coming third on this month's leader board. |
-|`%boost_top_monthly_third_games%` | Number of games played by the player coming third on this month's leader board. |
-|`%boost_top_monthly_third_rank%` | Rank number of the player coming third on this month's leader board. |
+|...|...|
+|`%boost_top_monthly_tenth_player%` | Name of the player coming tenth on this month's leader board. |
+|`%boost_top_monthly_tenth_wins%` | Number of games won by the player coming tenth on this month's leader board. |
+|`%boost_top_monthly_tenth_losses%` | Number of games lost by the player coming tenth on this month's leader board. |
+|`%boost_top_monthly_tenth_games%` | Number of games played by the player coming tenth on this month's leader board. |
+|`%boost_top_monthly_tenth_rank%` | Rank number of the player coming tenth on this month's leader board. |
 
 ## Weekly leader board
 |Placeholder |Retrieved value |
@@ -63,11 +64,12 @@ The full expanded list of leader board placeholders are as follows:
 |`%boost_top_weekly_second_losses%` | Number of games lost by the player coming second on this week's leader board. |
 |`%boost_top_weekly_second_games%` | Number of games played by the player coming second on this week's leader board. |
 |`%boost_top_weekly_second_rank%` | Rank number of the player coming second on this week's leader board. |
-|`%boost_top_weekly_third_player%` | Name of the player coming third on this week's leader board. |
-|`%boost_top_weekly_third_wins%` | Number of games won by the player coming third on this week's leader board. |
-|`%boost_top_weekly_third_losses%` | Number of games lost by the player coming third on this week's leader board. |
-|`%boost_top_weekly_third_games%` | Number of games played by the player coming third on this week's leader board. |
-|`%boost_top_weekly_third_rank%` | Rank number of the player coming third on this week's leader board. |
+|...|...|
+|`%boost_top_weekly_tenth_player%` | Name of the player coming tenth on this week's leader board. |
+|`%boost_top_weekly_tenth_wins%` | Number of games won by the player coming tenth on this week's leader board. |
+|`%boost_top_weekly_tenth_losses%` | Number of games lost by the player coming tenth on this week's leader board. |
+|`%boost_top_weekly_tenth_games%` | Number of games played by the player coming tenth on this week's leader board. |
+|`%boost_top_weekly_tenth_rank%` | Rank number of the player coming tenth on this week's leader board. |
 
 ## Daily leader board
 |Placeholder |Retrieved value |
@@ -82,11 +84,12 @@ The full expanded list of leader board placeholders are as follows:
 |`%boost_top_daily_second_losses%` | Number of games lost by the player coming second on today's leader board. |
 |`%boost_top_daily_second_games%` | Number of games played by the player coming second on today's leader board. |
 |`%boost_top_daily_second_rank%` | Rank number of the player coming second on today's leader board. |
-|`%boost_top_daily_third_player%` | Name of the player coming third on today's leader board. |
-|`%boost_top_daily_third_wins%` | Number of games won by the player coming third on today's leader board. |
-|`%boost_top_daily_third_losses%` | Number of games lost by the player coming third on today's leader board. |
-|`%boost_top_daily_third_games%` | Number of games played by the player coming third on today's leader board. |
-|`%boost_top_daily_third_rank%` | Rank number of the player coming third on today's leader board. |
+|...|...|
+|`%boost_top_daily_tenth_player%` | Name of the player coming tenth on today's leader board. |
+|`%boost_top_daily_tenth_wins%` | Number of games won by the player coming tenth on today's leader board. |
+|`%boost_top_daily_tenth_losses%` | Number of games lost by the player coming tenth on today's leader board. |
+|`%boost_top_daily_tenth_games%` | Number of games played by the player coming tenth on today's leader board. |
+|`%boost_top_daily_tenth_rank%` | Rank number of the player coming tenth on today's leader board. |
 
 # Player statistics placeholders
 
