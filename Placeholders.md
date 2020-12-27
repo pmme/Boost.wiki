@@ -6,7 +6,7 @@ The following placeholders are supported by Boost for use with [PlaceholderAPI](
 The leader board placeholders follow a pattern: `%boost_top_<period>_<position>_<stat>%` where the values in < > are each one of the following:
 
 * `<period>` is one of `total`, `monthly`, `weekly` or `daily`.
-* `<position>` is one of `first`, `second` or `third`.
+* `<position>` is one of `first`, `second`, `third`, `fourth`, `fifth`, `sixth`, `seventh`, `eighth`, `ninth` or `tenth`.
 * `<stat>` is one of `player`, `wins`, `losses`, `games` or `rank`.
 
 The full expanded list of leader board placeholders are as follows:
@@ -24,11 +24,12 @@ The full expanded list of leader board placeholders are as follows:
 |`%boost_top_total_second_losses%` | Number of games lost by the player coming second on the leader board. |
 |`%boost_top_total_second_games%` | Number of games played by the player coming second on the leader board. |
 |`%boost_top_total_second_rank%` | Rank number of the player coming second on the leader board. |
-|`%boost_top_total_third_player%` | Name of the player coming third on the leader board. |
-|`%boost_top_total_third_wins%` | Number of games won by the player coming third on the leader board. |
-|`%boost_top_total_third_losses%` | Number of games lost by the player coming third on the leader board. |
-|`%boost_top_total_third_games%` | Number of games played by the player coming third on the leader board. |
-|`%boost_top_total_third_rank%` | Rank number of the player coming third on the leader board. |
+|...||
+|`%boost_top_total_tenth_player%` | Name of the player coming tenth on the leader board. |
+|`%boost_top_total_tenth_wins%` | Number of games won by the player coming tenth on the leader board. |
+|`%boost_top_total_tenth_losses%` | Number of games lost by the player coming tenth on the leader board. |
+|`%boost_top_total_tenth_games%` | Number of games played by the player coming tenth on the leader board. |
+|`%boost_top_total_tenth_rank%` | Rank number of the player coming tenth on the leader board. |
 
 ## Monthly leader board
 |Placeholder |Retrieved value |
