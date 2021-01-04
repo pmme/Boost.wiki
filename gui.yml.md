@@ -28,7 +28,7 @@ Each individual button has the following confugration nodes.
 |`name:` | Display name for the button when you hover over the button in the GUI. <br/>You can include colour and formatting codes, and use any name you like.|
 |`lore:` | Multi-line text block for the descriptive text that appears when you hover over the button in the GUI.<br/>You can include colour and formatting codes.|
 |`row:`  | The row that the button should appear on.|
-|`col:`  | The column that the button should appear in, 1-9. |
+|`col:`  | The column that the button should appear in, 1-9.<br/>Specifically for the `join` button when there are multiple games:<br/>5 will centre the game buttons<br/>9 will align game buttons to the right side<br/>Any other number will fill from that position towards the right|
 
 In the default file the button for the Daily Leaderboard, `top_daily:` is not enabled.
 
