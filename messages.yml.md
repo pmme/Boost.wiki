@@ -51,15 +51,15 @@ Formatting and letter-case differences in the signs in game are ignored when loo
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
 |`title:`            | The first line of all Boost signs must match this value. |
-|`join:`             | Second line text to join a Boost game. The game must be named on the third line. |
-|`leave:`            | Second line text to leave any Boost game. Any text in the third or fourth line is ignored. |
-|`status:`           | Second line text to display the status of all boost games. Any text in the third or fourth line is ignored. |
-|`stats:`            | Second line text to display a player's game statistics. Any text in the third or fourth line is ignored. |
-|`top:`              | Second line text to display the leader board. Can be followed by a time period for daily, weekly or monthly leader board. Any text on the fourth line is ignored. |
+|`join:`             | Second line text to join a Boost game. <br/>The game must be named on the third line. |
+|`leave:`            | Second line text to leave any Boost game. <br/>Any text in the third or fourth line is ignored. |
+|`status:`           | Second line text to display the status of all boost games. <br/>Any text in the third or fourth line is ignored. |
+|`stats:`            | Second line text to display a player's game statistics. <br/>Third line can optionally contain a formatted game arena name.<br/>Any text in the fourth line is ignored. |
+|`top:`              | Second line text to display the leader board. <br/>Third line can be a time period for daily, weekly or monthly leader board. <br/>Fourth line can optionally contain a formatted game arena name. |
 |`daily:`            | Third line text for the leader board `top:` sign to display the daily leader board. |
 |`weekly:`           | Third line text for the leader board `top:` sign to display the weekly leader board. |
 |`monthly:`          | Third line text for the leader board `top:` sign to display the monthly leader board. |
-|`total:`            | Third line text for the leader board `top:` sign to display the overall leader board. The leader board sign works this way if the third line is left blank. |
+|`total:`            | Third line text for the leader board `top:` sign to display the overall leader board. <br/>The leader board sign works this way if the third line is left blank. |
 
 The following pictures show examples of the signs using the configuration below them.
 
@@ -86,5 +86,7 @@ For example
 * `/boost setsign stats` to create a sign to show a player's game statistics.
 * `/boost setsign join Arena1` to create a join sign for a game named Arena1.
 * `/boost setsign top weekly` to create a weekly leader board sign.
+* `/boost setsign stats Arena2` to create a sign to show a player's game statistics for Arena2.
+* `/boost setsign top monthly Arena2` to create a monthly leader board sign for Arena2.
 
 Sign text will be formatted and colored as specified in the entries in the `signs:` configuration section of messages.yml.
