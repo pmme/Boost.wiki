@@ -9,7 +9,7 @@ The leader board placeholders follow a pattern: `%boost_top_<period>_<position>_
 * `<position>` is one of `first`, `second`, `third`, `fourth`, `fifth`, `sixth`, `seventh`, `eighth`, `ninth` or `tenth`.
 * `<stat>` is one of `player`, `wins`, `losses`, `games` or `rank`.
 
-The full expanded list of leader board placeholders are as follows:
+A list of example leader board placeholders are as follows:
 
 ## Overall leader board
 |Placeholder |Retrieved value |
@@ -136,3 +136,28 @@ Some combinations will retrieve the same value (e.g. all that fetch the player's
 |`%boost_player_daily_losses%` | Number of games lost by the player today. |
 |`%boost_player_daily_games%` | Number of games played by the player today. |
 |`%boost_player_daily_rank%` | Overall rank of the player today. |
+
+# Game placeholders
+
+## General placeholder pattern
+The game placeholders follow a pattern: `%boost_game_<game>_<parameter>%` where the values in < > are each one of the following:
+
+* `<game>` is one of your game nodes under [`games:`](https://github.com/pmme/Boost/wiki/config.yml#games) in [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml).
+* `<parameter>` is one of `players`, `playing`, `min`, `max`, `time` or `status`.
+
+For the following examples assume that you have a game node `Arena1:` under `games:` in [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml).
+```
+games:
+  Arena1:   <- This value must be used in the placeholder.
+    name: '&6Arena1'
+    ...
+```
+
+|Placeholder |Retrieved value |
+|-----------------|-------------------|
+|`%boost_game_Arena1_players%` | Total players in the game (queuing, playing, spectating).|
+|`%boost_game_Arena1_playing%` | Active players in the game (i.e. playing but have not lost).|
+|`%boost_game_Arena1_min%` | Minimum number of players required for the game to start.|
+|`%boost_game_Arena1_max%` | Maximum number of players allowed in the game.| 
+|`%boost_game_Arena1_time%` | Remaining queuing time before the game starts.<br/>Returns an empty string if the game is not counting down to start.|
+|`%boost_game_Arena1_status%` | Current status of the game. Returns one of the following values:<br/>QUEUING, RUNNING or STOPPED.|
