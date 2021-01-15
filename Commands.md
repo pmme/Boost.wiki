@@ -8,8 +8,11 @@ The following commands can be used by regular players.
 | /boost join &lt;game&gt;    | Join the named game                  |
 | /boost leave          | Leave your current game              |
 | /boost stats &lt;player&gt; | Display game stats for player        |
+| /boost stats &lt;player&gt; &lt;game&gt; | Display game stats for player for the specified game arena |
 | /boost top            | Display leader board                 |
+| /boost top &lt;game&gt;| Display leader board for the specified game arena|
 | /boost top &lt;Daily/Weekly/Monthly&gt;| Display periodic leader board|
+| /boost top &lt;Daily/Weekly/Monthly&gt; &lt;game&gt;| Display periodic leader board for the specified game arena|
 | /boost status         | Get a list of games and their status |
 
 # Admin commands
@@ -81,7 +84,9 @@ The following command can only be used by players with appropriate [permission](
 | Command                        | Result                                                                   |
 |--------------------------------|--------------------------------------------------------------------------|
 | /boost delstats *                                       | Delete all game stats for all players.                                    |
+| /boost delstats * &lt;game&gt;                          | Delete all game stats for all players for the specified game arena.       |
 | /boost delstats &lt;player&gt;                          | Delete game stats for player.                                             |
+| /boost delstats &lt;player&gt; &lt;game&gt;             | Delete game stats for player for the specified game arena.                |
 | /boost build [player]                                   | Enable building for player or self (to modify arenas).                            |
 | /boost nobuild [player]                                 | Turn off building for player or self (to return to playing after building).       |
 
