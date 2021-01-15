@@ -155,9 +155,9 @@ games:
 
 |Placeholder |Retrieved value |
 |-----------------|-------------------|
-|`%boost_game_Arena1_players%` | Total players in the game (queuing, playing, spectating).|
-|`%boost_game_Arena1_playing%` | Active players in the game (i.e. playing but have not lost).|
-|`%boost_game_Arena1_min%` | Minimum number of players required for the game to start.|
-|`%boost_game_Arena1_max%` | Maximum number of players allowed in the game.| 
-|`%boost_game_Arena1_time%` | Remaining queuing time before the game starts.<br/>Returns an empty string if the game is not counting down to start.|
-|`%boost_game_Arena1_status%` | Current status of the game. Returns one of the following values:<br/>QUEUING, RUNNING or STOPPED.|
+|`%boost_game_arena1_players%` | Total players in the game (queuing, playing, spectating).|
+|`%boost_game_arena1_playing%` | Active players in the game (i.e. playing but have not lost).|
+|`%boost_game_arena1_min%` | Minimum number of players required for the game to start.|
+|`%boost_game_arena1_max%` | Maximum number of players allowed in the game.| 
+|`%boost_game_arena1_time%` | Remaining queuing time before the game starts.<br/>Returns an empty string if the game is not counting down to start.|
+|`%boost_game_arena1_status%` | Current status of the game. Returns one of the following values:<br/>QUEUING, RUNNING or STOPPED.|
