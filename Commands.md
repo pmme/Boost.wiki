@@ -29,7 +29,6 @@ The following command can only be used by players with appropriate [permission](
 | /boost addgameworld &lt;world&gt;                       | Add a world to be managed by Boost.                          |
 | /boost removegameworld &lt;world&gt;                    | Remove world from Boost management.<br/>Returns to normal gamemode.|
 | /boost setmainlobby [world x y z]                       | Set the spawn point for the main lobby.<br/>Uses your position if world and coordinates are not supplied.|
-| /boost setsign [cmd] [option/game]                      | Set the [Boost command text](https://github.com/pmme/Boost/wiki/messages.yml#sign-text) on the [sign](https://github.com/pmme/Boost/wiki/messages.yml#sign-text) you are looking at.|
 | /boost togglelobbyboost                                 | Toggle the ability for players to Boost themselves in a game lobby.|
 | /boost addwincommand &lt;daily/weekly/monthly&gt; &lt;first/second/third&gt; | Add a command executed for the period leader board position.|
 | /boost removewincommand &lt;daily/weekly/monthly&gt; &lt;first/second/third&gt; &lt;index&gt; | Remove the numbered win command.|
@@ -39,6 +38,26 @@ The following command can only be used by players with appropriate [permission](
 | /boost setstartdelay &lt;milliseconds&gt; | Set the delay before players can boost after a game starts.|
 | /boost allowcommand &lt;cmd&gt; | Allow players to use the command while playing.|
 | /boost blockcommand &lt;cmd&gt; | Stop players using the command while playing.|
+
+## Sign text setting
+Boost signs are easy to create with the `/boost setsign` command. Face a sign and enter the command with appropriate options. 
+
+`/boost setsign [signtype] [option/game]`
+
+The `[signtype]` and `[option]` parameter in the command must match one of the values under `signs:` in [messages.yml](https://github.com/pmme/Boost/wiki/messages.yml#sign-text).
+
+| Command                        | Result                                                                   |
+|--------------------------------|--------------------------------------------------------------------------|
+| /boost setsign join Arena1 | Set the sign text to create a join sign for a game named Arena1.|
+| /boost setsign leave | Set the sign text to create a sign to leave your current game (usually while queuing). |
+| /boost setsign status | Set the sign text to create a sign to show the status of all game arenas. |
+| /boost setsign stats | Set the sign text to create a sign to show a player's game statistics.|
+| /boost setsign stats Arena1 | Set the sign text to create a sign to show a player's game statistics for Arena1.|
+| /boost setsign top | Set the sign text to create an all-time leader board sign. |
+| /boost setsign top daily | Set the sign text to create a daily leader board sign. |
+| /boost setsign top weekly | Set the sign text to create a weekly leader board sign. |
+| /boost setsign top monthly Arena2 | Set the sign text to create a monthly leader board sign for Arena2.|
+| /boost setsign top Arena1 | Set the sign text to create an all-time leader board sign for Arena1.|
 
 ## Game-specific configuration
 | Command                        | Result                                                                   |
