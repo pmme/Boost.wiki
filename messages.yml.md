@@ -80,7 +80,7 @@ signs:
   total: 'All time'
 ```
 
-Boost signs are easy to create with the `/boost setsign` [command](https://github.com/pmme/Boost/wiki/Commands). Face a sign and use the sign type from the list above. For signs that require a game name or time period, add that after the sign type.
+Boost signs are easy to create with the `/boost setsign` [command](https://github.com/pmme/Boost/wiki/Commands#sign-text-setting). Face a sign and use the sign type from the list above. For signs that require a game name or time period, add that after the sign type.
 
 For example
 * `/boost setsign stats` to create a sign to show a player's game statistics.
