@@ -15,7 +15,7 @@ Physics settings control the movement of players when they are boosted (successf
 |`min_horizontal_velocity:` <br/>`max_horizontal_velocity:` | Minimum and maximum speed a player is thrown away from you if you hit them. <br/>Scaled by your distance from them when you hit. |
 |`block_hit_horizontal_velocity:` | Speed a player is thrown away from you if you hit the block they're standing on. |
 |`target_box_width:` <br/>`target_box_height:` | Width and height of the box to check above the block you hit for a player to Boost. <br/>A larger box width makes it easier to target players from a distance. |
-|`cooldown:` | Time in milliseconds that a player must wait after boosting before they can boost again.<br/>Set to 0 to disable but this allows spam-clicking or holding the mouse button. |
+|`cooldown:` | Time in milliseconds that a player must wait after boosting before they can boost again.<br/>Set to 0 to disable but this allows spam-clicking or holding the mouse button.<br/>This is also the duration of the glowing effect if `glow_after_boost:` is enabled.|
 |`game_start_boost_delay:` | Time in seconds that all players must wait after a game starts before they can boost themselves or others.<br/>This allows players to get their bearings in the game arena and plan their opening move.<br/>Set to 0 to disable.<br/>See also the `bar:` configuration, below.|
 
 ### Database
@@ -96,6 +96,12 @@ Each particle type has the following configuration settings.
 |`type:`             | Some particles, e.g. `BLOCK_DUST`, require additional data in the form of `BlockData` or `MaterialData` (depending on your server version).<br/>Specify the data type here if your chosen particle requires it.|
 |`number:`           | Specify the number of particles to spawn at each point. |
 |`spacing:`          | Only the `boost:` particle makes use of `spacing:`.<br/>Specifies the spacing between points where the particle(s) will be spawned along your line of sight.<br/>The line ends at the first block that you hit or at the game's `target_dist:`, whichever is reached first.|
+
+### Glowing - highlight players
+Boost can optionally make a player glow when they click to boost. The aim is to make it a bit easier to find your opponents amongst the platforms in the game arena when they attack. The glow lasts only as long as the `physics:`, `cooldown:` setting.
+| Configuration node | Meaning                                        |
+|--------------------|------------------------------------------------|
+|`glow_after_boost:` | Set `true` to highlight players by the glowing effect after they click to boost. |
 
 ### Boss-bar
 During periods when an action is delayed, Boost can optionally display the boss-bar. Settings for the color and style of the boss-bar are under the `bar:` node.
