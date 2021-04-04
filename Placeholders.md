@@ -1,5 +1,20 @@
 The following placeholders are supported by Boost for use with [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
 
+### Holograms
+You can use these PAPI-supported placeholders on holograms. You will need a hologram plugin _and_ a plugin to allow that hologram plugin to use placeholders through PlaceholderAPI _and_ [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)
+
+e.g. [Holographic Displays](https://dev.bukkit.org/projects/holographic-displays), AND [Holographic Extension](https://www.spigotmc.org/resources/holographicextension.18461/) or [Holographic Placeholders](https://www.spigotmc.org/resources/holographic-placeholders.64535/), AND [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)
+
+Example command: "/hd create topMontly First: {slow}%boost_top_monthly_first_player% - {slow}%boost_top_monthly_first_wins% wins"
+
+That will create a hologram called topMonthly with one line showing the top player and their win count over the last month, e.g. "First: pmme - 99 wins". You would then use "/hd addline topMonthly ..." to add extra lines for the second player, third and so on. Specifying {slow} update speed means it will update every 5 seconds, which should be fast enough for general use.
+
+e.g. [Holograms](https://www.spigotmc.org/resources/holograms.4924/), AND [Holograms-Placeholders](https://www.spigotmc.org/resources/holograms-placeholders.19813/), AND [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)
+
+Example command: "/holograms create arena1weekly 1st %boost_top_weekly_first_player_Arena3% - %boost_top_weekly_first_wins_Arena3%"
+
+That will create a hologram called arena1weekly with one line showing the top player and their win count in a game named Arena3 over the last week, e.g. "1st pmme - 43". You would then use "/holograms addline arena1weekly ..." to add extra lines for the second player, third and so on.
+
 # Leader board placeholders
 
 ## General placeholder pattern
