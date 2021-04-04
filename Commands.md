@@ -71,7 +71,7 @@ The `[signtype]` and `[option]` parameter in the command must match one of the v
 | /boost deletestart &lt;game&gt; &lt;startNode&gt;       | Delete the named start spawn.|
 | /boost setlobby &lt;game&gt; [world x y z]              | Set the lobby spawn position.<br/>Uses your position if world and coordinates are not supplied.|
 | /boost setloss &lt;game&gt; [world x y z]               | Set the spawn position on losing.<br/>Uses your position if world and coordinates are not supplied.|
-| /boost testtp &lt;game&gt; &lt;lobby|loss&gt;           | Test your configuration by teleporting yourself to the lobby or loss spawn of the named game.|
+| /boost testtp &lt;game&gt; &lt;lobby/loss&gt;           | Test your configuration by teleporting yourself to the lobby or loss spawn of the named game.|
 | /boost testtp &lt;game&gt; &lt;start&gt; &lt;startNode&gt; | Test your configuration by teleporting yourself to the named start spawn.|
 | /boost setspread &lt;game&gt; &lt;startNode&gt; &lt;spread&gt; | Set the player spread at start at the named start spawn.|
 | /boost setreturn &lt;game&gt; &lt;on/off&gt;            | Set that players teleport to the start position instead of losing when falling to ground.|
