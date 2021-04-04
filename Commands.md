@@ -67,10 +67,13 @@ The `[signtype]` and `[option]` parameter in the command must match one of the v
 | /boost setdisplayname &lt;game&gt; &lt;display name&gt; | Set a display name for the game.<br/>Use & prefix for formats and colours.|
 | /boost setground &lt;game&gt; [yPos]                    | Set a losing ground level.<br/>Uses your position if yPos is not supplied.<br/>Set to -1 to disable. |
 | /boost setceiling &lt;game&gt; [yPos]                   | Set a winning ceiling level.<br/>Uses your position if yPos is not supplied.<br/>Set to -1 to disable. |
-| /boost setstart &lt;game&gt; [world x y z]              | Set the start spawn position.<br/>Uses your position if world and coordinates are not supplied.|
+| /boost setstart &lt;game&gt; &lt;startNode&gt; [world x y z]  | Set the named start spawn position.<br/>Uses your position if world and coordinates are not supplied.|
+| /boost deletestart &lt;game&gt; &lt;startNode&gt;       | Delete the named start spawn.|
 | /boost setlobby &lt;game&gt; [world x y z]              | Set the lobby spawn position.<br/>Uses your position if world and coordinates are not supplied.|
 | /boost setloss &lt;game&gt; [world x y z]               | Set the spawn position on losing.<br/>Uses your position if world and coordinates are not supplied.|
-| /boost setspread &lt;game&gt; &lt;spread&gt;            | Set the player spread at start.|
+| /boost testtp &lt;game&gt; &lt;lobby|loss&gt;           | Test your configuration by teleporting yourself to the lobby or loss spawn of the named game.|
+| /boost testtp &lt;game&gt; &lt;start&gt; &lt;startNode&gt; | Test your configuration by teleporting yourself to the named start spawn.|
+| /boost setspread &lt;game&gt; &lt;startNode&gt; &lt;spread&gt; | Set the player spread at start at the named start spawn.|
 | /boost setreturn &lt;game&gt; &lt;on/off&gt;            | Set that players teleport to the start position instead of losing when falling to ground.|
 | /boost setboostblock &lt;game&gt;                       | Set that players will get boosted when stepping on the type of block you are holding.<br/>Run the command while holding nothing to disable.|
 | /boost setguiitem &lt;game&gt;                          | Set the item to show in the GUI to join the game to the item you are holding.<br/>Sets the main item to open the GUI if you don't specify a game name.|
