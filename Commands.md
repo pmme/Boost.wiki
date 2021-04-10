@@ -60,6 +60,7 @@ The `[signtype]` and `[option]` parameter in the command must match one of the v
 | /boost setsign top Arena1 | Set the sign text to create an all-time leader board sign for Arena1.|
 
 ## Game-specific configuration
+The following commands set the [configuration](https://github.com/pmme/Boost/wiki/config.yml) for the game specified in the command, which is stored in [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml).
 | Command                        | Result                                                                   |
 |--------------------------------|--------------------------------------------------------------------------|
 | /boost creategame &lt;game&gt;                          | Create a game configuration.<br/>At this point the game is is not ready but its main configuration is created.|
