@@ -138,9 +138,10 @@ NOTE: The text in the display name (see `name:`) for a game must match the confi
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
 |`name:` | Coloured and formatted name to show for this game. Must match the node name under `games:` if the format codes were stripped away. |
-|`ground:` | The Y value at which a falling player will lose this Boost game. There does not need to be a floor at this height. Set to -1 to disable. |
-|`ceiling:` | The Y value at which a player will win this Boost game. There does not need to be a platform at this height. Set to -1 to disable. |
-|`return_to_start_at_ground:`| Set `true` to have players teleport to the start position if they fall to ground instead of losing.|
+|`game_type:` | Specifies the type of game play and how to win in this Boost game.<br/> `Elimination` - Boost players off their platforms until only you remain. This is the original concept and default.<br/> `Elimination_race` - Race to the top but don't get boosted and fall.<br/> `Race` - Race to the top. Start again if you fall.<br/> `Parkour` - Try to reach the top independently, not racing others.|
+|`ground:` | The Y value at which a falling player will lose this Boost game. There does not need to be a floor at this height. Set to -1 to disable.<br/>Required for `Elimination` and `Elimination_race` game types.<br/>Optional for `Race` and `Parkour` game types if `return_to_start_at_ground:` is also used. |
+|`ceiling:` | The Y value at which a player will win this Boost game. There does not need to be a platform at this height. Set to -1 to disable.<br/>Required for `Elimination_race`, `Race` and `Parkour` game types.<br/>Not used for `Elimination` game type. |
+|`return_to_start_at_ground:`| Set `true` to have players teleport to the start position if they fall to ground instead of losing.<br/>Optional for `Race` and `Parkour` game types if `ground:` is also used.<br/>Not used for `Elimination` and `Elimination_race` game types.|
 |`boost_block:` | The material name of a block that will automatically boost a player when they stand on it. <br/>Set to an empty string '' to not use a boost block type. |
 |`target_dist:` | The maximum distance to scan for a block to check for a player to boost above that block. If this is larger than the 3D diagonal of the game arena then boosting works from any distance, but you can reduce the limit so players must get closer. |
 |`min_players:` | The minimum number of players required for this game to be played. When the minimum number of players have joined the game the queue timer will begin before the game starts to allow other players to join. |
