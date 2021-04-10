@@ -35,7 +35,7 @@ The following command can only be used by players with appropriate [permission](
 | /boost testwincommands &lt;daily/weekly/monthly&gt; &lt;first/second/third&gt; [player] | Run the win commands as a test.<br/>Runs on you if no player name is supplied.|
 | /boost showwincommands | Show the array of commands executed for the leader board positions.|
 | /boost setcooldown &lt;milliseconds&gt; | Set the cool down delay in milliseconds between boosts.<br/>0 disables the cool down. |
-| /boost setstartdelay &lt;milliseconds&gt; | Set the delay before players can boost after a game starts.|
+| /boost setstartdelay &lt;milliseconds&gt; | Set the delay before players can boost after a game starts.<br/>0 disables the start delay.|
 | /boost allowcommand &lt;cmd&gt; | Allow players to use the command while playing.|
 | /boost blockcommand &lt;cmd&gt; | Stop players using the command while playing.|
 
@@ -65,8 +65,9 @@ The `[signtype]` and `[option]` parameter in the command must match one of the v
 | /boost creategame &lt;game&gt;                          | Create a game configuration.<br/>At this point the game is is not ready but its main configuration is created.|
 | /boost deletegame &lt;game&gt; confirm                  | Delete a game configuration.<br/>Must end in 'confirm'.                                        |
 | /boost setdisplayname &lt;game&gt; &lt;display name&gt; | Set a display name for the game.<br/>Use & prefix for formats and colours.|
-| /boost setground &lt;game&gt; [yPos]                    | Set a losing ground level.<br/>Uses your position if yPos is not supplied.<br/>Set to -1 to disable. |
-| /boost setceiling &lt;game&gt; [yPos]                   | Set a winning ceiling level.<br/>Uses your position if yPos is not supplied.<br/>Set to -1 to disable. |
+| /boost setgametype &lt;game&gt; &lt;game type&gt;       | Set the type of game play for the game.<br/>The game type should be one of `Elimination`, `Elimination_race`, `Race` or `Parkour`.|
+| /boost setground &lt;game&gt; [yPos]                    | Set a losing ground level.<br/>Uses your position if yPos is not supplied.<br/>Set to -1 to disable.<br/>Required for `Elimination` and `Elimination_race` game types.<br/>Optional for `Race` and `Parkour` game types. |
+| /boost setceiling &lt;game&gt; [yPos]                   | Set a winning ceiling level.<br/>Uses your position if yPos is not supplied.<br/>Set to -1 to disable.<br/>Required for `Elimination_race`, `Race` and `Parkour` game types.<br/>Not used for `Elimination` game type. |
 | /boost setstart &lt;game&gt; &lt;startNode&gt; [world x y z]  | Set the named start spawn position.<br/>Uses your position if world and coordinates are not supplied.|
 | /boost deletestart &lt;game&gt; &lt;startNode&gt;       | Delete the named start spawn.|
 | /boost setlobby &lt;game&gt; [world x y z]              | Set the lobby spawn position.<br/>Uses your position if world and coordinates are not supplied.|
@@ -74,7 +75,7 @@ The `[signtype]` and `[option]` parameter in the command must match one of the v
 | /boost testtp &lt;game&gt; &lt;lobby/loss&gt;           | Test your configuration by teleporting yourself to the lobby or loss spawn of the named game.|
 | /boost testtp &lt;game&gt; &lt;start&gt; &lt;startNode&gt; | Test your configuration by teleporting yourself to the named start spawn.|
 | /boost setspread &lt;game&gt; &lt;startNode&gt; &lt;spread&gt; | Set the player spread at start at the named start spawn.|
-| /boost setreturn &lt;game&gt; &lt;on/off&gt;            | Set that players teleport to the start position instead of losing when falling to ground.|
+| /boost setreturn &lt;game&gt; &lt;on/off&gt;            | Set that players teleport to the start position instead of losing when falling to ground.<br/>Optional for `Race` and `Parkour` game types.<br/>Not used for `Elimination` and `Elimination_race` game types.|
 | /boost setboostblock &lt;game&gt;                       | Set that players will get boosted when stepping on the type of block you are holding.<br/>Run the command while holding nothing to disable.|
 | /boost setguiitem &lt;game&gt;                          | Set the item to show in the GUI to join the game to the item you are holding.<br/>Sets the main item to open the GUI if you don't specify a game name.|
 | /boost setminplayers &lt;game&gt; &lt;min&gt;           | Set the minimum player count required to start the game.|
@@ -86,14 +87,14 @@ The `[signtype]` and `[option]` parameter in the command must match one of the v
 | /boost removewincommand &lt;game&gt; &lt;index&gt; | Remove the numbered win command.|
 | /boost testwincommands &lt;game&gt; [player] | Run the win commands as a test.<br/>Runs on you if no player name is supplied.|
 | /boost showwincommands &lt;game&gt; | Show the array of commands executed for the winner.|
-| /boost requirespermission &lt;game&gt; &lt;true/false&gt;| Set `true` to require players to have the specific [`boost.join.<game name>` permission](https://github.com/pmme/Boost/wiki/Permissions) to join this game. Set `false` to allow any player with the general [`boost.join` permission](https://github.com/pmme/Boost/wiki/Permissions) to join.|
+| /boost requirespermission &lt;game&gt; &lt;true/false&gt;| Set `true` to require players to have the specific [`boost.join.<game name>` permission](https://github.com/pmme/Boost/wiki/Permissions) to join this game.<br/>Set `false` to allow any player with the general [`boost.join` permission](https://github.com/pmme/Boost/wiki/Permissions) to join.|
 | /boost showgameconfig &lt;game&gt; | Show the game configuration values from the config file in the game chat. |
 
 
 ## Game management
 | Command                        | Result                                                                   |
 |--------------------------------|--------------------------------------------------------------------------|
-| /boost queue &lt;game&gt;                               | Start queuing the named game.                                             |
+| /boost queue &lt;game&gt;                               | Start queuing the named game so players can join. This is used during design to begin a one-off game session.<br/>During normal operation games are set to autoqueue, so this command is not required.<br/>You can use this command if you want to actively control the game players can join for a live stream or similar.|
 | /boost queue *                                          | Start all games queuing. |
 | /boost start &lt;game&gt;                               | Force-start the named game.                                               |
 | /boost end *                                            | Force-end all games.                                                      |
