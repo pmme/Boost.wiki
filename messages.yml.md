@@ -53,6 +53,7 @@ Formatting and letter-case differences in the signs in game are ignored when loo
 |`title:`            | The first line of all Boost signs must match this value. |
 |`join:`             | Second line text to join a Boost game. <br/>The game must be named on the third line. |
 |`leave:`            | Second line text to leave any Boost game. <br/>Any text in the third or fourth line is ignored. |
+|`win:`              | Second line text to win a Boost game.<br/>The game must be named on the third line.|
 |`status:`           | Second line text to display the status of all boost games. <br/>Any text in the third or fourth line is ignored. |
 |`stats:`            | Second line text to display a player's game statistics. <br/>Third line can optionally contain a formatted game arena name.<br/>Any text in the fourth line is ignored. |
 |`top:`              | Second line text to display the leader board. <br/>Third line can be a time period for daily, weekly or monthly leader board. <br/>Fourth line can optionally contain a formatted game arena name. |
@@ -78,6 +79,7 @@ signs:
   weekly: '&fWeekly'
   monthly: '&fMonthly'
   total: 'All time'
+  win: '&fClick to WIN!'
 ```
 
 Boost signs are easy to create with the `/boost setsign` [command](https://github.com/pmme/Boost/wiki/Commands#sign-text-setting). Face a sign and use the sign type from the list above. For signs that require a game name or time period, add that after the sign type.
@@ -88,5 +90,6 @@ For example
 * `/boost setsign top weekly` to create a weekly leader board sign.
 * `/boost setsign stats Arena2` to create a sign to show a player's game statistics for Arena2.
 * `/boost setsign top monthly Arena2` to create a monthly leader board sign for Arena2.
+* `/boost setsign win Arena1` to create a win sign for a game named Arena1.
 
 Sign text will be formatted and colored as specified in the entries in the `signs:` configuration section of messages.yml.
