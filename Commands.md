@@ -50,6 +50,7 @@ The `[signtype]` and `[option]` parameter in the command must match one of the v
 |--------------------------------|--------------------------------------------------------------------------|
 | /boost setsign join Arena1 | Set the sign text to create a join sign for a game named Arena1.|
 | /boost setsign leave | Set the sign text to create a sign to leave your current game (usually while queuing). |
+| /boost setsign win | Set the sign text to create a sign that players click to win a race or parkour game.<br/>This is an alternative to setting a ceiling or a win-block.|
 | /boost setsign status | Set the sign text to create a sign to show the status of all game arenas. |
 | /boost setsign stats | Set the sign text to create a sign to show a player's game statistics.|
 | /boost setsign stats Arena1 | Set the sign text to create a sign to show a player's game statistics for Arena1.|
@@ -77,6 +78,7 @@ The following commands set the [configuration](https://github.com/pmme/Boost/wik
 | /boost testtp &lt;game&gt; &lt;start&gt; &lt;startNode&gt; | Test your configuration by teleporting yourself to the named start spawn.|
 | /boost setspread &lt;game&gt; &lt;startNode&gt; &lt;spread&gt; | Set the player spread at start at the named start spawn.|
 | /boost setreturn &lt;game&gt; &lt;on/off&gt;            | Set that players teleport to the start position instead of losing when falling to ground.<br/>Optional for `Race` and `Parkour` game types.<br/>Not used for `Elimination` and `Elimination_race` game types.|
+| /boost setwinblock &lt;game&gt;                         | Set that players will win the named race or parkour game if they click the type of block that you are holding.<br/>Run the command while holding nothing to disable clicking a block to win.<br/>This is an alternative to setting a ceiling or placing a win-sign.|
 | /boost setboostblock &lt;game&gt;                       | Set that players will get boosted when stepping on the type of block you are holding.<br/>Run the command while holding nothing to disable.|
 | /boost setguiitem &lt;game&gt;                          | Set the item to show in the GUI to join the game to the item you are holding.<br/>Sets the main item to open the GUI if you don't specify a game name.|
 | /boost setminplayers &lt;game&gt; &lt;min&gt;           | Set the minimum player count required to start the game.|
