@@ -1,159 +1,120 @@
-## Click [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml) to see the default contents.
+Boost provides tab-complete to help with command entry, showing relevant suggestions for each parameter be that a command, a game name or a player name.
 
-### Languages
-Boost comes with multiple languages. You can add your own by providing files with a prefix and adding the prefix to `languages:`.
-| Configuration node | Meaning                                        |
-|--------------------|------------------------------------------------|
-|`languages:` | List languages that can be used. Each is actually the 2 char prefix for the files for that language. |
-|`language:` | Currently selected language. Use `language: en` for English, which loads the files with no prefix. |
+# Player commands
+The following commands can be used by regular players.
+| Command               | Result                               |
+|-----------------------|--------------------------------------|
+| /boost                | Display Boost command help           |
+| /boost join &lt;game&gt;    | Join the named game                  |
+| /boost leave          | Leave your current game              |
+| /boost stats &lt;player&gt; | Display game stats for player        |
+| /boost stats &lt;player&gt; &lt;game&gt; | Display game stats for player for the specified game arena |
+| /boost top            | Display leader board                 |
+| /boost top &lt;game&gt;| Display leader board for the specified game arena|
+| /boost top &lt;Daily/Weekly/Monthly&gt;| Display periodic leader board|
+| /boost top &lt;Daily/Weekly/Monthly&gt; &lt;game&gt;| Display periodic leader board for the specified game arena|
+| /boost status         | Get a list of games and their status |
 
-### Physics
-Physics settings control the movement of players when they are boosted (successfully hit or targeted by a boost stick). There are separate horizontal settings for hitting the block they stand on versus hitting the actual player.
-| Configuration node | Meaning                                        |
-|--------------------|------------------------------------------------|
-|`vertical_velocity:` | Speed with which a player is thrown into the air when boosted. |
-|`min_horizontal_velocity:` <br/>`max_horizontal_velocity:` | Minimum and maximum speed a player is thrown away from you if you hit them. <br/>Scaled by your distance from them when you hit. |
-|`block_hit_horizontal_velocity:` | Speed a player is thrown away from you if you hit the block they're standing on. |
-|`target_box_width:` <br/>`target_box_height:` | Width and height of the box to check above the block you hit for a player to Boost. <br/>A larger box width makes it easier to target players from a distance. |
-|`cooldown:` | Time in milliseconds that a player must wait after boosting before they can boost again.<br/>Set to 0 to disable but this allows spam-clicking or holding the mouse button.<br/>This is also the duration of the glowing effect if `glow_after_boost:` is enabled.|
-|`game_start_boost_delay:` | Time in seconds that all players must wait after a game starts before they can boost themselves or others.<br/>This allows players to get their bearings in the game arena and plan their opening move.<br/>Set to 0 to disable.<br/>See also the `bar:` configuration, below.|
+# Admin commands
+The following command can only be used by players with appropriate [permission](https://github.com/pmme/Boost/wiki/Permissions) or server OP.
 
-### Database
-Player win, loss and games played statistics are stored in a database for display via the leader board commands or signs. You can choose between using an existing MySQL server, which requires extra configuration, or a SQLite local database file, which requires no further configuration.
-| Configuration node | Meaning                                        |
-|--------------------|------------------------------------------------|
-|`SQLite:` | Set `true` for a local database with no configuration required.  <br/>Set `false` for MySQL, which requires `sql:` parameters. |
-|`host:` <br/>`port:` | IP address and port for your MySQL server. <br/>`SQLite:` must be set to `false` to use MySQL. |
-|`database:` | Name to use for the statistics database for Boost. |
-|`user:` <br/>`password:` | Username and password required to connect to your MySQL server. <br/>The login name must have permission to create a new database. |
+## General configuration
+| Command                        | Result                                                                   |
+|--------------------------------|--------------------------------------------------------------------------|
+| /boost language &lt;lang code&gt; | Set and load another supported language by a 2-character language prefix. |
+| /boost on                                               | Turn the Boost game and controls on.                                      |
+| /boost off                                              | Turn the Boost game and controls off.                                     |
+| /boost updateconfig | Update the config files to contain the latest content.<br/>Ensures all config files contain all currently available entries as opposed to generating a fresh new file and copying your own customisation across.|
+| /boost reload                                           | End all games, reload config, and re-initialize.                          |
+| /boost addgameworld &lt;world&gt;                       | Add a world to be managed by Boost.                          |
+| /boost removegameworld &lt;world&gt;                    | Remove world from Boost management.<br/>Returns to normal gamemode.|
+| /boost setmainlobby [world x y z]                       | Set the spawn point for the main lobby.<br/>Uses your position if world and coordinates are not supplied.|
+| /boost togglelobbyboost                                 | Toggle the ability for players to Boost themselves in a game lobby.|
+| /boost addwincommand &lt;daily/weekly/monthly&gt; &lt;first/second/third&gt; | Add a command executed for the period leader board position.|
+| /boost removewincommand &lt;daily/weekly/monthly&gt; &lt;first/second/third&gt; &lt;index&gt; | Remove the numbered win command.|
+| /boost testwincommands &lt;daily/weekly/monthly&gt; &lt;first/second/third&gt; [player] | Run the win commands as a test.<br/>Runs on you if no player name is supplied.|
+| /boost showwincommands | Show the array of commands executed for the leader board positions.|
+| /boost setcooldown &lt;milliseconds&gt; | Set the cool down delay in milliseconds between boosts.<br/>0 disables the cool down. |
+| /boost setstartdelay &lt;milliseconds&gt; | Set the delay before players can boost after a game starts.<br/>0 disables the start delay.|
+| /boost allowcommand &lt;cmd&gt; | Allow players to use the command while playing.|
+| /boost blockcommand &lt;cmd&gt; | Stop players using the command while playing.|
 
-### World naming
-Listing one or more worlds here will limit Boost to working in only those worlds, enabling you to have other game modes or mini games in other worlds, e.g. Survival.
-| Configuration node | Meaning                                        |
-|--------------------|------------------------------------------------|
-|`boost_worlds:` | List of the world names in which the Boost plugin will operate. If this setting is blank Boost will work in all worlds.  <br/>If you have provided a specific world and you find that you cannot build in your main world after installing Boost, check this setting. |
+## Sign text setting
+Boost signs are easy to create with the `/boost setsign` command. Face a sign and enter the command with appropriate options. 
 
-### Main lobby
-Upon joining a Boost world or server, players are teleported to the main lobby.
-| Configuration node | Meaning                                        |
-|--------------------|------------------------------------------------|
-|`world:` | Name of the world for the main lobby spawn point. |
-|`x:` `y:` `z:` | Coordinates of the main lobby spawn point for players joining the world or server. |
-|`yaw:` | Direction to face when teleported to the main lobby spawn point. |
+`/boost setsign [signtype] [option/game]`
 
-### Sounds
-Set the sounds made for specific events or actions in Boost.
-| Configuration node | Meaning                                        |
-|--------------------|------------------------------------------------|
-|`world_sound_range:`| Range in blocks that some sounds played in the world can be heard.|
-|`tick:`    | Clock tick during the final 5 seconds before a game starts. |
-|`join:`    | Joining a game while it is queuing. |
-|`leave:`   | Leaving a game. |
-|`start:`   | Announces the game has started. |
-|`win:`     | Indicates you won the game. |
-|`lose:`    | Indicates you lost. |
-|`boost:`   | When you click to boost another player. |
-|`boosted:` | When another player has boosted you. |
-|`stats:`   | When you click the sign showing your statistics. |
-|`leader:`  | When you click the leader board sign. |
+The `[signtype]` and `[option]` parameter in the command must match one of the values under `signs:` in [messages.yml](https://github.com/pmme/Boost/wiki/messages.yml#sign-text).
 
-### Game mode
-You can choose from any of the standard game modes for the play-states when in Boost.
-| Configuration node | Meaning                                        |
-|--------------------|------------------------------------------------|
-|`playing:` | While playing a game. |
-|`lost:`    | When you have lost your game but the game is yet to finish. |
-|`lobby:`   | When you join the Boost world or server, or return to the main lobby after a game. |
-|`build:`   | When an admin switches to build mode with `/boost build`.|
+| Command                        | Result                                                                   |
+|--------------------------------|--------------------------------------------------------------------------|
+| /boost setsign join Arena1 | Set the sign text to create a join sign for a game named Arena1.|
+| /boost setsign leave | Set the sign text to create a sign to leave your current game (usually while queuing). |
+| /boost setsign win | Set the sign text to create a sign that players click to win a game.<br/>Optional for `Race`, `Elimination_race` or `Parkour` game types.<br/>This is an alternative to setting a ceiling or a win-block.|
+| /boost setsign status | Set the sign text to create a sign to show the status of all game arenas. |
+| /boost setsign stats | Set the sign text to create a sign to show a player's game statistics.|
+| /boost setsign stats Arena1 | Set the sign text to create a sign to show a player's game statistics for Arena1.|
+| /boost setsign top | Set the sign text to create an all-time leader board sign. |
+| /boost setsign top daily | Set the sign text to create a daily leader board sign. |
+| /boost setsign top weekly | Set the sign text to create a weekly leader board sign. |
+| /boost setsign top monthly Arena2 | Set the sign text to create a monthly leader board sign for Arena2.|
+| /boost setsign top Arena1 | Set the sign text to create an all-time leader board sign for Arena1.|
 
-### Lobby behaviour
-You can choose whether players can boost themselves in a game lobby while it's queuing, i.e. while they are waiting for their game to start. Players can still only boost other players once the game starts. 
+## Game-specific configuration
+The following commands set the [configuration](https://github.com/pmme/Boost/wiki/config.yml) for the game specified in the command, which is stored in [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml).
+| Command                        | Result                                                                   |
+|--------------------------------|--------------------------------------------------------------------------|
+| /boost creategame &lt;game&gt;                          | Create a game configuration.<br/>At this point the game is is not ready but its main configuration is created.|
+| /boost deletegame &lt;game&gt; confirm                  | Delete a game configuration.<br/>Must end in 'confirm'.                                        |
+| /boost setdisplayname &lt;game&gt; &lt;display name&gt; | Set a display name for the game.<br/>Use & prefix for formats and colours.|
+| /boost setgametype &lt;game&gt; &lt;game type&gt;       | Set the type of game play for the game.<br/>The game type should be one of `Elimination`, `Elimination_race`, `Race` or `Parkour`.|
+| /boost setground &lt;game&gt; [yPos]                    | Set a losing ground level.<br/>Uses your position if yPos is not supplied.<br/>Set to -1 to disable.<br/>Required for `Elimination` and `Elimination_race` game types.<br/>Optional for `Race` and `Parkour` game types. |
+| /boost setceiling &lt;game&gt; [yPos]                   | Set a winning ceiling level.<br/>Uses your position if yPos is not supplied.<br/>Set to -1 to disable.<br/>Required for `Elimination_race`, `Race` and `Parkour` game types.<br/>Not used for `Elimination` game type.<br/>This is an alternative to setting a win-block or placing a win-sign.|
+| /boost setstart &lt;game&gt; &lt;startNode&gt; [world x y z]  | Set the named start spawn position.<br/>Uses your position if world and coordinates are not supplied.|
+| /boost deletestart &lt;game&gt; &lt;startNode&gt;       | Delete the named start spawn.|
+| /boost setlobby &lt;game&gt; [world x y z]              | Set the lobby spawn position.<br/>Uses your position if world and coordinates are not supplied.|
+| /boost setloss &lt;game&gt; [world x y z]               | Set the spawn position on losing.<br/>Uses your position if world and coordinates are not supplied.|
+| /boost testtp &lt;game&gt; &lt;lobby/loss&gt;           | Test your configuration by teleporting yourself to the lobby or loss spawn of the named game.|
+| /boost testtp &lt;game&gt; &lt;start&gt; &lt;startNode&gt; | Test your configuration by teleporting yourself to the named start spawn.|
+| /boost setspread &lt;game&gt; &lt;startNode&gt; &lt;spread&gt; | Set the player spread at start at the named start spawn.|
+| /boost setreturn &lt;game&gt; &lt;on/off&gt;            | Set that players teleport to the start position instead of losing when falling to ground.<br/>Optional for `Race` and `Parkour` game types.<br/>Not used for `Elimination` and `Elimination_race` game types.|
+| /boost setwinblock &lt;game&gt;                         | Set that players will win the named game if they click the type of block that you are holding.<br/>Run the command while holding nothing to disable clicking a block to win.<br/>Optional for `Race`, `Elimination_race` or `Parkour` game types.<br/>This is an alternative to setting a ceiling or placing a win-sign.|
+| /boost setboostblock &lt;game&gt;                       | Set that players will get boosted when stepping on the type of block you are holding.<br/>Run the command while holding nothing to disable.|
+| /boost setguiitem &lt;game&gt;                          | Set the item to show in the GUI to join the game to the item you are holding.<br/>Sets the main item to open the GUI if you don't specify a game name.|
+| /boost setminplayers &lt;game&gt; &lt;min&gt;           | Set the minimum player count required to start the game.|
+| /boost setmaxplayers &lt;game&gt; &lt;max&gt;           | Set the maximum player count allowed in the game.<br/>Set to 0 for no maximum number in the game.|
+| /boost setcountdown &lt;game&gt; &lt;time&gt;           | Set the queuing countdown before the game starts in seconds.|
+| /boost setannouncement &lt;game&gt; &lt;time&gt;        | Set the time period between announcements of the current countdown.|
+| /boost autoqueue &lt;game&gt; &lt;on/off&gt;            | Turn automatic queuing ON or OFF for the game.<br/>You should enable this once you have finished configuring this game and it's ready for players.|
+| /boost addwincommand &lt;game&gt; | Add a command executed for the winner.|
+| /boost removewincommand &lt;game&gt; &lt;index&gt; | Remove the numbered win command.|
+| /boost testwincommands &lt;game&gt; [player] | Run the win commands as a test.<br/>Runs on you if no player name is supplied.|
+| /boost showwincommands &lt;game&gt; | Show the array of commands executed for the winner.|
+| /boost requirespermission &lt;game&gt; &lt;true/false&gt;| Set `true` to require players to have the specific [`boost.join.<game name>` permission](https://github.com/pmme/Boost/wiki/Permissions) to join this game.<br/>Set `false` to allow any player with the general [`boost.join` permission](https://github.com/pmme/Boost/wiki/Permissions) to join.|
+| /boost showgameconfig &lt;game&gt; | Show the game configuration values from the config file in the game chat. |
 
-This is a good way for players to practice boosting themselves between platforms if you provide them in your game lobby. You could even provide the ever popular lobby parkour but in this case a long jump 'Boost parkour'.
-| Configuration node | Meaning                                        |
-|--------------------|------------------------------------------------|
-|`boost_while_queuing:` | Set `true` to allow boost jumping in the game queuing lobby. |
 
-### Command blocking
-Boost can block commands from other plugins for players that are actively playing a game. These settings are under `other_commands:` in [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml).
-| Configuration node | Meaning                                        |
-|--------------------|------------------------------------------------|
-|`block_while_playing:` | Set `true` to have Boost block commands from other plugins while playing. |
-|`allowed_commands:` | List of commands that are allowed while playing when command blocking is enabled. |
+## Game management
+| Command                        | Result                                                                   |
+|--------------------------------|--------------------------------------------------------------------------|
+| /boost queue &lt;game&gt;                               | Start queuing the named game so players can join. This is used during design to begin a one-off game session.<br/>During normal operation games are set to autoqueue, so this command is not required.<br/>You can use this command if you want to actively control the game players can join for a live stream or similar.|
+| /boost queue *                                          | Start all games queuing. |
+| /boost start &lt;game&gt;                               | Force-start the named game.                                               |
+| /boost end *                                            | Force-end all games.                                                      |
+| /boost end &lt;game&gt;                                 | Force-end the named game.                                                 |
+| /boost stop *                                           | Force-stop all games without re-queuing.                                  |
+| /boost stop &lt;game&gt;                                | Force-stop the game, no re-queuing.                                       |
+| /boost cleargames                                       | End and unload all games. Needs a reload after this.                      |
 
-### Particles
-Boost can optionally show particles for certain events or actions during a game. This file, [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml), contains the default particle configuration. Particles can also be specified on each [boost stick](https://github.com/pmme/Boost/wiki/boostSticks.yml) and those take precedence over these defaults.
-| Configuration node | Meaning                                        |
-|--------------------|------------------------------------------------|
-|`boost:`            | A stream of particles along your line of sight when you click to boost. |
-|`hit:`              | A burst of particles above the block that you hit when you click to boost. |
-|`boosted:`          | A burst of particles where a player was standing if you boost that player. |
+## Player and statistics management
+| Command                        | Result                                                                   |
+|--------------------------------|--------------------------------------------------------------------------|
+| /boost delstats *                                       | Delete all game stats for all players.                                    |
+| /boost delstats * &lt;game&gt;                          | Delete all game stats for all players for the specified game arena.       |
+| /boost delstats &lt;player&gt;                          | Delete game stats for player.                                             |
+| /boost delstats &lt;player&gt; &lt;game&gt;             | Delete game stats for player for the specified game arena.                |
+| /boost build [player]                                   | Enable building for player or self (to modify arenas).                            |
+| /boost nobuild [player]                                 | Turn off building for player or self (to return to playing after building).       |
 
-Each particle type has the following configuration settings.
-| Configuration node | Meaning                                        |
-|--------------------|------------------------------------------------|
-|`particle:`         | The name of the particle to spawn.<br/>The names must come from the list in [org.bukkit.Particle](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html).<br/>Set to `''` to disable spawning that particle. |
-|`type:`             | Some particles, e.g. `BLOCK_DUST`, require additional data in the form of `BlockData` or `MaterialData` (depending on your server version).<br/>Specify the data type here if your chosen particle requires it.|
-|`number:`           | Specify the number of particles to spawn at each point. |
-|`spacing:`          | Only the `boost:` particle makes use of `spacing:`.<br/>Specifies the spacing between points where the particle(s) will be spawned along your line of sight.<br/>The line ends at the first block that you hit or at the game's `target_dist:`, whichever is reached first.|
-
-### Glowing - highlight players
-Boost can optionally make a player glow when they click to boost. The aim is to make it a bit easier to find your opponents amongst the platforms in the game arena when they attack. The glow lasts only as long as the `physics:`, `cooldown:` setting.
-| Configuration node | Meaning                                        |
-|--------------------|------------------------------------------------|
-|`glow_after_boost:` | Set `true` to highlight players by the glowing effect after they click to boost. |
-
-### Boss-bar
-During periods when an action is delayed, Boost can optionally display the boss-bar. Settings for the color and style of the boss-bar are under the `bar:` node.
-| Configuration node | Meaning                                        |
-|--------------------|------------------------------------------------|
-| `color:`           | The color of the boss-bar.<br/>The color must come from the list in [org.bukkit.boss.BarColor](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/BarColor.html) |
-| `segments:`        | The number of segments in the boss-bar.<br/>Valid values are: 6, 10, 12, 20 and 0.<br/>0 makes a solid bar.|
-
-#### Game start delay boss-bar
-Boost has an optional delay time after a game starts before players can boost themselves or others. This allows players to get their bearings in the game arena and plan their opening move. Configuration for the boss-bar during the game start delay is under `game_start_boost_delay:` under the `bar:` node.
-
-### Rewards for winners
-The settings under `win_commands:` list the rewards that are issued automatically to the winning players, those who come first, second or third in the rankings for each day, week or month period. If `win_commands:` are configured, the rewards are issued at the same time that the statistics are reset.
-| Configuration node | Meaning                                        |
-|--------------------|------------------------------------------------|
-|`daily:`<br/>`weekly:`<br/>`monthly:` | The time period for the reward category. |
-|`first:`<br/>`second:`<br/>`third:` | The rank position for the reward, where `first` is the player at the top of the leader board in the time category.|
-
-Add reward commands under time periods and player rank positions to suit your server. Each time period and rank position can have multiple reward commands if desired. Rewards must be commands that are run with console permissions. There is no configuration for item rewards but you can use commands like `give` to issue item rewards. The placeholder `%player%` can be used in the reward command and will be filled in with the name of the player receiving the reward. Reward commands must work for offline players since the winners may not be online at the time that the rewards are issued.
-
-## Games
-The following sections are in [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml) and relate to Boost game arena configuration. Boost supports multiple game arenas. All games are listed under the main node `games:` with each having its own configuration node with any name you choose to use. 
-For example:
-```
-games:
-  Arena1:
-    ... configuration for the first game arena.
-  Arena2:
-    ... configuration for the second game arena.
-```
-
-NOTE: The text in the display name (see `name:`) for a game must match the configuration node for that game but may include colour and format codes around or within that name. The two must match if the colour and format codes are stripped away.
-
-| Configuration node | Meaning                                        |
-|--------------------|------------------------------------------------|
-|`name:` | Coloured and formatted name to show for this game. Must match the node name under `games:` if the format codes were stripped away. |
-|`game_type:` | Specifies the type of game play and how to win in this Boost game.<br/> `Elimination` - Boost players off their platforms until only you remain. This is the original concept and default.<br/> `Elimination_race` - Race to the top but don't get boosted and fall.<br/> `Race` - Race to the top. Start again if you fall.<br/> `Parkour` - Try to reach the top independently, not racing others.|
-|`ground:` | The Y value at which a falling player will lose this Boost game. There does not need to be a floor at this height. Set to -1 to disable.<br/>Required for `Elimination` and `Elimination_race` game types.<br/>Optional for `Race` and `Parkour` game types if `return_to_start_at_ground:` is also used. |
-|`ceiling:` | The Y value at which a player will win this Boost game. There does not need to be a platform at this height. Set to -1 to disable.<br/>Required for `Elimination_race`, `Race` and `Parkour` game types.<br/>Not used for `Elimination` game type.<br/>This is an alternative to setting a `win_block:` or placing a win-sign. |
-|`return_to_start_at_ground:`| Set `true` to have players teleport to the start position if they fall to ground instead of losing.<br/>Optional for `Race` and `Parkour` game types if `ground:` is also used.<br/>Not used for `Elimination` and `Elimination_race` game types.|
-|`win_block:`   | The material name of a block that must be clicked to win a game.<br/>Set to an empty string '' to not use a win block.<br/>Optional for `Elimination_race`, `Race` and `Parkour` game types.<br/>This is an alternative to setting `ceiling:` or placing a win-sign.|
-|`boost_block:` | The material name of a block that will automatically boost a player when they stand on it. <br/>Set to an empty string '' to not use a boost block type. |
-|`target_dist:` | The maximum distance to scan for a block to check for a player to boost above that block. If this is larger than the 3D diagonal of the game arena then boosting works from any distance, but you can reduce the limit so players must get closer. |
-|`min_players:` | The minimum number of players required for this game to be played. When the minimum number of players have joined the game the queue timer will begin before the game starts to allow other players to join. |
-|`max_players:` | The maximum number of players that can join this game. |
-|`countdown:` | The countdown time to start the game once at least `min_players:` have joined the game when it is still queuing. |
-|`countdown_announce_time:` | Time period where Boost will announce the remaining time until the game starts, e.g. set 10 to announce every 10 seconds. |
-|`requires_permission:` | Set `true` to require players to have the specific [`boost.join.<game name>` permission](https://github.com/pmme/Boost/wiki/Permissions) to join this game. <br/>Set `false` to allow any player with the general [`boost.join` permission](https://github.com/pmme/Boost/wiki/Permissions) to join.|
-|`auto_queue:` | Set `true` to enable the game to automatically start queuing, which means it will accept players. This is the normal setting. <br/>Set to `false` to prevent automatic queuing and starting, which is useful while building and configuring the game arena. |
-|`game_starts:` | World name and coordinates for the position to teleport players when the game starts. <br/>The Y coordinate for each start position must be higher than the `ground:` setting above.<br/>This configuration node has one or more start spawns listed under it. |
-|`spread:`     | Radius to disperse players around the `game_start:` position. `spread:` applies only to the game start setting. |
-|`game_loss:`  | World name, coordinates and facing direction for the position to teleport players when they lose a game but the game is yet to finish. From here players can view the remainder of the game. |
-|`game_lobby:` | World name, coordinates and facing direction for the position to teleport players when they join a game that is queuing. |
-|`gui_item:`   | Item or block that you want to use for the "join" button in the GUI. <br/>This overrides the item in the [gui.yml](https://github.com/pmme/Boost/wiki/gui.yml) config to enable each game to use its own item for its join button.|
-|`win_commands:`| Commands that are run for the winner of each individual game.<br/>Note that there is also the option to specify commands for the top three daily, weekly or monthly ranked players (see above).|
+Parameters enclosed in &lt; &gt; are required.
+Parameters enclosed in [ ] are optional.
