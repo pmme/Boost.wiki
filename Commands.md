@@ -50,7 +50,7 @@ The `[signtype]` and `[option]` parameter in the command must match one of the v
 |--------------------------------|--------------------------------------------------------------------------|
 | /boost setsign join Arena1 | Set the sign text to create a join sign for a game named Arena1.|
 | /boost setsign leave | Set the sign text to create a sign to leave your current game (usually while queuing). |
-| /boost setsign win | Set the sign text to create a sign that players click to win a game.<br/>Optional for `Race`, `Elimination_race` or `Parkour` game types.<br/>This is an alternative to setting a ceiling or a win-block.|
+| /boost setsign win Arena1 | Set the sign text to create a sign that players click to win a game named Arena1.<br/>Optional for `Race`, `Elimination_race` or `Parkour` game types.<br/>This is an alternative to setting a ceiling or a win-block.|
 | /boost setsign status | Set the sign text to create a sign to show the status of all game arenas. |
 | /boost setsign stats | Set the sign text to create a sign to show a player's game statistics.|
 | /boost setsign stats Arena1 | Set the sign text to create a sign to show a player's game statistics for Arena1.|
