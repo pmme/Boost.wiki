@@ -92,7 +92,7 @@ The following commands set the [configuration](https://github.com/pmme/Boost/wik
 | /boost showwincommands &lt;game&gt; | Show the array of commands executed for the winner.|
 | /boost requirespermission &lt;game&gt; &lt;true/false&gt;| Set `true` to require players to have the specific [`boost.join.<game name>` permission](https://github.com/pmme/Boost/wiki/Permissions) to join this game.<br/>Set `false` to allow any player with the general [`boost.join` permission](https://github.com/pmme/Boost/wiki/Permissions) to join.|
 | /boost showgameconfig &lt;game&gt; | Show the game configuration values from the config file in the game chat. |
-| /boost targetplayers &lt;game&gt; &lt;on/off&gt;         | Turn direct targetting of players ON or OFF for the game.<br/>If turned OFF then you must click the blocks beneath an opponent, cannot hit players in mid-air and cannot hit through platforms.<br/>If turned ON then you can directly hit players, even in mid-air and even through platforms.|
+| /boost targetplayers &lt;game&gt; &lt;on/off&gt;         | Turn direct targeting of players ON or OFF for the game.<br/>If turned OFF then you must click the blocks beneath an opponent, cannot hit players in mid-air and cannot hit through platforms.<br/>If turned ON then you can directly hit players, even in mid-air and even through platforms.|
 
 
 ## Game management
