@@ -145,6 +145,7 @@ NOTE: The text in the display name (see `name:`) for a game must match the confi
 |`win_block:`   | The material name of a block that must be clicked to win a game.<br/>Set to an empty string '' to not use a win block.<br/>Optional for `Elimination_race`, `Race` and `Parkour` game types.<br/>This is an alternative to setting `ceiling:` or placing a win-sign.|
 |`boost_block:` | The material name of a block that will automatically boost a player when they stand on it. <br/>Set to an empty string '' to not use a boost block type. |
 |`target_dist:` | The maximum distance to scan for a block to check for a player to boost above that block. If this is larger than the 3D diagonal of the game arena then boosting works from any distance, but you can reduce the limit so players must get closer. |
+|`target_players:` | Set `true` and players can hit opponents directly, in mid-air and through platforms.<br/>Set `false` and players must hit the blocks beneath opponents. |
 |`min_players:` | The minimum number of players required for this game to be played. When the minimum number of players have joined the game the queue timer will begin before the game starts to allow other players to join. |
 |`max_players:` | The maximum number of players that can join this game. |
 |`countdown:` | The countdown time to start the game once at least `min_players:` have joined the game when it is still queuing. |
