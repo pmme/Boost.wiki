@@ -7,5 +7,6 @@
 * [Config - messages.yml](https://github.com/pmme/Boost/wiki/messages.yml)
 * [Config - boostSticks.yml](https://github.com/pmme/Boost/wiki/boostSticks.yml)
 * [Config - gui.yml](https://github.com/pmme/Boost/wiki/gui.yml)
+* [Boost Game Types](https://github.com/pmme/Boost/wiki/Boost-Game-Types)
 * [Language Translation](https://github.com/pmme/Boost/wiki/Language-Translation)
 * [Placeholders](https://github.com/pmme/Boost/wiki/Placeholders)
