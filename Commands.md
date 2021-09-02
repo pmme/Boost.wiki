@@ -68,7 +68,7 @@ The following commands set the [configuration](https://github.com/pmme/Boost/wik
 | /boost deletegame &lt;game&gt; confirm                  | Delete a game configuration.<br/>Must end in 'confirm'.                                        |
 | /boost setdisplayname &lt;game&gt; &lt;display name&gt; | Set a display name for the game.<br/>Use & prefix for formats and colours.|
 | /boost setgametype &lt;game&gt; &lt;game type&gt;       | Set the type of game play for the game.<br/>The [game type](https://github.com/pmme/Boost/wiki/Boost-Game-Types) should be one of [`Elimination`, `Elimination_race`, `Race` or `Parkour`](https://github.com/pmme/Boost/wiki/Boost-Game-Types).|
-| /boost setground &lt;game&gt; [yPos]                    | Set a losing ground level.<br/>Uses your position if yPos is not supplied.<br/>Set to -1 to disable.<br/>Required for [`Elimination` and `Elimination_race` game types](https://github.com/pmme/Boost/wiki/Boost-Game-Types).<br/>Optional for `Race` and `Parkour` game types. |
+| /boost setground &lt;game&gt; [yPos]                    | Set a losing ground level.<br/>Uses your position if yPos is not supplied.<br/>Set to -1 to disable.<br/>Required for [`Elimination` and `Elimination_race` game types](https://github.com/pmme/Boost/wiki/Boost-Game-Types).<br/>Optional for [`Race` and `Parkour` game types](https://github.com/pmme/Boost/wiki/Boost-Game-Types). |
 | /boost setceiling &lt;game&gt; [yPos]                   | Set a winning ceiling level.<br/>Uses your position if yPos is not supplied.<br/>Set to -1 to disable.<br/>Required for [`Elimination_race`, `Race` and `Parkour` game types](https://github.com/pmme/Boost/wiki/Boost-Game-Types).<br/>Not used for [`Elimination` game type](https://github.com/pmme/Boost/wiki/Boost-Game-Types).<br/>This is an alternative to setting a win-block or placing a win-sign.|
 | /boost setstart &lt;game&gt; &lt;startNode&gt; [world x y z]  | Set the named start spawn position.<br/>Uses your position if world and coordinates are not supplied.|
 | /boost deletestart &lt;game&gt; &lt;startNode&gt;       | Delete the named start spawn.|
@@ -85,7 +85,7 @@ The following commands set the [configuration](https://github.com/pmme/Boost/wik
 | /boost setmaxplayers &lt;game&gt; &lt;max&gt;           | Set the maximum player count allowed in the game.<br/>Set to 0 for no maximum number in the game.|
 | /boost setcountdown &lt;game&gt; &lt;time&gt;           | Set the queuing countdown before the game starts in seconds.|
 | /boost setannouncement &lt;game&gt; &lt;time&gt;        | Set the time period between announcements of the current countdown.|
-| /boost autoqueue &lt;game&gt; &lt;on/off&gt;            | Turn automatic queuing ON or OFF for the game.<br/>You should enable this once you have finished configuring this game and it's ready for players.|
+| /boost autoqueue &lt;game&gt; &lt;on/off&gt;            | Turn automatic queuing ON or OFF for the game.<br/>You should enable this once you have finished configuring this game and it's ready for players.<br/>[`Parkour`](https://github.com/pmme/Boost/wiki/Boost-Game-Types) type games will start rather than queue.|
 | /boost addwincommand &lt;game&gt; | Add a command executed for the winner.|
 | /boost removewincommand &lt;game&gt; &lt;index&gt; | Remove the numbered win command.|
 | /boost testwincommands &lt;game&gt; [player] | Run the win commands as a test.<br/>Runs on you if no player name is supplied.|
