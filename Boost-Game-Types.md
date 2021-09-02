@@ -53,3 +53,8 @@ You can optionally add a [`ground:`](https://github.com/pmme/Boost/wiki/config.y
 You can use the [`/boost setground <game>`](https://github.com/pmme/Boost/wiki/Commands#game-specific-configuration) command to set the ground level in game.<br/>
 You can use the [`/boost setreturn <game> on`](https://github.com/pmme/Boost/wiki/Commands#game-specific-configuration) command to enable the feature to return to the start position.
 
+## Parkour versus Race
+
+Race is a competition between the group of players that queued for the game until one is the winner. 
+Parkour mode runs continuously and players can join while other players are already in the game.
+
