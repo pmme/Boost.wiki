@@ -55,6 +55,6 @@ You can use the [`/boost setreturn <game> on`](https://github.com/pmme/Boost/wik
 
 ## Parkour versus Race
 
-Race is a competition between the group of players that queued for the game until one is the winner. 
+Race is a competition between the group of players that queued for the game until one is the winner.<br/>
 Parkour mode runs continuously and players can join while other players are already in the game.
 
