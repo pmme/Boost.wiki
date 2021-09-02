@@ -85,8 +85,8 @@ Placeholders for stats across all game arenas can fetch only the `wins`, `losses
 |`%boost_top_daily_tenth_rank%` | Rank number of the player coming tenth on today's leader board. |
 
 ### Example leader board placeholders for a specific game arena are as follows:
-Placeholders for stats on a specific game arena can fetch `wins`, `losses`, `games`, `besttime`, `lasttime`, `avgtime` or `rank`.
-For a [PvP or race arena](https://github.com/pmme/Boost/wiki/Boost-Game-Types), use placeholders `wins`, `losses`, `games`, or `rank`.
+Placeholders for stats on a specific game arena can fetch `wins`, `losses`, `games`, `besttime`, `lasttime`, `avgtime` or `rank`.<br/>
+For a [PvP or race arena](https://github.com/pmme/Boost/wiki/Boost-Game-Types), use placeholders `wins`, `losses`, `games`, or `rank`.<br/>
 For a [parkour arena](https://github.com/pmme/Boost/wiki/Boost-Game-Types), use the time-based stats placeholders `besttime`, `lasttime`, `avgtime` or `rank`.
 
 For the following examples assume that you have a game node `Arena1:` under `games:` in [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml).
