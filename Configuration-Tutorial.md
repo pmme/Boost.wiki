@@ -64,7 +64,7 @@ The following steps will create a game configuration.
 * Choose a name for your Boost game. For this example I will use "Boost1". Wherever you see "Boost1" in the commands below, you can substitute your chosen game name if it is different.
 * Run `/boost creategame Boost1` to create the game "Boost1".
   This creates the initial configuration node for the game with a few default settings. The game is not ready to play at this point and players will not be able to join it even if there are other games already created that they can join.
-* Run `/boost setgametype Boost1 elimination` to set the type of game play to eliminate other players. <br/>A popular alternative is `/boost setgametype Boost1 race` to set the type of game play to race to the top.
+* Run `/boost setgametype Boost1 elimination` to set the [type of game play](https://github.com/pmme/Boost/wiki/Boost-Game-Types) to eliminate other players. <br/>A popular alternative is `/boost setgametype Boost1 race` to set the [type of game play](https://github.com/pmme/Boost/wiki/Boost-Game-Types) to race to the top.
 * Move to the point in the game's queuing lobby where you want players to be teleported when they join the game before it starts. As noted above, this could also be in your main lobby.
 * Run `/boost setlobby Boost1`.
 * Move to the point in the game's arena where you want players to spawn when the game starts. If you have made a vertical arrangement of platforms then probably the best initial choice is the top platform.
@@ -72,11 +72,11 @@ The following steps will create a game configuration.
 * Run `/boost setstart Boost1 Start1`, where `Start1` is the name of your first start spawn (and only start spawn unless you add others later).
 * Measure the distance in blocks from your start position to near the edge of the platform. For this example I will assume that the platform is at least 10 blocks across and the start position is in the centre. I will therefore use a measurement of 4 from the start position to near the edge.
 * Run `/boost setspread Boost1 Start1 4` where `4` can be any measurement that suits your start platform.
-* If your game type is "elimination", move to the point where you want players who lose to spawn in spectator mode for the remainder of the game.
-* If your game type is "elimination", run `/boost setloss Boost1`.
+* If your game type is ["elimination"](https://github.com/pmme/Boost/wiki/Boost-Game-Types), move to the point where you want players who lose to spawn in spectator mode for the remainder of the game.
+* If your game type is ["elimination"](https://github.com/pmme/Boost/wiki/Boost-Game-Types), run `/boost setloss Boost1`.
 * You must set one of either the losing ground level or the winning ceiling level, or the game will never end. You can set both on one game arena.
-* If your game type is "elimination", drop to the ground under your platforms. If you have built in a void world, fly down to a point under the platforms but ensure you are higher than -1. <br/>Run `/boost setground Boost1`. This is setting the "ground" level at which a falling player is considered to have lost and is then out of that game.
-* If your game type is "race", fly up to the winning platform level. <br/>Run `/boost setceiling Boost1`. This is setting the "ceiling" level at which a player is considered to have won, regardless of how many other players are still in the game.
+* If your game type is ["elimination"](https://github.com/pmme/Boost/wiki/Boost-Game-Types), drop to the ground under your platforms. If you have built in a void world, fly down to a point under the platforms but ensure you are higher than -1. <br/>Run `/boost setground Boost1`. This is setting the "ground" level at which a falling player is considered to have lost and is then out of that game.
+* If your game type is ["race"](https://github.com/pmme/Boost/wiki/Boost-Game-Types), fly up to the winning platform level. <br/>Run `/boost setceiling Boost1`. This is setting the "ceiling" level at which a player is considered to have won, regardless of how many other players are still in the game.
 
 Your game now has a basic configuration ready for play. There are some defaults that you can change later, such as minimum players to start, countdown time to start, coloured display name.
 * Run `/boost showgameconfig Boost1` to display the current configuration of your game in chat.
