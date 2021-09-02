@@ -50,5 +50,5 @@ You can use any one, two or all three of those race win methods in one game aren
 
 You can optionally add a [`ground:`](https://github.com/pmme/Boost/wiki/config.yml#games) setting at which players should re-set to the start position. To add this feature you must also enable [`return_to_start_at_ground:`](https://github.com/pmme/Boost/wiki/config.yml#games).<br/>
 You can use the [`/boost setground <game>`](https://github.com/pmme/Boost/wiki/Commands#game-specific-configuration) command to set the ground level in game.<br/>
-You can use the [`/boost setreturn <game>`](https://github.com/pmme/Boost/wiki/Commands#game-specific-configuration) command to enable the feature to return to the start position.
+You can use the [`/boost setreturn <game> on`](https://github.com/pmme/Boost/wiki/Commands#game-specific-configuration) command to enable the feature to return to the start position.
 
