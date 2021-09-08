@@ -31,7 +31,7 @@ boost_sticks:
       ...
 ```
 
-### Individual Boost sticks
+## Individual Boost sticks
 Each Boost stick has the following configuration nodes.
 
 | Configuration node | Meaning                                        |
@@ -41,7 +41,7 @@ Each Boost stick has the following configuration nodes.
 |`lore:`             | Multi-line text block for the descriptive text that appears when you hover over the stick in your inventory. |
 |`particles:`        | Configuration for the particles to spawn when using this boost stick.<br/>Each stick can have its own choice of particles. |
 
-#### Particles
+### Particles
 Boost can optionally show particles for certain events or actions during a game. If you omit the configuration nodes for particles on boost sticks then Boost will use the default configuration for particles in [config.yml](https://github.com/pmme/Boost/wiki/config.yml#particles). Particles specified for a stick in this file, [boostSticks.yml](https://github.com/pmme/Boost/blob/master/src/boostSticks.yml),  take precedence over the defaults.
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
