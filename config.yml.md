@@ -1,13 +1,13 @@
 ## Click [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml) to see the default contents.
 
-### Languages
+## Languages
 Boost comes with multiple languages. You can add your own by providing files with a prefix and adding the prefix to `languages:`.
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
 |`languages:` | List languages that can be used. Each is actually the 2 char prefix for the files for that language. |
 |`language:` | Currently selected language. Use `language: en` for English, which loads the files with no prefix. |
 
-### Physics
+## Physics
 Physics settings control the movement of players when they are boosted (successfully hit or targeted by a boost stick). There are separate horizontal settings for hitting the block they stand on versus hitting the actual player.
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
@@ -18,7 +18,7 @@ Physics settings control the movement of players when they are boosted (successf
 |`cooldown:` | Time in milliseconds that a player must wait after boosting before they can boost again.<br/>Set to 0 to disable but this allows spam-clicking or holding the mouse button.<br/>This is also the duration of the glowing effect if `glow_after_boost:` is enabled.|
 |`game_start_boost_delay:` | Time in seconds that all players must wait after a game starts before they can boost themselves or others.<br/>This allows players to get their bearings in the game arena and plan their opening move.<br/>Set to 0 to disable.<br/>See also the `bar:` configuration, below.|
 
-### Database
+## Database
 Player win, loss and games played statistics are stored in a database for display via the leader board commands or signs. You can choose between using an existing MySQL server, which requires extra configuration, or a SQLite local database file, which requires no further configuration.
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
@@ -27,13 +27,13 @@ Player win, loss and games played statistics are stored in a database for displa
 |`database:` | Name to use for the statistics database for Boost. |
 |`user:` <br/>`password:` | Username and password required to connect to your MySQL server. <br/>The login name must have permission to create a new database. |
 
-### World naming
+## World naming
 Listing one or more worlds here will limit Boost to working in only those worlds, enabling you to have other game modes or mini games in other worlds, e.g. Survival.
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
 |`boost_worlds:` | List of the world names in which the Boost plugin will operate. If this setting is blank Boost will work in all worlds.  <br/>If you have provided a specific world and you find that you cannot build in your main world after installing Boost, check this setting. |
 
-### Main lobby
+## Main lobby
 Upon joining a Boost world or server, players are teleported to the main lobby.
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
@@ -41,7 +41,7 @@ Upon joining a Boost world or server, players are teleported to the main lobby.
 |`x:` `y:` `z:` | Coordinates of the main lobby spawn point for players joining the world or server. |
 |`yaw:` | Direction to face when teleported to the main lobby spawn point. |
 
-### Sounds
+## Sounds
 Set the sounds made for specific events or actions in Boost.
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
@@ -57,7 +57,7 @@ Set the sounds made for specific events or actions in Boost.
 |`stats:`   | When you click the sign showing your statistics. |
 |`leader:`  | When you click the leader board sign. |
 
-### Game mode
+## Game mode
 You can choose from any of the standard game modes for the play-states when in Boost.
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
@@ -66,7 +66,7 @@ You can choose from any of the standard game modes for the play-states when in B
 |`lobby:`   | When you join the Boost world or server, or return to the main lobby after a game. |
 |`build:`   | When an admin switches to build mode with `/boost build`.|
 
-### Lobby behaviour
+## Lobby behaviour
 You can choose whether players can boost themselves in a game lobby while it's queuing, i.e. while they are waiting for their game to start. Players can still only boost other players once the game starts. 
 
 This is a good way for players to practice boosting themselves between platforms if you provide them in your game lobby.
@@ -74,14 +74,14 @@ This is a good way for players to practice boosting themselves between platforms
 |--------------------|------------------------------------------------|
 |`boost_while_queuing:` | Set `true` to allow boost jumping in the game queuing lobby. |
 
-### Command blocking
+## Command blocking
 Boost can block commands from other plugins for players that are actively playing a game. These settings are under `other_commands:` in [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml).
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
 |`block_while_playing:` | Set `true` to have Boost block commands from other plugins while playing. |
 |`allowed_commands:` | List of commands that are allowed while playing when command blocking is enabled. |
 
-### Particles
+## Particles
 Boost can optionally show particles for certain events or actions during a game. This file, [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml), contains the default particle configuration. Particles can also be specified on each [boost stick](https://github.com/pmme/Boost/wiki/boostSticks.yml) and those take precedence over these defaults.
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
@@ -97,23 +97,23 @@ Each particle type has the following configuration settings.
 |`number:`           | Specify the number of particles to spawn at each point. |
 |`spacing:`          | Only the `boost:` particle makes use of `spacing:`.<br/>Specifies the spacing between points where the particle(s) will be spawned along your line of sight.<br/>The line ends at the first block that you hit or at the game's `target_dist:`, whichever is reached first.|
 
-### Glowing - highlight players
+## Glowing - highlight players
 Boost can optionally make a player glow when they click to boost. The aim is to make it a bit easier to find your opponents amongst the platforms in the game arena when they attack. The glow lasts only as long as the `physics:`, `cooldown:` setting.
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
 |`glow_after_boost:` | Set `true` to highlight players by the glowing effect after they click to boost. |
 
-### Boss-bar
+## Boss-bar
 During periods when an action is delayed, Boost can optionally display the boss-bar. Settings for the color and style of the boss-bar are under the `bar:` node.
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
 | `color:`           | The color of the boss-bar.<br/>The color must come from the list in [org.bukkit.boss.BarColor](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/BarColor.html) |
 | `segments:`        | The number of segments in the boss-bar.<br/>Valid values are: 6, 10, 12, 20 and 0.<br/>0 makes a solid bar.|
 
-#### Game start delay boss-bar
+### Game start delay boss-bar
 Boost has an optional delay time after a game starts before players can boost themselves or others. This allows players to get their bearings in the game arena and plan their opening move. Configuration for the boss-bar during the game start delay is under `game_start_boost_delay:` under the `bar:` node.
 
-### Rewards for winners
+## Rewards for winners
 The settings under `win_commands:` list the rewards that are issued automatically to the winning players, those who come first, second or third in the rankings for each day, week or month period. If `win_commands:` are configured, the rewards are issued at the same time that the statistics are reset.
 | Configuration node | Meaning                                        |
 |--------------------|------------------------------------------------|
