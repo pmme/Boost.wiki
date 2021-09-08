@@ -21,19 +21,19 @@ Do not modify any text between % characters. These are place holders for values 
 |`%y%`               | Y or vertical coordinate value. |
 |`%spread%`          | Spread radius set under the `game_start:` setting for a game. |
 
-### Individual messages
+## Individual messages
 The upper part of [messages.yml](https://github.com/pmme/Boost/blob/master/src/messages.yml) contains individual messages that are sent to players at various events, as confirmation for commands, or as error messages. 
 
-### Player statistics
+## Player statistics
 `player_stats:` contains a multi-line text block that the `/boost stats` command displays in the chat to show a player's game statistics.
     
-### Command help for users
+## Command help for users
 `command_usage_user:` contains a multi-line text block showing Boost command help for players with player permissions.
     
-### Command help for administrators
+## Command help for administrators
 `command_usage_admin:` contains a multi-line text block showing Boost command help for players with administrative permissions.
 
-### Instruction book text
+## Instruction book text
 `instructions:` contains configuration to create an instruction book given to players.
 
 | Configuration node | Meaning                                        |
@@ -43,7 +43,7 @@ The upper part of [messages.yml](https://github.com/pmme/Boost/blob/master/src/m
 |`author:`           | The author of the book. |
 |`page1:`, `page2:`, ... | Multi-line text block containing a page of text for the book. You can include as many pages as you require. The `pageN:` configuration nodes must be numbered contiguously and in order. |
 
-### Sign text
+## Sign text
 Boost responds to clicking on signs for various actions such as joining a game or displaying the leader board. The action depends on the text on the sign. The text must match the configuration values under the configuration node `signs:` or the sign click will be ignored. 
 
 Formatting and letter-case differences in the signs in game are ignored when looking for a match to the signs configuration.
