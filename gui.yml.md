@@ -4,7 +4,7 @@ If you are using another language then you should use a file beginning with a tw
 
 Within this file is the configuration for the in-game GUI that shows as an inventory. The [gui.yml](https://github.com/pmme/Boost/blob/main/src/gui.yml) configuration file enables you to enable or disable the whole GUI menu or individual 'buttons' in the GUI, change the text on the buttons, and change the item shown for each button.
 
-### GUI buttons:
+## GUI buttons:
 
 | Button | Function |
 |--------|----------|
@@ -18,7 +18,7 @@ Within this file is the configuration for the in-game GUI that shows as an inven
 |`top_daily:`| Display the daily leaderboard.|
 |`fill:`| This is not actually a button but a filler for all slots without a button.<br/>By default this is disabled so there is no fill item and unused slots are simply empty.|
 
-### GUI button configuration:
+## GUI button configuration:
 Each individual button has the following confugration nodes.
 
 | Configuration node | Meaning |
@@ -34,7 +34,7 @@ In the default file the button for the Daily Leaderboard, `top_daily:` is not en
 
 If you use an incorrect `item:` value then you will get an error in your console log and the button will appear as cobblestone.
 
-#### Join button place holders:
+### Join button place holders:
 The `join:` button configuration can use place holders in its `name:` or `lore:` text that fetch values from the game. Do not modify any text between % characters. 
 
 | Place holder       | Meaning                                        |
