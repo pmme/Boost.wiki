@@ -120,7 +120,34 @@ The settings under `win_commands:` list the rewards that are issued automaticall
 |`daily:`<br/>`weekly:`<br/>`monthly:` | The time period for the reward category. |
 |`first:`<br/>`second:`<br/>`third:` | The rank position for the reward, where `first` is the player at the top of the leader board in the time category.|
 
-Add reward commands under time periods and player rank positions to suit your server. Each time period and rank position can have multiple reward commands if desired. Rewards must be commands that are run with console permissions. There is no configuration for item rewards but you can use commands like `give` to issue item rewards. The placeholder `%player%` can be used in the reward command and will be filled in with the name of the player receiving the reward. Reward commands must work for offline players since the winners may not be online at the time that the rewards are issued.
+Add reward commands under time periods and player rank positions to suit your server. Each time period and rank position can have multiple reward commands if desired. Rewards must be commands that are run with console permissions. There is no configuration for item rewards but you can use commands like `give` to issue item rewards.
+
+Note that there is also the option to specify commands run immediately that a player wins a game. This is described in the `win_commands:` configuration node under `games:`, which is described [below](https://github.com/pmme/Boost/wiki/config.yml/_edit#games).
+
+### Placeholders for `win_commands`
+Reward commands support a limited number of placeholders, primarily to issue a reward to a specific player.
+
+| Placeholder        | Meaning                                        |
+|--------------------|------------------------------------------------|
+|`%player%` | The name of the player that should win the reward. |
+|`%uuid%`   | The UUID of the player that should win the reward.<br/>A UUID is a more reliable identifier for a player than their name because their name can be changed.|
+
+Reward commands must work for offline players since the winners may not be online at the time that the rewards are issued.
+
+### Example `win_commands`
+The following is a sample configuration to give crate keys from [Crazy Crates](https://www.spigotmc.org/resources/crazy-crates.17599/) as weekly winner rewards.
+The example uses crates called Gold, Silver and Bronze and gives virtual keys.
+
+```
+win_commands:
+  weekly:
+    first:
+    - 'cc give virtual Gold 1 %player%'
+    second:
+    - 'cc give virtual Silver 1 %player%'
+    third:
+    - 'cc give virtual Bronze 1 %player%'
+```
 
 ## Games
 The following sections are in [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml) and relate to Boost game arena configuration. Boost supports multiple game arenas. All games are listed under the main node `games:` with each having its own configuration node with any name you choose to use. 
@@ -157,4 +184,16 @@ NOTE: The text in the display name (see `name:`) for a game must match the confi
 |`game_loss:`  | World name, coordinates and facing direction for the position to teleport players when they lose a game but the game is yet to finish. From here players can view the remainder of the game. |
 |`game_lobby:` | World name, coordinates and facing direction for the position to teleport players when they join a game that is queuing. |
 |`gui_item:`   | Item or block that you want to use for the "join" button in the GUI. <br/>This overrides the item in the [gui.yml](https://github.com/pmme/Boost/wiki/gui.yml) config to enable each game to use its own item for its join button.|
-|`win_commands:`| Commands that are run for the winner of each individual game.<br/>Note that there is also the option to specify commands for the top three daily, weekly or monthly ranked players (see above).|
+|`win_commands:`| Commands that are run for the winner of each individual game.<br/>See below for the placeholders you can use in the commands.<br/>Note that there is also the option to specify commands for the top three daily, weekly or monthly ranked players ([see above](https://github.com/pmme/Boost/wiki/config.yml/_edit#rewards-for-winners)).|
+
+### Placeholders for game-specific `win_commands`
+Reward commands support a limited number of placeholders, primarily to issue a reward to a specific player.
+
+| Placeholder        | Meaning                                        |
+|--------------------|------------------------------------------------|
+|`%player%` | The name of the player that should win the reward. |
+|`%uuid%`   | The UUID of the player that should win the reward.<br/>A UUID is a more reliable identifier for a player than their name because their name can be changed.|
+|`%game%`   | The name of the game the player just won.<br/>This is probably not of much use unless you include a broadcast command or issue a game-named token or key. |
+
+Reward commands must work for offline players since the winners may not be online at the time that the rewards are issued.
+
