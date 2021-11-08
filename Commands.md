@@ -4,16 +4,16 @@ Boost provides tab-complete to help with command entry, showing relevant suggest
 The following commands can be used by regular players.
 | Command               | Result                               |
 |-----------------------|--------------------------------------|
-| /boost                | Display Boost command help           |
-| /boost join &lt;game&gt;    | Join the named game                  |
-| /boost leave          | Leave your current game              |
-| /boost stats &lt;player&gt; | Display game stats for player        |
-| /boost stats &lt;player&gt; &lt;game&gt; | Display game stats for player for the specified game arena |
-| /boost top            | Display leader board                 |
-| /boost top &lt;game&gt;| Display leader board for the specified game arena|
-| /boost top &lt;Daily/Weekly/Monthly&gt;| Display periodic leader board|
-| /boost top &lt;Daily/Weekly/Monthly&gt; &lt;game&gt;| Display periodic leader board for the specified game arena|
-| /boost status         | Get a list of games and their status |
+| /boost                | Display Boost command help.|
+| /boost join &lt;game&gt;    | Join the named game.|
+| /boost leave          | Leave your current game.|
+| /boost stats [player] [Daily/Weekly/Monthly] [game] | Display game stats for a player, over the specified time period, for the specified game arena.|
+| /boost playersgames [player] [Daily/Weekly/Monthly] | Display the list of games played by a player, including wins, losses and times, over the specified time period.|
+| /boost top            | Display leader board.|
+| /boost top &lt;game&gt;| Display leader board for the specified game arena.|
+| /boost top &lt;Daily/Weekly/Monthly&gt;| Display periodic leader board.|
+| /boost top &lt;Daily/Weekly/Monthly&gt; &lt;game&gt;| Display periodic leader board for the specified game arena.|
+| /boost status         | Get a list of games and their status.|
 
 # Admin commands
 The following command can only be used by players with appropriate [permission](https://github.com/pmme/Boost/wiki/Permissions) or server OP.
@@ -53,7 +53,7 @@ The `[signtype]` and `[option]` parameter in the command must match one of the v
 | /boost setsign win Arena1 | Set the sign text to create a sign that players click to win a game named Arena1.<br/>Optional for [`Race`, `Elimination_race` or `Parkour` game types](https://github.com/pmme/Boost/wiki/Boost-Game-Types).<br/>This is an alternative to setting a ceiling or a win-block.|
 | /boost setsign status | Set the sign text to create a sign to show the status of all game arenas. |
 | /boost setsign stats | Set the sign text to create a sign to show a player's game statistics.|
-| /boost setsign stats Arena1 | Set the sign text to create a sign to show a player's game statistics for Arena1.|
+| /boost setsign stats Arena1 [Daily/Weekly/Monthly] | Set the sign text to create a sign to show a player's game statistics for Arena1.<br/>Optionally for a specific time period.|
 | /boost setsign top | Set the sign text to create an all-time leader board sign. |
 | /boost setsign top daily | Set the sign text to create a daily leader board sign. |
 | /boost setsign top weekly | Set the sign text to create a weekly leader board sign. |
@@ -110,6 +110,7 @@ The following commands set the [configuration](https://github.com/pmme/Boost/wik
 ## Player and statistics management
 | Command                        | Result                                                                   |
 |--------------------------------|--------------------------------------------------------------------------|
+| /boost gamestats [Daily/Weekly/Monthly]                 | Display game play statistics for each game arena.<br/>Use this to assess game arena popularity.|
 | /boost delstats *                                       | Delete all game stats for all players.                                    |
 | /boost delstats * &lt;game&gt;                          | Delete all game stats for all players for the specified game arena.       |
 | /boost delstats &lt;player&gt;                          | Delete game stats for player.                                             |
