@@ -46,19 +46,22 @@ Boost signs are easy to create with the `/boost setsign` command. Face a sign an
 
 The `[signtype]` and `[option]` parameter in the command must match one of the values under `signs:` in [messages.yml](https://github.com/pmme/Boost/wiki/messages.yml#sign-text).
 
+Examples:
+
 | Command                        | Result                                                                   |
 |--------------------------------|--------------------------------------------------------------------------|
-| /boost setsign join Arena1 | Set the sign text to create a join sign for a game named Arena1.|
-| /boost setsign leave | Set the sign text to create a sign to leave your current game (usually while queuing). |
-| /boost setsign win Arena1 | Set the sign text to create a sign that players click to win a game named Arena1.<br/>Optional for [`Race`, `Elimination_race` or `Parkour` game types](https://github.com/pmme/Boost/wiki/Boost-Game-Types).<br/>This is an alternative to setting a ceiling or a win-block.|
-| /boost setsign status | Set the sign text to create a sign to show the status of all game arenas. |
-| /boost setsign stats | Set the sign text to create a sign to show a player's game statistics.|
-| /boost setsign stats Arena1 [Daily/Weekly/Monthly] | Set the sign text to create a sign to show a player's game statistics for Arena1.<br/>Optionally for a specific time period.|
-| /boost setsign top | Set the sign text to create an all-time leader board sign. |
-| /boost setsign top daily | Set the sign text to create a daily leader board sign. |
-| /boost setsign top weekly | Set the sign text to create a weekly leader board sign. |
-| /boost setsign top monthly Arena2 | Set the sign text to create a monthly leader board sign for Arena2.|
-| /boost setsign top Arena1 | Set the sign text to create an all-time leader board sign for Arena1.|
+| /boost setsign join Arena1 | Set the sign text to a join sign for a game named Arena1.|
+| /boost setsign leave | Set the sign text to a sign to leave your current game (usually while queuing). |
+| /boost setsign win Arena1 | Set the sign text to a sign that players click to win a game named Arena1.<br/>Optional for [`Race`, `Elimination_race` or `Parkour` game types](https://github.com/pmme/Boost/wiki/Boost-Game-Types).<br/>This is an alternative to setting a ceiling or a win-block.|
+| /boost setsign status | Set the sign text to a sign to show the status of all game arenas. |
+| /boost setsign stats | Set the sign text to a sign to show a player's game statistics.|
+| /boost setsign stats Arena1 | Set the sign text to a sign to show a player's game statistics for Arena1.|
+| /boost setsign stats weekly Arena1 | Set the sign text to a sign to show a player's weekly game statistics for Arena1.|
+| /boost setsign top | Set the sign text to an all-time leader board sign. |
+| /boost setsign top daily | Set the sign text to a daily leader board sign. |
+| /boost setsign top weekly | Set the sign text to a weekly leader board sign. |
+| /boost setsign top monthly Arena2 | Set the sign text to a monthly leader board sign for Arena2.|
+| /boost setsign top Arena1 | Set the sign text to an all-time leader board sign for Arena1.|
 
 ## Game-specific configuration
 The following commands set the [configuration](https://github.com/pmme/Boost/wiki/config.yml) for the game specified in the command, which is stored in [config.yml](https://github.com/pmme/Boost/blob/master/src/config.yml).
